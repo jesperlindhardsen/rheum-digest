@@ -861,9 +861,28 @@ async function applyOverride(pmid, patch) {
 // only, and only inside the flagged view -- everywhere else the per-card
 // "Fjern artikel" button is still the way to remove one.
 let bulkRemove = new Set();
+let bulkSeeded = false;
 
 function bulkRemoveActive() {
   return onlyFlagged && isOwner() && editsEnabled();
+}
+
+// A flag says "look at this"; suggest_remove says the weekly read judged the
+// record unfit outright. Those cards arrive with "Fjern" already ticked, so
+// clearing the obvious ones is one press of "Fjern N valgte" -- still behind
+// its confirm dialog, and any one of them unticked like a hand-made tick.
+// Seeded once per visit to the queue and never again on a redraw: re-seeding
+// there would re-tick a card the owner had just unticked. Lives in refresh()
+// rather than in the auth callback because that callback can fire before
+// this part of the script has run (see the note above rawLibrary), and both
+// ways in -- the badge while signed in, signing in with the queue open --
+// pass through refresh() anyway. A tick for a flag cleared on another device
+// is dropped by renderBulkBar like any other, since it is no longer on screen.
+function seedBulkRemove() {
+  if (!bulkRemoveActive()) { bulkSeeded = false; return; }
+  if (bulkSeeded) return;
+  bulkSeeded = true;
+  flaggedSelectable().forEach(r => { if (r.suggest_remove) bulkRemove.add(r.pmid); });
 }
 
 function toggleBulkRemove(pmid, on) {
@@ -1209,6 +1228,8 @@ function refresh() {
   // otherwise leave someone stuck in a view they can no longer leave --
   // the badge that toggles it is gone by then.
   if (onlyEdited && !isOwner()) onlyEdited = false;
+  // Before renderPanel, so the seeded cards are drawn ticked.
+  seedBulkRemove();
   renderStarBanner();
   renderNewBanner();
   // The search box is part of the filter row the bypass views take down, so

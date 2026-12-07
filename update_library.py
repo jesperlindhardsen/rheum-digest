@@ -212,6 +212,14 @@ def update_library(new_hits: list, library_path: str, today: datetime = None) ->
         # otherwise, not set to None, so it stays falsy in the viewer's JS.
         if hit.get("flagged"):
             record["flagged"] = hit["flagged"]
+            # A flag says "look at this"; suggest_remove says the weekly read
+            # judged the record unfit outright -- off-topic, a name collision,
+            # a comorbidity-only mention, not evidence at all. The viewer
+            # arrives at the flag queue with those cards' "Fjern" box already
+            # ticked. Meaningless without a flag, so it is only carried with
+            # one, and like flagged it is omitted rather than set to False.
+            if hit.get("suggest_remove"):
+                record["suggest_remove"] = True
         library.insert(0, record)  # prepend, newest first
         existing_pmids.add(hit["pmid"])
         added += 1

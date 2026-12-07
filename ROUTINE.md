@@ -63,6 +63,18 @@ quietly looking like a normal record:
     and the offline bar says the write failed.
   - Leaving the flagged view drops the ticks; they belong to that pass through
     the queue.
+  - **A card judged unfit arrives already ticked.** A record carrying
+    `suggest_remove: true` (set by the weekly read, see STEP 1) has its box
+    ticked on the way into the queue, so the obvious removals are one press of
+    "Fjern N valgte" — still behind its confirm dialog. `seedBulkRemove()` does
+    it once per visit and never on a redraw, or it would re-tick a card the
+    owner had just unticked. It runs from `refresh()`, not the auth callback:
+    that callback can fire before the bulk-selection code has been evaluated
+    (the TDZ note above `rawLibrary`), and both ways in — the badge while signed
+    in, signing in with the queue open — pass through `refresh()` anyway.
+    The queue can't be opened before the overrides have loaded (library and
+    overrides arrive in one `Promise.all`, and the badge is drawn from the
+    merged list), so a flag already cleared with "Ryd flag" is never pre-ticked.
 - That review view is the only place a *hidden* record can still be reached, which
   is why hidden records are kept in their own list rather than dropped — otherwise
   a wrongly hidden article would be invisible to the one person who can restore it.
@@ -519,6 +531,38 @@ Keep the house shape: what the paper actually is, then why it's here, separated 
 a semicolon, under ~15 words. E.g. `Veterinær retsmedicinsk hundecase; fundet via
 'Canis lupus familiaris'`, `Statin-kardiovaskulær kohorte; RA kun justeringsvariabel`.
 
+**Every flag also gets a verdict: unfit, or worth a look.** A flag covers two
+different things, and the owner asked for them to be told apart. Set
+`hit["suggest_remove"] = True` alongside `flagged` when the record is **unfit
+outright**; the viewer then arrives at the flag queue with its "Fjern" box
+already ticked (STEP 0). `update_library.py` carries the field only together
+with a flag, and omits it rather than writing `False`. Unfit means at least one of:
+- **No rheumatic disease is the subject.** A name or acronym collision (`Canis
+  lupus`, "traps", lupus vulgaris, lupus miliaris disseminatus faciei, myositis
+  ossificans), a veterinary paper, or another specialty's paper in which the
+  rheumatological term is incidental.
+- **The rheumatic disease is only a comorbidity, a covariate, an exclusion
+  criterion or a keyword** — `RA kun justeringsvariabel` is the shape.
+- **It isn't evidence:** a comment or reply letter, a protocol or trial-design
+  paper, an editorial or opinion piece, a software platform, a bibliometric map.
+- **Preclinical only** — animal or in-vitro work, or healthy volunteers.
+- **An eye or skin paper with no systemic rheumatic disease in it** (AMD, dry
+  eye, birdshot uveitis, psoriasis without arthritis outcomes, pemphigoid).
+
+**Leave it flagged but unticked** when the record is a genuine mimic or
+differential of a rheumatic disease — the IgG4-RD mimics above (Castleman,
+Rosai-Dorfman, lymphoma, inflammatory myofibroblastic tumour) and secondary RPF
+are the standing examples, alongside infections or drug toxicities presenting as
+vasculitis, Behçet or dermatomyositis — or when it is a real scope question for
+the owner rather than a clear miss. **When in doubt, leave it unticked:** that
+is the old behaviour, and a wrong tick is a one-press removal of something the
+owner would have kept.
+
+The field was backfilled on 2026-12-07 across all 363 flags then in the
+library: 304 ticked, 59 left for the owner. Records from earlier runs were judged
+from the title and the stored flag reason, which already says what the paper is
+and why it was found — not from a re-read of every abstract.
+
 **How a flag actually gets resolved: on the site, in one click, immediately.** A
 `flagged` field, once set, would otherwise sit on that record forever —
 `update_library.py` only ever touches new PMIDs, so nothing revisits it on its
@@ -798,13 +842,17 @@ matters.
 branch is not done) AND `docs/index.html` unchanged (static, no regen needed) AND
 `digests/YYYY-MM-DD.md` committed. Report: records added + total + hit count per
 disease group + `refresh_pending_types` numbers + count and PMIDs of anything
-flagged this week, and say outright if a window wider than 8 days was used and why.
+flagged this week, split into those marked `suggest_remove` (pre-ticked as unfit)
+and those left for the owner to judge, and say outright if a window wider than
+8 days was used and why.
 
 ## Notes for whoever (AI or human) runs this weekly
 - Run order each week: check for an unmerged weekly PR (STEP 5) →
   `fetch_pubmed.fetch_all_hits(days=update_library.days_since_last_run("docs/data/library.json"))`
   → AI assigns `disease_groups` to each hit (reading only, never rewriting
-  title/authors/abstract) → `update_library.update_library()` →
+  title/authors/abstract), checks `evidence_type`, and sets `flagged` — plus
+  `suggest_remove` on a flag it judges unfit outright (STEP 1) →
+  `update_library.update_library()` →
   `update_library.refresh_pending_types()` → digest → commit, push, PR, **merge**.
 - **Run the scripts with the interpreter `pip` installed into, not whatever `python3`
   resolves to.** In the 2026-10-12 container they were different Pythons — `pip` was

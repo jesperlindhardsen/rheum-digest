@@ -351,7 +351,8 @@
         "stent retriever"
       ],
       "first_seen": "2026-12-07",
-      "flagged": "Koronar trombektomi-case; aortavaskulit kun tilfældigt PET-fund"
+      "flagged": "Koronar trombektomi-case; aortavaskulit kun tilfældigt PET-fund",
+      "suggest_remove": true
     },
     {
       "pmid": "43133148",
@@ -745,7 +746,8 @@
         "symptom-sign discordance"
       ],
       "first_seen": "2026-12-07",
-      "flagged": "Oftalmologisk oversigt om tørre øjne; Sjögren kun nævnt som komorbiditet"
+      "flagged": "Oftalmologisk oversigt om tørre øjne; Sjögren kun nævnt som komorbiditet",
+      "suggest_remove": true
     },
     {
       "pmid": "43122815",
@@ -783,7 +785,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-12-07",
-      "flagged": "Oversigt om neurologisk tuberkulose; vaskulit kun komplikation"
+      "flagged": "Oversigt om neurologisk tuberkulose; vaskulit kun komplikation",
+      "suggest_remove": true
     },
     {
       "pmid": "43141640",
@@ -1333,7 +1336,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-12-07",
-      "flagged": "Letter med indvendinger mod registeranalyse; kommentar, ikke selvstændig evidens"
+      "flagged": "Letter med indvendinger mod registeranalyse; kommentar, ikke selvstændig evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "43113988",
@@ -1536,7 +1540,8 @@
         "Psoriasis"
       ],
       "first_seen": "2026-12-07",
-      "flagged": "Psoriasis-biologika i dermatologi; ingen artritudfald"
+      "flagged": "Psoriasis-biologika i dermatologi; ingen artritudfald",
+      "suggest_remove": true
     },
     {
       "pmid": "43112897",
@@ -1578,7 +1583,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-12-07",
-      "flagged": "Prognosescore ved proteseinfektion; RA kun variabel i scoren"
+      "flagged": "Prognosescore ved proteseinfektion; RA kun variabel i scoren",
+      "suggest_remove": true
     },
     {
       "pmid": "43123798",
@@ -1623,7 +1629,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-12-07",
-      "flagged": "Hidradenitis suppurativa-kohorte; autoimmune diagnoser kun som bi-udfald"
+      "flagged": "Hidradenitis suppurativa-kohorte; autoimmune diagnoser kun som bi-udfald",
+      "suggest_remove": true
     },
     {
       "pmid": "43002619",
@@ -1670,7 +1677,8 @@
         "self‐reported awareness"
       ],
       "first_seen": "2026-11-11",
-      "flagged": "Survey om lægers paradentose-viden; RA kun ét spørgsmål"
+      "flagged": "Survey om lægers paradentose-viden; RA kun ét spørgsmål",
+      "suggest_remove": true
     },
     {
       "pmid": "42952289",
@@ -2100,7 +2108,8 @@
         "Neuromyelitis optica spectrum disorders"
       ],
       "first_seen": "2026-12-07",
-      "flagged": "Neuroimmunologisk differentialdiagnostik (MS/NMOSD); ingen reumatologisk sygdom"
+      "flagged": "Neuroimmunologisk differentialdiagnostik (MS/NMOSD); ingen reumatologisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "43115935",
@@ -2134,7 +2143,8 @@
         "recombinant FVIIa"
       ],
       "first_seen": "2026-12-07",
-      "flagged": "Anæstesi-case ved nyretransplantation; SLE kun komorbiditet"
+      "flagged": "Anæstesi-case ved nyretransplantation; SLE kun komorbiditet",
+      "suggest_remove": true
     },
     {
       "pmid": "43119788",
@@ -2286,7 +2296,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-12-07",
-      "flagged": "Softwareplatform til lupusregister; ikke klinisk evidens"
+      "flagged": "Softwareplatform til lupusregister; ikke klinisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "43108443",
@@ -2413,7 +2424,8 @@
         "visual burden"
       ],
       "first_seen": "2026-12-07",
-      "flagged": "NHANES-tværsnit om syn; 'artrit' overvejende artrose, ikke RA"
+      "flagged": "NHANES-tværsnit om syn; 'artrit' overvejende artrose, ikke RA",
+      "suggest_remove": true
     },
     {
       "pmid": "43110442",
@@ -2841,7 +2853,8 @@
         "obstructive sleep apnea"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Oftalmologisk studie af tørre øjne; Sjögren eksplicit ekskluderet"
+      "flagged": "Oftalmologisk studie af tørre øjne; Sjögren eksplicit ekskluderet",
+      "suggest_remove": true
     },
     {
       "pmid": "43102433",
@@ -2873,7 +2886,8 @@
         "whole-body imaging"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Nuklearmedicinsk oversigt om infektion og inflammation; ikke reumatologisk"
+      "flagged": "Nuklearmedicinsk oversigt om infektion og inflammation; ikke reumatologisk",
+      "suggest_remove": true
     },
     {
       "pmid": "43102465",
@@ -3047,7 +3061,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-11-30",
-      "flagged": "Metaanalyse om JAK-hæmmere ved colitis ulcerosa; RA kun baggrund"
+      "flagged": "Metaanalyse om JAK-hæmmere ved colitis ulcerosa; RA kun baggrund",
+      "suggest_remove": true
     },
     {
       "pmid": "43115231",
@@ -3184,7 +3199,8 @@
         "uric acid"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Odontologisk NHANES-studie om periodontitis; hyperurikæmi kun mediator"
+      "flagged": "Odontologisk NHANES-studie om periodontitis; hyperurikæmi kun mediator",
+      "suggest_remove": true
     },
     {
       "pmid": "43096906",
@@ -3424,7 +3440,8 @@
         "Wildlife–vehicle collisions"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Vildtbiologi om trafikdræbte rovdyr; fundet via 'Canis lupus'"
+      "flagged": "Vildtbiologi om trafikdræbte rovdyr; fundet via 'Canis lupus'",
+      "suggest_remove": true
     },
     {
       "pmid": "43096669",
@@ -3554,7 +3571,8 @@
         "quantitative computed tomography"
       ],
       "first_seen": "2026-12-07",
-      "flagged": "Osteoporose og lipider; RA kun eksklusionskriterium"
+      "flagged": "Osteoporose og lipider; RA kun eksklusionskriterium",
+      "suggest_remove": true
     },
     {
       "pmid": "43081690",
@@ -4085,7 +4103,8 @@
         "shoulder osteoarthritis"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Skulderalloplastik ved artrose; RA kun eksklusionskriterium"
+      "flagged": "Skulderalloplastik ved artrose; RA kun eksklusionskriterium",
+      "suggest_remove": true
     },
     {
       "pmid": "43079008",
@@ -4567,7 +4586,8 @@
         "two-stage design"
       ],
       "first_seen": "2026-11-23",
-      "flagged": "Bayesiansk trial-designmetode; ikke et gennemført forsøg og ikke reumatologisk"
+      "flagged": "Bayesiansk trial-designmetode; ikke et gennemført forsøg og ikke reumatologisk",
+      "suggest_remove": true
     },
     {
       "pmid": "43069440",
@@ -4641,7 +4661,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-11-30",
-      "flagged": "Trial-designartikel uden resultater; fanget af RCT-filterets ordlyd"
+      "flagged": "Trial-designartikel uden resultater; fanget af RCT-filterets ordlyd",
+      "suggest_remove": true
     },
     {
       "pmid": "43066894",
@@ -4958,7 +4979,8 @@
         "neurological manifestation"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Neurologiske dengue-cases; myositis kun nævnt som manifestation"
+      "flagged": "Neurologiske dengue-cases; myositis kun nævnt som manifestation",
+      "suggest_remove": true
     },
     {
       "pmid": "43062175",
@@ -5699,7 +5721,8 @@
         "vision loss"
       ],
       "first_seen": "2026-11-23",
-      "flagged": "Hypertensiv cerebral vaskulopati; biopsi udelukkede vaskulitis"
+      "flagged": "Hypertensiv cerebral vaskulopati; biopsi udelukkede vaskulitis",
+      "suggest_remove": true
     },
     {
       "pmid": "43058319",
@@ -5734,7 +5757,8 @@
         "Rickettsia"
       ],
       "first_seen": "2026-11-23",
-      "flagged": "Veterinært flåt- og rickettsiastudie i hunde; fundet via 'Canis lupus familiaris'"
+      "flagged": "Veterinært flåt- og rickettsiastudie i hunde; fundet via 'Canis lupus familiaris'",
+      "suggest_remove": true
     },
     {
       "pmid": "43057899",
@@ -5897,7 +5921,8 @@
         "proximal femur fracture"
       ],
       "first_seen": "2026-11-23",
-      "flagged": "Ortopædkirurgisk hoftefraktur-case; RA kun komorbiditet"
+      "flagged": "Ortopædkirurgisk hoftefraktur-case; RA kun komorbiditet",
+      "suggest_remove": true
     },
     {
       "pmid": "43056484",
@@ -5938,7 +5963,8 @@
         "ulnar bone loss"
       ],
       "first_seen": "2026-11-23",
-      "flagged": "Ortopædkirurgisk revisionsartroplastik-case; RA kun baggrundssygdom"
+      "flagged": "Ortopædkirurgisk revisionsartroplastik-case; RA kun baggrundssygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "43057094",
@@ -6069,7 +6095,8 @@
         "hydronephrosis, kidney transplant, pregnancy"
       ],
       "first_seen": "2026-12-07",
-      "flagged": "Obstetrisk transplantatkomplikation; ANCA-vaskulit kun årsag til tidligere nyresvigt"
+      "flagged": "Obstetrisk transplantatkomplikation; ANCA-vaskulit kun årsag til tidligere nyresvigt",
+      "suggest_remove": true
     },
     {
       "pmid": "43128553",
@@ -6408,7 +6435,8 @@
         "Optical coherence tomography"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Kardiologisk case om koronartrombose; kutan lupus kun baggrund"
+      "flagged": "Kardiologisk case om koronartrombose; kutan lupus kun baggrund",
+      "suggest_remove": true
     },
     {
       "pmid": "43052588",
@@ -7067,7 +7095,8 @@
         "systematic review"
       ],
       "first_seen": "2026-12-07",
-      "flagged": "Metaanalyse om mucous membrane pemphigoid; dermatologisk, ikke reumatologisk sygdom"
+      "flagged": "Metaanalyse om mucous membrane pemphigoid; dermatologisk, ikke reumatologisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "43076290",
@@ -7649,7 +7678,8 @@
         "Standardization"
       ],
       "first_seen": "2026-11-23",
-      "flagged": "Fagpolitisk konsensus om ligestilling i reumatologi; ikke klinisk evidens"
+      "flagged": "Fagpolitisk konsensus om ligestilling i reumatologi; ikke klinisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "43039653",
@@ -7773,7 +7803,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-11-23",
-      "flagged": "Mikroskopisk colitis-kohorte; RA kun én af mange autoimmune eksponeringer"
+      "flagged": "Mikroskopisk colitis-kohorte; RA kun én af mange autoimmune eksponeringer",
+      "suggest_remove": true
     },
     {
       "pmid": "43038922",
@@ -7891,7 +7922,8 @@
         "tendon transfer"
       ],
       "first_seen": "2026-11-23",
-      "flagged": "Protokol for systematisk review; ingen resultater endnu"
+      "flagged": "Protokol for systematisk review; ingen resultater endnu",
+      "suggest_remove": true
     },
     {
       "pmid": "43035402",
@@ -7955,7 +7987,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-11-23",
-      "flagged": "Læserbrev om anden artikel; sekundær korrespondance, ikke selvstændig evidens"
+      "flagged": "Læserbrev om anden artikel; sekundær korrespondance, ikke selvstændig evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "43035928",
@@ -8098,7 +8131,8 @@
         "immunohistochemistry"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Virologisk vævsstudie af hepatitis D; kutan vaskulit kun kontekst"
+      "flagged": "Virologisk vævsstudie af hepatitis D; kutan vaskulit kun kontekst",
+      "suggest_remove": true
     },
     {
       "pmid": "43047813",
@@ -8142,7 +8176,8 @@
         "Systemic sclerosis"
       ],
       "first_seen": "2026-11-23",
-      "flagged": "Bioprotese-mitralklapdegeneration; systemisk sklerose kun komorbiditet"
+      "flagged": "Bioprotese-mitralklapdegeneration; systemisk sklerose kun komorbiditet",
+      "suggest_remove": true
     },
     {
       "pmid": "43054885",
@@ -8571,7 +8606,8 @@
         "inebilizumab"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Neurologisk NMOSD-caseserie; SLE kun komorbiditet"
+      "flagged": "Neurologisk NMOSD-caseserie; SLE kun komorbiditet",
+      "suggest_remove": true
     },
     {
       "pmid": "43105092",
@@ -8757,7 +8793,8 @@
         "Uterine carcinosarcoma"
       ],
       "first_seen": "2026-11-23",
-      "flagged": "Gynækologisk onkologisk case; gout kun komorbiditet i anamnesen"
+      "flagged": "Gynækologisk onkologisk case; gout kun komorbiditet i anamnesen",
+      "suggest_remove": true
     },
     {
       "pmid": "43049021",
@@ -8987,7 +9024,8 @@
         "pyrexia of unknown origin"
       ],
       "first_seen": "2026-11-16",
-      "flagged": "HLH-case med nyreinfarkt; vaskulitisudredning negativ"
+      "flagged": "HLH-case med nyreinfarkt; vaskulitisudredning negativ",
+      "suggest_remove": true
     },
     {
       "pmid": "43021610",
@@ -9517,7 +9555,8 @@
         "thenar eminence"
       ],
       "first_seen": "2026-11-16",
-      "flagged": "Ortopædisk fibro-ossøs pseudotumor; fundet via nøgleordet 'myositis ossificans'"
+      "flagged": "Ortopædisk fibro-ossøs pseudotumor; fundet via nøgleordet 'myositis ossificans'",
+      "suggest_remove": true
     },
     {
       "pmid": "43016341",
@@ -9791,7 +9830,8 @@
         "total thyroidectomy"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Endokrinologisk case om Hashimoto-thyroiditis; ikke IgG4-relateret sygdom"
+      "flagged": "Endokrinologisk case om Hashimoto-thyroiditis; ikke IgG4-relateret sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "43094699",
@@ -9828,7 +9868,8 @@
         "therapeutic plasma exchange"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Hæmatologisk TTP-case; Sjögren kun komorbiditet"
+      "flagged": "Hæmatologisk TTP-case; Sjögren kun komorbiditet",
+      "suggest_remove": true
     },
     {
       "pmid": "43094828",
@@ -10049,7 +10090,8 @@
         "oxidative stress"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Præklinisk rottestudie i kollagen-induceret artrit; fundet via 'randomly assigned'"
+      "flagged": "Præklinisk rottestudie i kollagen-induceret artrit; fundet via 'randomly assigned'",
+      "suggest_remove": true
     },
     {
       "pmid": "43036711",
@@ -10096,7 +10138,8 @@
         "treatment persistence"
       ],
       "first_seen": "2026-11-23",
-      "flagged": "Militær dermatologisk psoriasis-kohorte; ingen artritdata"
+      "flagged": "Militær dermatologisk psoriasis-kohorte; ingen artritdata",
+      "suggest_remove": true
     },
     {
       "pmid": "43018517",
@@ -10376,7 +10419,8 @@
         "valve-in-valve"
       ],
       "first_seen": "2026-11-16",
-      "flagged": "Interventionel klapprocedure-case; SLE kun komorbiditet"
+      "flagged": "Interventionel klapprocedure-case; SLE kun komorbiditet",
+      "suggest_remove": true
     },
     {
       "pmid": "43015039",
@@ -10889,7 +10933,8 @@
         "β2 microglobulin"
       ],
       "first_seen": "2026-11-11",
-      "flagged": "CKD-prognosemarkører; ANCA kun én variabel blandt mange"
+      "flagged": "CKD-prognosemarkører; ANCA kun én variabel blandt mange",
+      "suggest_remove": true
     },
     {
       "pmid": "43008934",
@@ -11265,7 +11310,8 @@
         "pamiparib"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Onkologisk case om ovariecancer; Henoch-Schönlein-nefritis kun komorbiditet"
+      "flagged": "Onkologisk case om ovariecancer; Henoch-Schönlein-nefritis kun komorbiditet",
+      "suggest_remove": true
     },
     {
       "pmid": "43074953",
@@ -11372,7 +11418,8 @@
         "Splenic artery"
       ],
       "first_seen": "2026-11-16",
-      "flagged": "Radiologisk aneurismeruptur-case; vaskulitis kun udelukket differentialdiagnose"
+      "flagged": "Radiologisk aneurismeruptur-case; vaskulitis kun udelukket differentialdiagnose",
+      "suggest_remove": true
     },
     {
       "pmid": "43017186",
@@ -11444,7 +11491,8 @@
         "Travel medicine"
       ],
       "first_seen": "2026-11-11",
-      "flagged": "Importeret melioidose-case; ingen reumatologisk sygdom"
+      "flagged": "Importeret melioidose-case; ingen reumatologisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "43011523",
@@ -11624,7 +11672,8 @@
         "registry study"
       ],
       "first_seen": "2026-11-11",
-      "flagged": "Psoriasis-registerstudie om lægemiddeloverlevelse; ingen artritdata"
+      "flagged": "Psoriasis-registerstudie om lægemiddeloverlevelse; ingen artritdata",
+      "suggest_remove": true
     },
     {
       "pmid": "43000455",
@@ -11704,7 +11753,8 @@
         "vasculitis"
       ],
       "first_seen": "2026-12-07",
-      "flagged": "Neuroschistosomiasis med apopleksi; vaskulitscreening negativ"
+      "flagged": "Neuroschistosomiasis med apopleksi; vaskulitscreening negativ",
+      "suggest_remove": true
     },
     {
       "pmid": "43000185",
@@ -11936,7 +11986,8 @@
         "toripalimab"
       ],
       "first_seen": "2026-11-16",
-      "flagged": "Dermatologisk ICI-bivirkningscase; dermatomyositis kun nævnt som lighed"
+      "flagged": "Dermatologisk ICI-bivirkningscase; dermatomyositis kun nævnt som lighed",
+      "suggest_remove": true
     },
     {
       "pmid": "43030845",
@@ -12085,7 +12136,8 @@
         "hyperferritinemia"
       ],
       "first_seen": "2026-12-07",
-      "flagged": "Biokemisk HLH-caseserie; SLE kun i én af tre cases"
+      "flagged": "Biokemisk HLH-caseserie; SLE kun i én af tre cases",
+      "suggest_remove": true
     },
     {
       "pmid": "43075188",
@@ -12376,7 +12428,8 @@
         "Vascular recanalization"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Pædiatrisk carotisdissektion; ikke-inflammatorisk vaskulær sygdom"
+      "flagged": "Pædiatrisk carotisdissektion; ikke-inflammatorisk vaskulær sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42994866",
@@ -12601,7 +12654,8 @@
         "Surgical trends"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Lumbal fusionskohorte; RA kun baggrundsvariabel"
+      "flagged": "Lumbal fusionskohorte; RA kun baggrundsvariabel",
+      "suggest_remove": true
     },
     {
       "pmid": "43129433",
@@ -12788,7 +12842,8 @@
         "type 2 diabetes"
       ],
       "first_seen": "2026-11-16",
-      "flagged": "LLM-kostvejledningsstudie; gigt kun én af seks vignetdiagnoser"
+      "flagged": "LLM-kostvejledningsstudie; gigt kun én af seks vignetdiagnoser",
+      "suggest_remove": true
     },
     {
       "pmid": "43001865",
@@ -12868,7 +12923,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-11-11",
-      "flagged": "Anaplasmose-case; ankyloserende spondylitis kun baggrund for methotrexat"
+      "flagged": "Anaplasmose-case; ankyloserende spondylitis kun baggrund for methotrexat",
+      "suggest_remove": true
     },
     {
       "pmid": "43001851",
@@ -12959,7 +13015,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-11-09",
-      "flagged": "Sikkerhedsstudie af AMD-injektioner; ingen reumatisk sygdom"
+      "flagged": "Sikkerhedsstudie af AMD-injektioner; ingen reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42987229",
@@ -13519,7 +13576,8 @@
         "tumour bleeding"
       ],
       "first_seen": "2026-11-11",
-      "flagged": "Kutant angiosarkom-case; ingen reumatologisk sygdom"
+      "flagged": "Kutant angiosarkom-case; ingen reumatologisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42980467",
@@ -14579,7 +14637,8 @@
         "penalized regression"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Kritikbrev (RE:) om en anden artikel; ikke selvstændig evidens"
+      "flagged": "Kritikbrev (RE:) om en anden artikel; ikke selvstændig evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42977168",
@@ -14612,7 +14671,8 @@
         "hydroxychloroquine"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Svarbrev om en anden artikel; ikke selvstændig evidens"
+      "flagged": "Svarbrev om en anden artikel; ikke selvstændig evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42979850",
@@ -14794,7 +14854,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-11-09",
-      "flagged": "Statin-kardiovaskulær kohorte; RA kun justeringsvariabel"
+      "flagged": "Statin-kardiovaskulær kohorte; RA kun justeringsvariabel",
+      "suggest_remove": true
     },
     {
       "pmid": "42979837",
@@ -15050,7 +15111,8 @@
         "Therapeutics"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Studiedesign-artikel for planlagt forsøg; ingen resultater endnu"
+      "flagged": "Studiedesign-artikel for planlagt forsøg; ingen resultater endnu",
+      "suggest_remove": true
     },
     {
       "pmid": "42971497",
@@ -15213,7 +15275,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-11-09",
-      "flagged": "Tuberkuløs meningoencefalitis hos transplanteret; ingen reumatisk sygdom"
+      "flagged": "Tuberkuløs meningoencefalitis hos transplanteret; ingen reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42945519",
@@ -15497,7 +15560,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-11-30",
-      "flagged": "Oftalmologisk orbital myositis-case; ikke inflammatorisk myopati"
+      "flagged": "Oftalmologisk orbital myositis-case; ikke inflammatorisk myopati",
+      "suggest_remove": true
     },
     {
       "pmid": "43098594",
@@ -15802,7 +15866,8 @@
         "Tophaceous gout"
       ],
       "first_seen": "2026-11-23",
-      "flagged": "Hæmatologisk JAK2-variantcase; toføs gigt kun del af fænotypen"
+      "flagged": "Hæmatologisk JAK2-variantcase; toføs gigt kun del af fænotypen",
+      "suggest_remove": true
     },
     {
       "pmid": "43059159",
@@ -15970,7 +16035,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-11-16",
-      "flagged": "EBV-udslætscase; urtikariel vaskulitis kun differentialdiagnose"
+      "flagged": "EBV-udslætscase; urtikariel vaskulitis kun differentialdiagnose",
+      "suggest_remove": true
     },
     {
       "pmid": "43004654",
@@ -16165,7 +16231,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-11-09",
-      "flagged": "Editorial kommentar til eksisterende anbefalinger; ikke selv en retningslinje"
+      "flagged": "Editorial kommentar til eksisterende anbefalinger; ikke selv en retningslinje",
+      "suggest_remove": true
     },
     {
       "pmid": "42997184",
@@ -16208,7 +16275,8 @@
         "ubiquitin-specific protease 6 gene rearrangement"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Nodulær fasciitis med knoglelæsion; ortopædisk, ingen reumatisk sygdom"
+      "flagged": "Nodulær fasciitis med knoglelæsion; ortopædisk, ingen reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42968466",
@@ -16354,7 +16422,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-11-09",
-      "flagged": "Veterinær sepsis-billeddiagnostik hos hund; ingen reumatisk sygdom"
+      "flagged": "Veterinær sepsis-billeddiagnostik hos hund; ingen reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42971797",
@@ -16468,7 +16537,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-11-09",
-      "flagged": "Veterinær oftalmologisk hundecase; fundet via 'myositis'"
+      "flagged": "Veterinær oftalmologisk hundecase; fundet via 'myositis'",
+      "suggest_remove": true
     },
     {
       "pmid": "42971932",
@@ -16637,7 +16707,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-10-12",
-      "flagged": "Infektion ved rygmarvsstimulator; psoriasisartrit kun comorbiditet"
+      "flagged": "Infektion ved rygmarvsstimulator; psoriasisartrit kun comorbiditet",
+      "suggest_remove": true
     },
     {
       "pmid": "43115531",
@@ -16672,7 +16743,8 @@
         "superior mesenteric artery"
       ],
       "first_seen": "2026-12-07",
-      "flagged": "Postpartum mesenterietrombose; anti-Ro52 kun bifund"
+      "flagged": "Postpartum mesenterietrombose; anti-Ro52 kun bifund",
+      "suggest_remove": true
     },
     {
       "pmid": "43141664",
@@ -16758,7 +16830,8 @@
         "recurrent corneal erosion"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Oftalmologisk oversigt om autologe serumøjendråber; Sjögren kun én indikation"
+      "flagged": "Oftalmologisk oversigt om autologe serumøjendråber; Sjögren kun én indikation",
+      "suggest_remove": true
     },
     {
       "pmid": "43046910",
@@ -16804,7 +16877,8 @@
         "older people"
       ],
       "first_seen": "2026-11-23",
-      "flagged": "Generel muskuloskeletal smerteepidemiologi; reumatisk sygdom kun undergruppe"
+      "flagged": "Generel muskuloskeletal smerteepidemiologi; reumatisk sygdom kun undergruppe",
+      "suggest_remove": true
     },
     {
       "pmid": "43054824",
@@ -16988,7 +17062,8 @@
         "South America"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Veterinær Sarcocystis-case hos hund; fundet via 'myositis'"
+      "flagged": "Veterinær Sarcocystis-case hos hund; fundet via 'myositis'",
+      "suggest_remove": true
     },
     {
       "pmid": "42966493",
@@ -17273,7 +17348,8 @@
         "pyogenic spondylodiscitis"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Neurokirurgisk case om infektiøst aneurisme; fundet via 'spondylodiscitis'"
+      "flagged": "Neurokirurgisk case om infektiøst aneurisme; fundet via 'spondylodiscitis'",
+      "suggest_remove": true
     },
     {
       "pmid": "43031754",
@@ -17477,7 +17553,8 @@
         "systematic review"
       ],
       "first_seen": "2026-11-16",
-      "flagged": "Biomekanisk markørmodel-review; RA kun én af flere patientgrupper"
+      "flagged": "Biomekanisk markørmodel-review; RA kun én af flere patientgrupper",
+      "suggest_remove": true
     },
     {
       "pmid": "43012838",
@@ -17586,7 +17663,8 @@
         "sarcoidosis"
       ],
       "first_seen": "2026-11-11",
-      "flagged": "Intravaskulært lymfom-case; RA og sarkoidose kun komorbiditet"
+      "flagged": "Intravaskulært lymfom-case; RA og sarkoidose kun komorbiditet",
+      "suggest_remove": true
     },
     {
       "pmid": "42960890",
@@ -18110,7 +18188,8 @@
         "subacute thyroiditis"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Endokrinologisk thyroiditis-case ved Kikuchi-Fujimoto; ikke reumatologisk evidens"
+      "flagged": "Endokrinologisk thyroiditis-case ved Kikuchi-Fujimoto; ikke reumatologisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "43063456",
@@ -18191,7 +18270,8 @@
         "whole-exome sequencing"
       ],
       "first_seen": "2026-11-16",
-      "flagged": "Genetisk KBG-syndrom-case; gigt kun ét af flere syndromtræk"
+      "flagged": "Genetisk KBG-syndrom-case; gigt kun ét af flere syndromtræk",
+      "suggest_remove": true
     },
     {
       "pmid": "43021960",
@@ -18633,7 +18713,8 @@
         "posterior ocular disease"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Pædiatrisk HSV-2-øjeninfektion; efterligner kun uveit/vaskulit"
+      "flagged": "Pædiatrisk HSV-2-øjeninfektion; efterligner kun uveit/vaskulit",
+      "suggest_remove": true
     },
     {
       "pmid": "42957466",
@@ -18950,7 +19031,8 @@
         "pyrin inflammasome"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Hæmatologisk case-kontrolstudie i AML/MDS; MEFV-varianter kun eksponering"
+      "flagged": "Hæmatologisk case-kontrolstudie i AML/MDS; MEFV-varianter kun eksponering",
+      "suggest_remove": true
     },
     {
       "pmid": "43106853",
@@ -19263,7 +19345,8 @@
         "multiple sclerosis"
       ],
       "first_seen": "2026-11-16",
-      "flagged": "MS-komorbiditetsreview; RA og SLE kun blandt mange komorbiditeter"
+      "flagged": "MS-komorbiditetsreview; RA og SLE kun blandt mange komorbiditeter",
+      "suggest_remove": true
     },
     {
       "pmid": "42981725",
@@ -19761,7 +19844,8 @@
         "pharmacoepidemiology"
       ],
       "first_seen": "2026-11-11",
-      "flagged": "Lægemiddel-repurposing mod aldring; ingen reumatologisk sygdom"
+      "flagged": "Lægemiddel-repurposing mod aldring; ingen reumatologisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42967160",
@@ -20243,7 +20327,8 @@
         "thymoma"
       ],
       "first_seen": "2026-11-11",
-      "flagged": "Thymom-paraneoplastiske cases; SLE kun nævnt i baggrunden"
+      "flagged": "Thymom-paraneoplastiske cases; SLE kun nævnt i baggrunden",
+      "suggest_remove": true
     },
     {
       "pmid": "42932257",
@@ -20272,7 +20357,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-11-09",
-      "flagged": "Fibrøs pseudotumor i epididymis; urologisk, ingen reumatisk sygdom"
+      "flagged": "Fibrøs pseudotumor i epididymis; urologisk, ingen reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42929251",
@@ -20375,7 +20461,8 @@
         "Venous thrombosis"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Trombose ved nefrotisk syndrom; ingen reumatisk sygdom"
+      "flagged": "Trombose ved nefrotisk syndrom; ingen reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42934973",
@@ -20855,7 +20942,8 @@
         "rituximab"
       ],
       "first_seen": "2026-10-26",
-      "flagged": "Pemfigus (dermatologi); RA kun kilde til sikkerhedsdata"
+      "flagged": "Pemfigus (dermatologi); RA kun kilde til sikkerhedsdata",
+      "suggest_remove": true
     },
     {
       "pmid": "43080812",
@@ -21056,7 +21144,8 @@
         "Vasculitis"
       ],
       "first_seen": "2026-10-26",
-      "flagged": "VZV-vaskulopati med subduralt hæmatom; ikke reumatisk vaskulit"
+      "flagged": "VZV-vaskulopati med subduralt hæmatom; ikke reumatisk vaskulit",
+      "suggest_remove": true
     },
     {
       "pmid": "43141019",
@@ -21193,7 +21282,8 @@
         "umrah pilgrimage"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Infektiøs konjunktivit-case; SLE kun baggrundssygdom"
+      "flagged": "Infektiøs konjunktivit-case; SLE kun baggrundssygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "43106872",
@@ -21279,7 +21369,8 @@
         "non-ischemic cerebral enhancing lesions"
       ],
       "first_seen": "2026-11-23",
-      "flagged": "Komplikation efter carotisstent; inaktiv Takayasu vurderet uden årsagssammenhæng"
+      "flagged": "Komplikation efter carotisstent; inaktiv Takayasu vurderet uden årsagssammenhæng",
+      "suggest_remove": true
     },
     {
       "pmid": "43028624",
@@ -21647,7 +21738,8 @@
         "rhino-orbito-cerebral mucormycosis"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Mucormykose-caseserie; dermatomyositis hos én af ni patienter"
+      "flagged": "Mucormykose-caseserie; dermatomyositis hos én af ni patienter",
+      "suggest_remove": true
     },
     {
       "pmid": "42959941",
@@ -21751,7 +21843,8 @@
         "open cyst excision"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Ortopædisk case; RA kun nævnt som generel association"
+      "flagged": "Ortopædisk case; RA kun nævnt som generel association",
+      "suggest_remove": true
     },
     {
       "pmid": "42912780",
@@ -21850,7 +21943,8 @@
         "Upper Respiratory Infection"
       ],
       "first_seen": "2026-10-26",
-      "flagged": "Probiotika og nasalt mikrobiom; intet reumatologisk indhold"
+      "flagged": "Probiotika og nasalt mikrobiom; intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42909610",
@@ -21987,7 +22081,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-10-26",
-      "flagged": "Rotatorcuff-kirurgi (ortopædi); RA var eksklusionskriterium"
+      "flagged": "Rotatorcuff-kirurgi (ortopædi); RA var eksklusionskriterium",
+      "suggest_remove": true
     },
     {
       "pmid": "42919618",
@@ -22247,7 +22342,8 @@
         "tubercular myositis"
       ],
       "first_seen": "2026-11-16",
-      "flagged": "Tuberkuløs myositis-case; infektiøs, ikke inflammatorisk myopati"
+      "flagged": "Tuberkuløs myositis-case; infektiøs, ikke inflammatorisk myopati",
+      "suggest_remove": true
     },
     {
       "pmid": "43030352",
@@ -22449,7 +22545,8 @@
         "sex differences"
       ],
       "first_seen": "2026-10-26",
-      "flagged": "Atrieflimren-studie; intet reumatologisk indhold"
+      "flagged": "Atrieflimren-studie; intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42911255",
@@ -23276,7 +23373,8 @@
         "posterior atlantoaxial facet joint fusion (PALF)"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Rygkirurgisk teknikrapport; RA tilfældigt i én af tre cases"
+      "flagged": "Rygkirurgisk teknikrapport; RA tilfældigt i én af tre cases",
+      "suggest_remove": true
     },
     {
       "pmid": "42906732",
@@ -23510,7 +23608,8 @@
         "optic nerve"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Intraokulært lymfom-case; ingen reumatisk sygdom"
+      "flagged": "Intraokulært lymfom-case; ingen reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42978670",
@@ -24214,7 +24313,8 @@
         "Thyroid disorders"
       ],
       "first_seen": "2026-10-26",
-      "flagged": "Endometriose; autoimmun komorbiditet, ikke reumatisk sygdom"
+      "flagged": "Endometriose; autoimmun komorbiditet, ikke reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "43054709",
@@ -24317,7 +24417,8 @@
         "thrombotic storm"
       ],
       "first_seen": "2026-11-23",
-      "flagged": "Postpartum trombose ved Factor V Leiden; antifosfolipid-antistoffer negative"
+      "flagged": "Postpartum trombose ved Factor V Leiden; antifosfolipid-antistoffer negative",
+      "suggest_remove": true
     },
     {
       "pmid": "42973781",
@@ -24512,7 +24613,8 @@
         "transfusion-related acute lung injury"
       ],
       "first_seen": "2026-10-26",
-      "flagged": "Alveolær blødning efter polytrauma; vaskulit kun udelukket"
+      "flagged": "Alveolær blødning efter polytrauma; vaskulit kun udelukket",
+      "suggest_remove": true
     },
     {
       "pmid": "42897330",
@@ -24648,7 +24750,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-10-26",
-      "flagged": "Metodologisk kritik af andre publikationer; ikke primær evidens"
+      "flagged": "Metodologisk kritik af andre publikationer; ikke primær evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42912042",
@@ -24746,7 +24849,8 @@
         "rhabdomyolysis"
       ],
       "first_seen": "2026-11-23",
-      "flagged": "Influenza-associeret rabdomyolyse; myositis-antistoffer negative"
+      "flagged": "Influenza-associeret rabdomyolyse; myositis-antistoffer negative",
+      "suggest_remove": true
     },
     {
       "pmid": "43048709",
@@ -25054,7 +25158,8 @@
         "TriNetX"
       ],
       "first_seen": "2026-10-26",
-      "flagged": "Demyeliniserende CNS-sygdom (MOGAD/NMOSD); ikke reumatisk sygdom"
+      "flagged": "Demyeliniserende CNS-sygdom (MOGAD/NMOSD); ikke reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42888447",
@@ -25131,7 +25236,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-10-19",
-      "flagged": "Forfatterbesvarelse på læserbrev; ikke primær evidens"
+      "flagged": "Forfatterbesvarelse på læserbrev; ikke primær evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42892577",
@@ -25388,7 +25494,8 @@
         "prodrome"
       ],
       "first_seen": "2026-10-19",
-      "flagged": "Udfald er multipel sklerose/NMOSD, ikke reumatisk sygdom"
+      "flagged": "Udfald er multipel sklerose/NMOSD, ikke reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42892152",
@@ -25524,7 +25631,8 @@
         "tendinopathy"
       ],
       "first_seen": "2026-11-23",
-      "flagged": "Hormonbehandling og rotator cuff-tendinopati; RA kun matchningsvariabel"
+      "flagged": "Hormonbehandling og rotator cuff-tendinopati; RA kun matchningsvariabel",
+      "suggest_remove": true
     },
     {
       "pmid": "42946795",
@@ -26323,7 +26431,8 @@
         "light chain proximal tubulopathy"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Nyrecase ved monoklonal gammopati; MPO-ANCA tilfældigt fund"
+      "flagged": "Nyrecase ved monoklonal gammopati; MPO-ANCA tilfældigt fund",
+      "suggest_remove": true
     },
     {
       "pmid": "42941518",
@@ -26863,7 +26972,8 @@
         "obinutuzumab"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Nefrologisk caseserie; kun 2 af 8 patienter havde lupus nefritis"
+      "flagged": "Nefrologisk caseserie; kun 2 af 8 patienter havde lupus nefritis",
+      "suggest_remove": true
     },
     {
       "pmid": "43006119",
@@ -26910,7 +27020,8 @@
         "transtibial amputation"
       ],
       "first_seen": "2026-11-11",
-      "flagged": "Ortopædkirurgisk hoftecase; systemisk sklerose kun komorbiditet"
+      "flagged": "Ortopædkirurgisk hoftecase; systemisk sklerose kun komorbiditet",
+      "suggest_remove": true
     },
     {
       "pmid": "42959841",
@@ -27185,7 +27296,8 @@
         "sentinel clot sign"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Veterinær retsmedicinsk hundecase; fundet via 'Canis lupus familiaris'"
+      "flagged": "Veterinær retsmedicinsk hundecase; fundet via 'Canis lupus familiaris'",
+      "suggest_remove": true
     },
     {
       "pmid": "42953264",
@@ -27999,7 +28111,8 @@
         "systemic lupus erythematosus"
       ],
       "first_seen": "2026-11-16",
-      "flagged": "Gastrointestinal kirurgisk case; SLE og APS kun baggrundssygdom"
+      "flagged": "Gastrointestinal kirurgisk case; SLE og APS kun baggrundssygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42947834",
@@ -28235,7 +28348,8 @@
         "resistance training"
       ],
       "first_seen": "2026-10-26",
-      "flagged": "Hæmofil artropati; ingen inflammatorisk reumatisk sygdom"
+      "flagged": "Hæmofil artropati; ingen inflammatorisk reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42867423",
@@ -28316,7 +28430,8 @@
         "sweet's syndrome"
       ],
       "first_seen": "2026-10-19",
-      "flagged": "Sweets syndrom-case (dermatologi); ingen reumatisk sygdom"
+      "flagged": "Sweets syndrom-case (dermatologi); ingen reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42869051",
@@ -28881,7 +28996,8 @@
         "Subcutaneous abscess"
       ],
       "first_seen": "2026-10-19",
-      "flagged": "Paradokse reaktioner ved tuberkulose; ikke reumatisk sygdom"
+      "flagged": "Paradokse reaktioner ved tuberkulose; ikke reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42863888",
@@ -29119,7 +29235,8 @@
         "vascular neoplasms"
       ],
       "first_seen": "2026-10-12",
-      "flagged": "GVHD-associeret angiomatose; sklerodermiform GVHD, ikke systemisk sklerose"
+      "flagged": "GVHD-associeret angiomatose; sklerodermiform GVHD, ikke systemisk sklerose",
+      "suggest_remove": true
     },
     {
       "pmid": "42860326",
@@ -29154,7 +29271,8 @@
         "renal insufficiency"
       ],
       "first_seen": "2026-10-12",
-      "flagged": "Dermatopatologisk iododerma-case; vaskulit kun differentialdiagnose"
+      "flagged": "Dermatopatologisk iododerma-case; vaskulit kun differentialdiagnose",
+      "suggest_remove": true
     },
     {
       "pmid": "42898461",
@@ -29408,7 +29526,8 @@
         "reactive vasculopathy"
       ],
       "first_seen": "2026-11-23",
-      "flagged": "Mycosis fungoides med livedo racemosa; reaktiv vaskulopati, ikke primær vaskulitis"
+      "flagged": "Mycosis fungoides med livedo racemosa; reaktiv vaskulopati, ikke primær vaskulitis",
+      "suggest_remove": true
     },
     {
       "pmid": "43068255",
@@ -29576,7 +29695,8 @@
         "skin and subcutaneous adverse events"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Hudbivirkninger ved GLP-1-agonister; vaskulit kun én af mange"
+      "flagged": "Hudbivirkninger ved GLP-1-agonister; vaskulit kun én af mange",
+      "suggest_remove": true
     },
     {
       "pmid": "42926194",
@@ -29623,7 +29743,8 @@
         "ustekinumab"
       ],
       "first_seen": "2026-10-26",
-      "flagged": "Hudbivirkninger ved Crohns sygdom; ikke reumatisk sygdom"
+      "flagged": "Hudbivirkninger ved Crohns sygdom; ikke reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42909277",
@@ -30238,7 +30359,8 @@
         "paeoniflorin"
       ],
       "first_seen": "2026-10-12",
-      "flagged": "Netværksfarmakologisk review af paeoniflorin; præklinisk, ikke klinisk evidens"
+      "flagged": "Netværksfarmakologisk review af paeoniflorin; præklinisk, ikke klinisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42942472",
@@ -30470,7 +30592,8 @@
         "podocytopathy"
       ],
       "first_seen": "2026-10-26",
-      "flagged": "Autoimmun encefalitis; lupus kun usikker differentialdiagnose"
+      "flagged": "Autoimmun encefalitis; lupus kun usikker differentialdiagnose",
+      "suggest_remove": true
     },
     {
       "pmid": "42922823",
@@ -31132,7 +31255,8 @@
         "pharmacokinetics"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Fase I-farmakokinetik hos raske frivillige; ingen reumatisk population"
+      "flagged": "Fase I-farmakokinetik hos raske frivillige; ingen reumatisk population",
+      "suggest_remove": true
     },
     {
       "pmid": "42908785",
@@ -31507,7 +31631,8 @@
         "pregnancy"
       ],
       "first_seen": "2026-10-19",
-      "flagged": "Multipel sklerose-cases; intet reumatologisk indhold"
+      "flagged": "Multipel sklerose-cases; intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42843284",
@@ -31679,7 +31804,8 @@
         "hypertension"
       ],
       "first_seen": "2026-10-12",
-      "flagged": "Kalcificeret aortabuestenose; aterosklerose, ikke aortitis"
+      "flagged": "Kalcificeret aortabuestenose; aterosklerose, ikke aortitis",
+      "suggest_remove": true
     },
     {
       "pmid": "42842351",
@@ -31755,7 +31881,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-10-12",
-      "flagged": "Kutan tuberkulose (lupus vulgaris); navnesammenfald, ikke lupus erythematosus"
+      "flagged": "Kutan tuberkulose (lupus vulgaris); navnesammenfald, ikke lupus erythematosus",
+      "suggest_remove": true
     },
     {
       "pmid": "42843583",
@@ -31807,7 +31934,8 @@
         "venous thromboembolism"
       ],
       "first_seen": "2026-10-12",
-      "flagged": "Postpartum venøs trombose-kohorte; intet reumatologisk indhold"
+      "flagged": "Postpartum venøs trombose-kohorte; intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42843716",
@@ -31853,7 +31981,8 @@
         "Systemic lupus erythematosus"
       ],
       "first_seen": "2026-10-12",
-      "flagged": "Dyreforsøg (musemodel); præklinisk, ikke klinisk evidens"
+      "flagged": "Dyreforsøg (musemodel); præklinisk, ikke klinisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42842542",
@@ -32168,7 +32297,8 @@
         "pleural tissue debris"
       ],
       "first_seen": "2026-10-26",
-      "flagged": "Pleuradræn-diagnostik ved malign effusion; RA kun baggrund"
+      "flagged": "Pleuradræn-diagnostik ved malign effusion; RA kun baggrund",
+      "suggest_remove": true
     },
     {
       "pmid": "42838839",
@@ -32345,7 +32475,8 @@
         "thoracic endovascular aortic repair"
       ],
       "first_seen": "2026-10-12",
-      "flagged": "Infektiøs aortitis (Clostridium septicum); ikke inflammatorisk reumatisk sygdom"
+      "flagged": "Infektiøs aortitis (Clostridium septicum); ikke inflammatorisk reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42838704",
@@ -32409,7 +32540,8 @@
         "Surgery"
       ],
       "first_seen": "2026-10-12",
-      "flagged": "Immunrelateret colitis-case; myositis kun i anamnesen"
+      "flagged": "Immunrelateret colitis-case; myositis kun i anamnesen",
+      "suggest_remove": true
     },
     {
       "pmid": "42838700",
@@ -32488,7 +32620,8 @@
         "registries"
       ],
       "first_seen": "2026-10-12",
-      "flagged": "Nyrebiopsispektrum i Etiopien; nefrologisk, intet reumatologisk fokus"
+      "flagged": "Nyrebiopsispektrum i Etiopien; nefrologisk, intet reumatologisk fokus",
+      "suggest_remove": true
     },
     {
       "pmid": "42839202",
@@ -32619,7 +32752,8 @@
         "Uric acid excretion"
       ],
       "first_seen": "2026-12-07",
-      "flagged": "Urinsyreudskillelse og nyreskade i befolkningskohorte; ikke gigtsygdom"
+      "flagged": "Urinsyreudskillelse og nyreskade i befolkningskohorte; ikke gigtsygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "43071748",
@@ -32910,7 +33044,8 @@
         "Stroke"
       ],
       "first_seen": "2026-10-26",
-      "flagged": "Neurobrucellose med absces; vaskulit kun differentialdiagnose"
+      "flagged": "Neurobrucellose med absces; vaskulit kun differentialdiagnose",
+      "suggest_remove": true
     },
     {
       "pmid": "42927145",
@@ -34007,7 +34142,8 @@
         "palliative care"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Infektiøs gasdannende myositis; ikke inflammatorisk myopati"
+      "flagged": "Infektiøs gasdannende myositis; ikke inflammatorisk myopati",
+      "suggest_remove": true
     },
     {
       "pmid": "42830356",
@@ -34204,7 +34340,8 @@
         "Vertebral artery"
       ],
       "first_seen": "2026-10-19",
-      "flagged": "Tilfældigt fundet karvariant; ikke lupus-evidens"
+      "flagged": "Tilfældigt fundet karvariant; ikke lupus-evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42831156",
@@ -34241,7 +34378,8 @@
         "respiratory-onset mnd"
       ],
       "first_seen": "2026-10-12",
-      "flagged": "Motorneuronsygdom-case; RA kun ubehandlet comorbiditet"
+      "flagged": "Motorneuronsygdom-case; RA kun ubehandlet comorbiditet",
+      "suggest_remove": true
     },
     {
       "pmid": "42827375",
@@ -34965,7 +35103,8 @@
         "pulmonary hypertension"
       ],
       "first_seen": "2026-10-05",
-      "flagged": "ILD-pulmonal hypertension case-serie; RA-ILD kun én af fire patienter"
+      "flagged": "ILD-pulmonal hypertension case-serie; RA-ILD kun én af fire patienter",
+      "suggest_remove": true
     },
     {
       "pmid": "43105187",
@@ -35070,7 +35209,8 @@
         "wunderlich syndrome"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Antikoagulationsrelateret nyreblødning; tidligere vaskulit kun baggrund"
+      "flagged": "Antikoagulationsrelateret nyreblødning; tidligere vaskulit kun baggrund",
+      "suggest_remove": true
     },
     {
       "pmid": "42967085",
@@ -35105,7 +35245,8 @@
         "statin-associated myopathy"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Statin-rabdomyolyse-case; toksisk, ikke inflammatorisk myopati"
+      "flagged": "Statin-rabdomyolyse-case; toksisk, ikke inflammatorisk myopati",
+      "suggest_remove": true
     },
     {
       "pmid": "42963169",
@@ -35473,7 +35614,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-10-26",
-      "flagged": "Sevofluran-induceret alveolær blødning; vaskulit kun nævnt generelt"
+      "flagged": "Sevofluran-induceret alveolær blødning; vaskulit kun nævnt generelt",
+      "suggest_remove": true
     },
     {
       "pmid": "42919818",
@@ -35810,7 +35952,8 @@
         "probe"
       ],
       "first_seen": "2026-10-19",
-      "flagged": "Kemisk probe-udvikling (Vanin-1); ikke klinisk reumatologi"
+      "flagged": "Kemisk probe-udvikling (Vanin-1); ikke klinisk reumatologi",
+      "suggest_remove": true
     },
     {
       "pmid": "42863421",
@@ -35941,7 +36084,8 @@
         "subscapularis"
       ],
       "first_seen": "2026-10-12",
-      "flagged": "Myositis ossificans-case; match på nøgleordet 'myositis'"
+      "flagged": "Myositis ossificans-case; match på nøgleordet 'myositis'",
+      "suggest_remove": true
     },
     {
       "pmid": "42851928",
@@ -35987,7 +36131,8 @@
         "trapezium"
       ],
       "first_seen": "2026-10-12",
-      "flagged": "Myositis ossificans-case; match på nøgleordet 'myositis'"
+      "flagged": "Myositis ossificans-case; match på nøgleordet 'myositis'",
+      "suggest_remove": true
     },
     {
       "pmid": "42847960",
@@ -36229,7 +36374,8 @@
         "Visual pathway"
       ],
       "first_seen": "2026-10-05",
-      "flagged": "Oftalmologisk ICI-neuropati-case; vaskulit kun nævnt"
+      "flagged": "Oftalmologisk ICI-neuropati-case; vaskulit kun nævnt",
+      "suggest_remove": true
     },
     {
       "pmid": "42823119",
@@ -36702,7 +36848,8 @@
         "retinal ischaemia"
       ],
       "first_seen": "2026-12-07",
-      "flagged": "Retinal arterieokklusion med hyperbar ilt; temporal arteritis udelukket"
+      "flagged": "Retinal arterieokklusion med hyperbar ilt; temporal arteritis udelukket",
+      "suggest_remove": true
     },
     {
       "pmid": "43036485",
@@ -36827,7 +36974,8 @@
         "normal appendix histology"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Cannabis-hyperemesis/appendicitis-case; ingen reumatisk sygdom"
+      "flagged": "Cannabis-hyperemesis/appendicitis-case; ingen reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42965231",
@@ -37603,7 +37751,8 @@
         "Sugar-sweetened beverages"
       ],
       "first_seen": "2026-10-05",
-      "flagged": "Umbrella review om sukkerindtag; intet reumatologisk indhold"
+      "flagged": "Umbrella review om sukkerindtag; intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42816108",
@@ -37859,7 +38008,8 @@
         "transcatheter aortic valve replacement"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Kolesterolemboli-syndrom; vaskulit kun differentialdiagnose"
+      "flagged": "Kolesterolemboli-syndrom; vaskulit kun differentialdiagnose",
+      "suggest_remove": true
     },
     {
       "pmid": "42996638",
@@ -38172,7 +38322,8 @@
         "total parenteral nutrition"
       ],
       "first_seen": "2026-10-05",
-      "flagged": "Iskæmisk gastroduodenitis-case; vaskulit kun som ætiologi-kategori"
+      "flagged": "Iskæmisk gastroduodenitis-case; vaskulit kun som ætiologi-kategori",
+      "suggest_remove": true
     },
     {
       "pmid": "42819682",
@@ -38631,7 +38782,8 @@
         "septic shock"
       ],
       "first_seen": "2026-11-16",
-      "flagged": "Scrub typhus-case; vaskulitis kun nævnt som smertemekanisme"
+      "flagged": "Scrub typhus-case; vaskulitis kun nævnt som smertemekanisme",
+      "suggest_remove": true
     },
     {
       "pmid": "42953498",
@@ -38706,7 +38858,8 @@
         "vasculitis"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Spontan koronardissektion-case; ingen reumatisk diagnose"
+      "flagged": "Spontan koronardissektion-case; ingen reumatisk diagnose",
+      "suggest_remove": true
     },
     {
       "pmid": "42953855",
@@ -39238,7 +39391,8 @@
         "TriNetX"
       ],
       "first_seen": "2026-10-05",
-      "flagged": "Osteonekrose-risikostudie; reumatiske sygdomme ekskluderet fra kohorten"
+      "flagged": "Osteonekrose-risikostudie; reumatiske sygdomme ekskluderet fra kohorten",
+      "suggest_remove": true
     },
     {
       "pmid": "42805336",
@@ -40038,7 +40192,8 @@
         "rhabdomyolysis"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Galdeblære-empyem-case; rabdomyolyse, ikke inflammatorisk myopati"
+      "flagged": "Galdeblære-empyem-case; rabdomyolyse, ikke inflammatorisk myopati",
+      "suggest_remove": true
     },
     {
       "pmid": "42929981",
@@ -40777,7 +40932,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-09-28",
-      "flagged": "Nanosensor-kemi-review; gigt kun som biomarkør-kontekst"
+      "flagged": "Nanosensor-kemi-review; gigt kun som biomarkør-kontekst",
+      "suggest_remove": true
     },
     {
       "pmid": "42790339",
@@ -41434,7 +41590,8 @@
         "ulna"
       ],
       "first_seen": "2026-10-05",
-      "flagged": "Ortopædisk synostose-case; match på nøgleordet 'myositis'"
+      "flagged": "Ortopædisk synostose-case; match på nøgleordet 'myositis'",
+      "suggest_remove": true
     },
     {
       "pmid": "42809640",
@@ -41476,7 +41633,8 @@
         "thoracic-lumbar arthrodesis"
       ],
       "first_seen": "2026-10-05",
-      "flagged": "Anæstesi-/knoglecement-komplikation; RA kun comorbiditet"
+      "flagged": "Anæstesi-/knoglecement-komplikation; RA kun comorbiditet",
+      "suggest_remove": true
     },
     {
       "pmid": "42782449",
@@ -41571,7 +41729,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-09-28",
-      "flagged": "Kommentar til anden artikel, ikke primær evidens"
+      "flagged": "Kommentar til anden artikel, ikke primær evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42785957",
@@ -42213,7 +42372,8 @@
         "Target trial emulation"
       ],
       "first_seen": "2026-09-28",
-      "flagged": "Astma-biologika og øjenbivirkninger; intet reumatologisk indhold"
+      "flagged": "Astma-biologika og øjenbivirkninger; intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42782025",
@@ -42646,7 +42806,8 @@
         "lymphoma"
       ],
       "first_seen": "2026-10-26",
-      "flagged": "Thyroidealymfom ved Hashimoto; Sjögren/SLE kun komorbiditet"
+      "flagged": "Thyroidealymfom ved Hashimoto; Sjögren/SLE kun komorbiditet",
+      "suggest_remove": true
     },
     {
       "pmid": "42924374",
@@ -42685,7 +42846,8 @@
         "toxic megacolon"
       ],
       "first_seen": "2026-10-26",
-      "flagged": "Iskæmisk kolitis ved hæmokromatose; intet reumatologisk indhold"
+      "flagged": "Iskæmisk kolitis ved hæmokromatose; intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42894555",
@@ -43169,7 +43331,8 @@
         "Vasculitis"
       ],
       "first_seen": "2026-09-28",
-      "flagged": "Karkirurgiske onkologi-cases; vaskulit kun nøgleord"
+      "flagged": "Karkirurgiske onkologi-cases; vaskulit kun nøgleord",
+      "suggest_remove": true
     },
     {
       "pmid": "42773518",
@@ -43282,7 +43445,8 @@
         "Malignant disease and immunosuppression"
       ],
       "first_seen": "2026-09-28",
-      "flagged": "Onkologisk melanom-case; psoriasisartrit kun tilfældig"
+      "flagged": "Onkologisk melanom-case; psoriasisartrit kun tilfældig",
+      "suggest_remove": true
     },
     {
       "pmid": "42780678",
@@ -43703,7 +43867,8 @@
         "Serum IgG4"
       ],
       "first_seen": "2026-10-06",
-      "flagged": "Paragonimiasis-review; IgG4 kun differentialdiagnostisk markør"
+      "flagged": "Paragonimiasis-review; IgG4 kun differentialdiagnostisk markør",
+      "suggest_remove": true
     },
     {
       "pmid": "42764517",
@@ -44062,7 +44227,8 @@
         "systemic inflammation"
       ],
       "first_seen": "2026-09-28",
-      "flagged": "Parodontitis-immunologisk review; RA kun én af flere comorbiditeter"
+      "flagged": "Parodontitis-immunologisk review; RA kun én af flere comorbiditeter",
+      "suggest_remove": true
     },
     {
       "pmid": "42767235",
@@ -44289,7 +44455,8 @@
         "Type Ⅴ"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Aortakirurgisk teknikcase; Takayasu kun baggrundssygdom"
+      "flagged": "Aortakirurgisk teknikcase; Takayasu kun baggrundssygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42899060",
@@ -44644,7 +44811,8 @@
         "sjögren syndrome"
       ],
       "first_seen": "2026-10-26",
-      "flagged": "Pulmonalt DLBCL-case; Sjögren kun nøgleord"
+      "flagged": "Pulmonalt DLBCL-case; Sjögren kun nøgleord",
+      "suggest_remove": true
     },
     {
       "pmid": "42894855",
@@ -44909,7 +45077,8 @@
         "publications"
       ],
       "first_seen": "2026-10-05",
-      "flagged": "Bibliometrisk analyse af publikationstrends; ikke klinisk evidens"
+      "flagged": "Bibliometrisk analyse af publikationstrends; ikke klinisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42785113",
@@ -45694,7 +45863,8 @@
         "simultaneous heart-kidney transplantation"
       ],
       "first_seen": "2026-10-05",
-      "flagged": "Transplantationsafstødning-case; SLE kun baggrund"
+      "flagged": "Transplantationsafstødning-case; SLE kun baggrund",
+      "suggest_remove": true
     },
     {
       "pmid": "42824363",
@@ -45826,7 +45996,8 @@
         "real-world study"
       ],
       "first_seen": "2026-09-28",
-      "flagged": "Oftalmologisk AMD-lægemiddelsikkerhed; intet reumatologisk indhold"
+      "flagged": "Oftalmologisk AMD-lægemiddelsikkerhed; intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42796013",
@@ -46455,7 +46626,8 @@
         "treatment"
       ],
       "first_seen": "2026-10-05",
-      "flagged": "EBV-encefalitis case-serie; SLE kun comorbiditet hos én patient"
+      "flagged": "EBV-encefalitis case-serie; SLE kun comorbiditet hos én patient",
+      "suggest_remove": true
     },
     {
       "pmid": "42819104",
@@ -46646,7 +46818,8 @@
         "tacrolimus"
       ],
       "first_seen": "2026-09-21",
-      "flagged": "Lægemiddeludslæt hos transplanteret; dermatologi, ingen reumatisk sygdom"
+      "flagged": "Lægemiddeludslæt hos transplanteret; dermatologi, ingen reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42756645",
@@ -47013,7 +47186,8 @@
         "Rhinocerebral mucormycosis"
       ],
       "first_seen": "2026-09-28",
-      "flagged": "Invasiv svampeinfektion; GCA kun differentialdiagnostisk nævnt"
+      "flagged": "Invasiv svampeinfektion; GCA kun differentialdiagnostisk nævnt",
+      "suggest_remove": true
     },
     {
       "pmid": "42781278",
@@ -47665,7 +47839,8 @@
         "peritoneal dialysis complication"
       ],
       "first_seen": "2026-10-19",
-      "flagged": "Peritonealdialyse-kateterinfektion; lupusnefritis kun baggrund"
+      "flagged": "Peritonealdialyse-kateterinfektion; lupusnefritis kun baggrund",
+      "suggest_remove": true
     },
     {
       "pmid": "42840483",
@@ -47735,7 +47910,8 @@
         "ocular surface disease (OSD)"
       ],
       "first_seen": "2026-10-05",
-      "flagged": "Ayurvedisk tørre-øjne-case; eksplicit non-Sjögren"
+      "flagged": "Ayurvedisk tørre-øjne-case; eksplicit non-Sjögren",
+      "suggest_remove": true
     },
     {
       "pmid": "42807149",
@@ -48909,7 +49085,8 @@
         "Vessel shrinkage"
       ],
       "first_seen": "2026-09-21",
-      "flagged": "Moyamoya-sygdom; non-inflammatorisk vaskulopati, ikke vaskulit"
+      "flagged": "Moyamoya-sygdom; non-inflammatorisk vaskulopati, ikke vaskulit",
+      "suggest_remove": true
     },
     {
       "pmid": "42736785",
@@ -49279,7 +49456,8 @@
         "Viral reservoir"
       ],
       "first_seen": "2026-12-07",
-      "flagged": "HIV-protokolartikel om baricitinib; ingen reumatologisk population"
+      "flagged": "HIV-protokolartikel om baricitinib; ingen reumatologisk population",
+      "suggest_remove": true
     },
     {
       "pmid": "42924054",
@@ -49497,7 +49675,8 @@
         "usp6 gene rearrangement"
       ],
       "first_seen": "2026-10-12",
-      "flagged": "Myositis ossificans-case; match på nøgleordet 'myositis'"
+      "flagged": "Myositis ossificans-case; match på nøgleordet 'myositis'",
+      "suggest_remove": true
     },
     {
       "pmid": "42859102",
@@ -49856,7 +50035,8 @@
         "Posterior uveitis"
       ],
       "first_seen": "2026-12-07",
-      "flagged": "Oftalmologisk uveitis-caseserie; ingen systemisk reumatologisk sygdom"
+      "flagged": "Oftalmologisk uveitis-caseserie; ingen systemisk reumatologisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "43046149",
@@ -50152,7 +50332,8 @@
         "polyserositis"
       ],
       "first_seen": "2026-09-28",
-      "flagged": "Mykobakteriel infektion-case; ingen reumatisk sygdom"
+      "flagged": "Mykobakteriel infektion-case; ingen reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42783221",
@@ -50348,7 +50529,8 @@
         "rheumatoid arthritis"
       ],
       "first_seen": "2026-09-28",
-      "flagged": "Fytokemisk review om muskuloskeletale sygdomme; overvejende præklinisk"
+      "flagged": "Fytokemisk review om muskuloskeletale sygdomme; overvejende præklinisk",
+      "suggest_remove": true
     },
     {
       "pmid": "42733635",
@@ -51022,7 +51204,8 @@
         "ultraviolet signature"
       ],
       "first_seen": "2026-09-28",
-      "flagged": "Onkologisk melanom-case; SLE/Sjögren kun baggrund"
+      "flagged": "Onkologisk melanom-case; SLE/Sjögren kun baggrund",
+      "suggest_remove": true
     },
     {
       "pmid": "42751159",
@@ -51060,7 +51243,8 @@
         "mammals"
       ],
       "first_seen": "2026-09-21",
-      "flagged": "Vildtkamera-økologistudie; 'traps'-akronymsammenfald, intet reumatologisk"
+      "flagged": "Vildtkamera-økologistudie; 'traps'-akronymsammenfald, intet reumatologisk",
+      "suggest_remove": true
     },
     {
       "pmid": "42741609",
@@ -51218,7 +51402,8 @@
         "Xerostomia"
       ],
       "first_seen": "2026-09-14",
-      "flagged": "Protetisk tandbehandling; xerostomi overvejende stråleudløst, ikke Sjögren"
+      "flagged": "Protetisk tandbehandling; xerostomi overvejende stråleudløst, ikke Sjögren",
+      "suggest_remove": true
     },
     {
       "pmid": "42716747",
@@ -52351,7 +52536,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-09-14",
-      "flagged": "Spørgeskemaundersøgelse om rituximab ved pemfigus, dermatologi ikke reumatologi"
+      "flagged": "Spørgeskemaundersøgelse om rituximab ved pemfigus, dermatologi ikke reumatologi",
+      "suggest_remove": true
     },
     {
       "pmid": "42903883",
@@ -53123,7 +53309,8 @@
         "retroperitoneal fibrosis"
       ],
       "first_seen": "2026-10-06",
-      "flagged": "Kokain-GI-komplikationer review; retroperitoneal fibrose kun nævnt"
+      "flagged": "Kokain-GI-komplikationer review; retroperitoneal fibrose kun nævnt",
+      "suggest_remove": true
     },
     {
       "pmid": "42760948",
@@ -53175,7 +53362,8 @@
         "out-of-pocket expenditure"
       ],
       "first_seen": "2026-09-21",
-      "flagged": "Sundhedsøkonomisk review om indiske husholdninger; intet reumatologisk indhold"
+      "flagged": "Sundhedsøkonomisk review om indiske husholdninger; intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42752364",
@@ -53434,7 +53622,8 @@
         "Tuberculosis"
       ],
       "first_seen": "2026-09-07",
-      "flagged": "Endobronkial tuberkulose, intet reumatologisk indhold"
+      "flagged": "Endobronkial tuberkulose, intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42693943",
@@ -53516,7 +53705,8 @@
         "secondary intussusception"
       ],
       "first_seen": "2026-09-07",
-      "flagged": "Pædiatrisk invagination, intet reumatologisk indhold"
+      "flagged": "Pædiatrisk invagination, intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42700013",
@@ -53818,7 +54008,8 @@
         "Systematic review"
       ],
       "first_seen": "2026-09-07",
-      "flagged": "Ortopædisk protese-infektionsstudie, intet reumatologisk indhold"
+      "flagged": "Ortopædisk protese-infektionsstudie, intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "43086748",
@@ -53909,7 +54100,8 @@
         "Rheumatoid arthritis"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Oftalmologisk tårevejsstudie; RA kun nævnt som baggrund"
+      "flagged": "Oftalmologisk tårevejsstudie; RA kun nævnt som baggrund",
+      "suggest_remove": true
     },
     {
       "pmid": "43022328",
@@ -53985,7 +54177,8 @@
         "sudomotor dysfunction"
       ],
       "first_seen": "2026-10-05",
-      "flagged": "Motorneuronsygdom-mimic case; ingen reumatologisk sygdom"
+      "flagged": "Motorneuronsygdom-mimic case; ingen reumatologisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42829676",
@@ -54239,7 +54432,8 @@
         "nephropathy"
       ],
       "first_seen": "2026-09-21",
-      "flagged": "Anti-CNTN1-nodopati; neurologi/nefrologi, ikke reumatologi"
+      "flagged": "Anti-CNTN1-nodopati; neurologi/nefrologi, ikke reumatologi",
+      "suggest_remove": true
     },
     {
       "pmid": "42751105",
@@ -55117,7 +55311,8 @@
         "serotyping"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Veterinært erysipelas-udbrud hos fasaner; ingen reumatisk sygdom"
+      "flagged": "Veterinært erysipelas-udbrud hos fasaner; ingen reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42824625",
@@ -55264,7 +55459,8 @@
         "pulmonary hypertension"
       ],
       "first_seen": "2026-09-28",
-      "flagged": "Lungetransplantat-afstødning; intet reumatologisk indhold"
+      "flagged": "Lungetransplantat-afstødning; intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42779533",
@@ -55351,7 +55547,8 @@
         "tuberculosis"
       ],
       "first_seen": "2026-09-28",
-      "flagged": "Veterinær case (hund); ingen human reumatologi"
+      "flagged": "Veterinær case (hund); ingen human reumatologi",
+      "suggest_remove": true
     },
     {
       "pmid": "42717788",
@@ -55379,7 +55576,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-09-23",
-      "flagged": "Dyreforsøg (rotter); præklinisk, ikke klinisk evidens"
+      "flagged": "Dyreforsøg (rotter); præklinisk, ikke klinisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42764158",
@@ -55413,7 +55611,8 @@
         "severity of illness index"
       ],
       "first_seen": "2026-09-21",
-      "flagged": "Tryksårsstudie; ingen reumatisk sygdom i fokus"
+      "flagged": "Tryksårsstudie; ingen reumatisk sygdom i fokus",
+      "suggest_remove": true
     },
     {
       "pmid": "42756675",
@@ -56039,7 +56238,8 @@
         "psoriasis"
       ],
       "first_seen": "2026-09-14",
-      "flagged": "Dermatologisk biomarkør-survey; kutan lupus kun én af fem hudsygdomme"
+      "flagged": "Dermatologisk biomarkør-survey; kutan lupus kun én af fem hudsygdomme",
+      "suggest_remove": true
     },
     {
       "pmid": "42725830",
@@ -56134,7 +56334,8 @@
         "Treatment outcome"
       ],
       "first_seen": "2026-09-14",
-      "flagged": "Ortopædisk hoftealloplastik-teknik, ikke reumatologisk evidens"
+      "flagged": "Ortopædisk hoftealloplastik-teknik, ikke reumatologisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42713343",
@@ -56256,7 +56457,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-09-07",
-      "flagged": "Spørgeskemaundersøgelse om ligestillingsinitiativer i specialet, ikke sygdomsevidens"
+      "flagged": "Spørgeskemaundersøgelse om ligestillingsinitiativer i specialet, ikke sygdomsevidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42687199",
@@ -56416,7 +56618,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-09-07",
-      "flagged": "Kongenit vaskulær hudmalformation, ikke autoimmun/inflammatorisk"
+      "flagged": "Kongenit vaskulær hudmalformation, ikke autoimmun/inflammatorisk",
+      "suggest_remove": true
     },
     {
       "pmid": "42701838",
@@ -56526,7 +56729,8 @@
         "whole genome sequencing"
       ],
       "first_seen": "2026-09-07",
-      "flagged": "Veterinær case-rapport (hund), ikke humanmedicin"
+      "flagged": "Veterinær case-rapport (hund), ikke humanmedicin",
+      "suggest_remove": true
     },
     {
       "pmid": "42690102",
@@ -56701,7 +56905,8 @@
         "multimorbidity"
       ],
       "first_seen": "2026-09-07",
-      "flagged": "Fokus på geriatrisk depression/folkesundhed; reumatiske sygdomme kun bipersoner blandt mange MSD-comorbiditeter"
+      "flagged": "Fokus på geriatrisk depression/folkesundhed; reumatiske sygdomme kun bipersoner blandt mange MSD-comorbiditeter",
+      "suggest_remove": true
     },
     {
       "pmid": "42679991",
@@ -57040,7 +57245,8 @@
         "UMOD gene variations"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Nefrogenetisk UMOD-caseserie; hyperurikæmi og gigt kun fænotypetræk"
+      "flagged": "Nefrogenetisk UMOD-caseserie; hyperurikæmi og gigt kun fænotypetræk",
+      "suggest_remove": true
     },
     {
       "pmid": "43079314",
@@ -57127,7 +57333,8 @@
         "Superior sagittal sinus thrombosis"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Hæmatologisk case om sinustrombose ved hæmoglobin S-D; intet reumatologisk indhold"
+      "flagged": "Hæmatologisk case om sinustrombose ved hæmoglobin S-D; intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "43079328",
@@ -57177,7 +57384,8 @@
         "rapidly progressive glomerulonephritis"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Nefrologisk biopsiregister fra Indien; lupus nefritis kun én diagnose blandt mange"
+      "flagged": "Nefrologisk biopsiregister fra Indien; lupus nefritis kun én diagnose blandt mange",
+      "suggest_remove": true
     },
     {
       "pmid": "43073887",
@@ -57487,7 +57695,8 @@
         "young adult"
       ],
       "first_seen": "2026-10-05",
-      "flagged": "Spinalt epiduralt hæmatom-case; intet reumatologisk indhold"
+      "flagged": "Spinalt epiduralt hæmatom-case; intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42819643",
@@ -57805,7 +58014,8 @@
         "toripalimab"
       ],
       "first_seen": "2026-09-21",
-      "flagged": "Checkpoint-inhibitor myasthenia gravis-case; neurologi, ikke reumatologi"
+      "flagged": "Checkpoint-inhibitor myasthenia gravis-case; neurologi, ikke reumatologi",
+      "suggest_remove": true
     },
     {
       "pmid": "42741524",
@@ -58010,7 +58220,8 @@
         "stapokibart"
       ],
       "first_seen": "2026-09-07",
-      "flagged": "Atopisk dermatitis-lignende ansigtsdermatoser, dermatologi ikke reumatologi"
+      "flagged": "Atopisk dermatitis-lignende ansigtsdermatoser, dermatologi ikke reumatologi",
+      "suggest_remove": true
     },
     {
       "pmid": "42671358",
@@ -58283,7 +58494,8 @@
         "Subretinal fluid"
       ],
       "first_seen": "2026-11-30",
-      "flagged": "Oftalmologisk single-cell-case om nethindeløsning; SLE kun baggrund"
+      "flagged": "Oftalmologisk single-cell-case om nethindeløsning; SLE kun baggrund",
+      "suggest_remove": true
     },
     {
       "pmid": "42813085",
@@ -58318,7 +58530,8 @@
         "non-seminomatous germ cell tumor"
       ],
       "first_seen": "2026-10-05",
-      "flagged": "Bleomycin-udslæt case; reumatisk sygdom kun nævnt i forbifarten"
+      "flagged": "Bleomycin-udslæt case; reumatisk sygdom kun nævnt i forbifarten",
+      "suggest_remove": true
     },
     {
       "pmid": "42818848",
@@ -58639,7 +58852,8 @@
         "uveitis"
       ],
       "first_seen": "2026-10-05",
-      "flagged": "HTLV-1-uveitis-case; retinal vaskulit, ikke systemisk vaskulit"
+      "flagged": "HTLV-1-uveitis-case; retinal vaskulit, ikke systemisk vaskulit",
+      "suggest_remove": true
     },
     {
       "pmid": "42739718",
@@ -59175,7 +59389,8 @@
         "Vaginal cancer"
       ],
       "first_seen": "2026-10-26",
-      "flagged": "irAE-encefalopati ved vaginalcancer; intet reumatologisk indhold"
+      "flagged": "irAE-encefalopati ved vaginalcancer; intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42898020",
@@ -59829,7 +60044,8 @@
         "subarachnoid hemorrhage"
       ],
       "first_seen": "2026-09-07",
-      "flagged": "PsA kun tilfældig anamnese; emnet er intrakranielt aneurisme/SAH"
+      "flagged": "PsA kun tilfældig anamnese; emnet er intrakranielt aneurisme/SAH",
+      "suggest_remove": true
     },
     {
       "pmid": "42683433",
@@ -60053,7 +60269,8 @@
         "real-world study"
       ],
       "first_seen": "2026-09-07",
-      "flagged": "Overvejende artrose/ortopædisk smertepopulation (RA 2,6%, gigt 1,6%)"
+      "flagged": "Overvejende artrose/ortopædisk smertepopulation (RA 2,6%, gigt 1,6%)",
+      "suggest_remove": true
     },
     {
       "pmid": "42665181",
@@ -60086,6 +60303,7 @@
         "phlebotomine"
       ],
       "flagged": "Veterinær/vektorbåren leishmaniasis-undersøgelse; intet reumatologisk indhold",
+      "suggest_remove": true,
       "first_seen": "2026-08-28"
     },
     {
@@ -60508,6 +60726,7 @@
       ],
       "keywords": [],
       "flagged": "Renal angiomyolipom-case uden sammenhæng med reumatisk sygdom",
+      "suggest_remove": true,
       "first_seen": "2026-08-28"
     },
     {
@@ -60541,6 +60760,7 @@
         "Retina"
       ],
       "flagged": "Oftalmologisk kirurgisk case-serie uden specifik reumatologisk diagnose",
+      "suggest_remove": true,
       "first_seen": "2026-08-28"
     },
     {
@@ -60836,7 +61056,8 @@
         "itraconazole treatment"
       ],
       "first_seen": "2026-09-28",
-      "flagged": "Svampeinfektion i hud; 'lupus vulgaris' er navnesammenfald"
+      "flagged": "Svampeinfektion i hud; 'lupus vulgaris' er navnesammenfald",
+      "suggest_remove": true
     },
     {
       "pmid": "42661072",
@@ -60865,6 +61086,7 @@
       ],
       "keywords": [],
       "flagged": "Myggebekæmpelsesforsøg mod Buruli-ulcus; intet reumatologisk indhold",
+      "suggest_remove": true,
       "first_seen": "2026-08-27"
     },
     {
@@ -61172,7 +61394,8 @@
         "Topical medication"
       ],
       "first_seen": "2026-10-26",
-      "flagged": "RCVS efter imiquimod; vasokonstriktion, ikke vaskulit"
+      "flagged": "RCVS efter imiquimod; vasokonstriktion, ikke vaskulit",
+      "suggest_remove": true
     },
     {
       "pmid": "42725246",
@@ -62275,7 +62498,8 @@
         "retinal hemorrhage"
       ],
       "first_seen": "2026-09-14",
-      "flagged": "Myelomatose med hyperviskositet; Sjögren kun comorbiditet"
+      "flagged": "Myelomatose med hyperviskositet; Sjögren kun comorbiditet",
+      "suggest_remove": true
     },
     {
       "pmid": "42712522",
@@ -62318,7 +62542,8 @@
         "otitis media"
       ],
       "first_seen": "2026-09-14",
-      "flagged": "Infektionsudløst carotisaneurisme, ikke systemisk vaskulit"
+      "flagged": "Infektionsudløst carotisaneurisme, ikke systemisk vaskulit",
+      "suggest_remove": true
     },
     {
       "pmid": "42670379",
@@ -62568,6 +62793,7 @@
         "Rheumatology"
       ],
       "flagged": "Meningsindlæg om RA-retningslinjer, ikke selve en retningslinje",
+      "suggest_remove": true,
       "first_seen": "2026-08-25"
     },
     {
@@ -62902,7 +63128,8 @@
         "vasculitis"
       ],
       "first_seen": "2026-09-07",
-      "flagged": "Rickettsieinfektion, intet reumatologisk indhold"
+      "flagged": "Rickettsieinfektion, intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42635291",
@@ -63161,7 +63388,8 @@
         "systemic lupus erythematosus"
       ],
       "first_seen": "2026-09-28",
-      "flagged": "Myelomatose/CAR-T-case; SLE kun tilfældig comorbiditet"
+      "flagged": "Myelomatose/CAR-T-case; SLE kun tilfældig comorbiditet",
+      "suggest_remove": true
     },
     {
       "pmid": "42631726",
@@ -63511,7 +63739,8 @@
         "tuberculid"
       ],
       "first_seen": "2026-09-28",
-      "flagged": "Kutan tuberkulose-case; ingen reumatisk sygdom"
+      "flagged": "Kutan tuberkulose-case; ingen reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42791575",
@@ -64975,6 +65204,7 @@
         "sex concordance"
       ],
       "flagged": "off-topic: diagnostic-accuracy vignette study across 5 unrelated conditions (SLE is only one of five), not SLE-specific evidence",
+      "suggest_remove": true,
       "first_seen": "2026-08-20"
     },
     {
@@ -66002,6 +66232,7 @@
         "wildlife"
       ],
       "flagged": "off-topic: wolf taxonomy paper, 'lupus' in title refers to Canis lupus, not human lupus erythematosus",
+      "suggest_remove": true,
       "first_seen": "2026-08-19"
     },
     {
@@ -66287,7 +66518,8 @@
         "vancomycin"
       ],
       "first_seen": "2026-09-21",
-      "flagged": "Retinal vaskulit efter kataraktkirurgi; oftalmologisk, ikke systemisk vaskulit"
+      "flagged": "Retinal vaskulit efter kataraktkirurgi; oftalmologisk, ikke systemisk vaskulit",
+      "suggest_remove": true
     },
     {
       "pmid": "42756842",
@@ -66560,6 +66792,7 @@
         "vasculitis"
       ],
       "flagged": "Veterinært case-rapport (søer), ikke humanmedicin",
+      "suggest_remove": true,
       "first_seen": "2026-08-18"
     },
     {
@@ -66777,6 +67010,7 @@
         "primary sclerosing cholangitis"
       ],
       "flagged": "off-topic: AIH/PSC-renal overlap case explicitly without a systemic rheumatic disease diagnosis (SLE etc. ruled out)",
+      "suggest_remove": true,
       "first_seen": "2026-08-18"
     },
     {
@@ -67051,7 +67285,8 @@
         "Psoralen"
       ],
       "first_seen": "2026-11-16",
-      "flagged": "Pædiatrisk urteleverskade-case; RA kun nævnt som indikation for planten"
+      "flagged": "Pædiatrisk urteleverskade-case; RA kun nævnt som indikation for planten",
+      "suggest_remove": true
     },
     {
       "pmid": "43021353",
@@ -67087,7 +67322,8 @@
         "Therapeutics"
       ],
       "first_seen": "2026-11-16",
-      "flagged": "Præklinisk nanopartikel-review; kun dyre- og in vitro-modeller"
+      "flagged": "Præklinisk nanopartikel-review; kun dyre- og in vitro-modeller",
+      "suggest_remove": true
     },
     {
       "pmid": "42606328",
@@ -67230,7 +67466,8 @@
         "ranolazine"
       ],
       "first_seen": "2026-09-21",
-      "flagged": "Lyme-relateret koronar ektasi; kardiologi, vaskulit kun formodet"
+      "flagged": "Lyme-relateret koronar ektasi; kardiologi, vaskulit kun formodet",
+      "suggest_remove": true
     },
     {
       "pmid": "42751465",
@@ -67265,7 +67502,8 @@
         "gastrointestinal bleeding"
       ],
       "first_seen": "2026-09-21",
-      "flagged": "Gastroenterologisk case-serie; RA kun tilfældig comorbiditet"
+      "flagged": "Gastroenterologisk case-serie; RA kun tilfældig comorbiditet",
+      "suggest_remove": true
     },
     {
       "pmid": "42699906",
@@ -67377,6 +67615,7 @@
         "Vector"
       ],
       "flagged": "off-topic: keyword collision — 'trap' refers to CDC mosquito light traps in a vector-surveillance study, not TRAPS periodic syndrome",
+      "suggest_remove": true,
       "first_seen": "2026-08-17"
     },
     {
@@ -67406,6 +67645,7 @@
       ],
       "keywords": [],
       "flagged": "off-topic: keyword collision — 'traps' refers to schistosome cercariae traps in water, not TRAPS periodic syndrome",
+      "suggest_remove": true,
       "first_seen": "2026-08-17"
     },
     {
@@ -67755,6 +67995,7 @@
         "Red flags"
       ],
       "flagged": "off-topic: general LBP red-flag epidemiology; ankylosing spondylitis is one of many incidental red-flag diagnoses (0.02% prevalence), not the study's subject",
+      "suggest_remove": true,
       "first_seen": "2026-08-17"
     },
     {
@@ -68390,7 +68631,8 @@
         "Switch"
       ],
       "first_seen": "2026-11-11",
-      "flagged": "Øjenstudie om AMD-behandlingsskift; vaskulitis kun nævnt som bivirkning"
+      "flagged": "Øjenstudie om AMD-behandlingsskift; vaskulitis kun nævnt som bivirkning",
+      "suggest_remove": true
     },
     {
       "pmid": "42707816",
@@ -68424,7 +68666,8 @@
         "tirabrutinib"
       ],
       "first_seen": "2026-09-14",
-      "flagged": "Komplikation til CNS-lymfombehandling, ingen reumatisk sygdom"
+      "flagged": "Komplikation til CNS-lymfombehandling, ingen reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42687155",
@@ -69214,6 +69457,7 @@
         "Vasculitis"
       ],
       "flagged": "off-topic: CNS tuberculosis case series; 'vasculitis' is one incidental TB complication mentioned, not a rheumatologic vasculitis",
+      "suggest_remove": true,
       "first_seen": "2026-08-13"
     },
     {
@@ -69595,7 +69839,8 @@
         "ventilator-associated pneumonia"
       ],
       "first_seen": "2026-09-14",
-      "flagged": "Minocyklin-udslæt case; lupus kun nævnt i forbifarten"
+      "flagged": "Minocyklin-udslæt case; lupus kun nævnt i forbifarten",
+      "suggest_remove": true
     },
     {
       "pmid": "42730195",
@@ -69724,6 +69969,7 @@
         "real world evidence"
       ],
       "flagged": "Alopecia areata/glaukom-kohorte uden for digestens reumatologiske fokus",
+      "suggest_remove": true,
       "first_seen": "2026-08-12"
     },
     {
@@ -70456,7 +70702,8 @@
         "Total elbow arthroplasty"
       ],
       "first_seen": "2026-09-28",
-      "flagged": "Albueprotese-studie; intet reumatologisk indhold"
+      "flagged": "Albueprotese-studie; intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42761229",
@@ -71746,7 +71993,8 @@
         "pelvic trauma"
       ],
       "first_seen": "2026-09-07",
-      "flagged": "Posttraumatisk heterotop ossifikation, ikke autoimmun/inflammatorisk reumatisk sygdom"
+      "flagged": "Posttraumatisk heterotop ossifikation, ikke autoimmun/inflammatorisk reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42639233",
@@ -72762,7 +73010,8 @@
         "Therapeutic drug monitoring"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Mucormykose hos stamcelletransplanterede; ingen reumatisk sygdom"
+      "flagged": "Mucormykose hos stamcelletransplanterede; ingen reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42983528",
@@ -72806,7 +73055,8 @@
         "Pathology"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Veterinær klostridiel myonekrose hos kvæg; fundet via 'myositis'"
+      "flagged": "Veterinær klostridiel myonekrose hos kvæg; fundet via 'myositis'",
+      "suggest_remove": true
     },
     {
       "pmid": "42983545",
@@ -73103,7 +73353,8 @@
         "rhabdomyolysis"
       ],
       "first_seen": "2026-09-14",
-      "flagged": "Influenza-rhabdomyolyse case, intet reumatologisk indhold"
+      "flagged": "Influenza-rhabdomyolyse case, intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42699549",
@@ -73151,7 +73402,8 @@
         "symmetrical peripheral gangrene"
       ],
       "first_seen": "2026-09-07",
-      "flagged": "Malaria-associeret gangræn; reumatisk hjertesygdom kun tilfældig anamnese"
+      "flagged": "Malaria-associeret gangræn; reumatisk hjertesygdom kun tilfældig anamnese",
+      "suggest_remove": true
     },
     {
       "pmid": "42649007",
@@ -74068,7 +74320,8 @@
         "Wildlife rehabilitation"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Veterinært ulvemikrobiom-studie; fundet via 'Canis lupus'"
+      "flagged": "Veterinært ulvemikrobiom-studie; fundet via 'Canis lupus'",
+      "suggest_remove": true
     },
     {
       "pmid": "42972550",
@@ -74178,7 +74431,8 @@
         "optic nerve infiltration"
       ],
       "first_seen": "2026-09-07",
-      "flagged": "RA kun tilfældig comorbiditet; emnet er CRVO/oftalmologi"
+      "flagged": "RA kun tilfældig comorbiditet; emnet er CRVO/oftalmologi",
+      "suggest_remove": true
     },
     {
       "pmid": "42620669",
@@ -74227,6 +74481,7 @@
         "ocular surface"
       ],
       "flagged": "off-topic: general-population dry eye epidemiology cohort; only 5.1% had autoimmune/rheumatic disease, not Sjögren-specific",
+      "suggest_remove": true,
       "first_seen": "2026-08-06"
     },
     {
@@ -74872,7 +75127,8 @@
         "Workforce capacity"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Nefrologisk servicesurvey (UK); ikke reumatologisk evidens"
+      "flagged": "Nefrologisk servicesurvey (UK); ikke reumatologisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42968045",
@@ -75141,7 +75397,8 @@
         "rituximab"
       ],
       "first_seen": "2026-09-07",
-      "flagged": "Evans syndrom + dissemineret sklerose, ingen kerne-reumatologisk diagnosegruppe"
+      "flagged": "Evans syndrom + dissemineret sklerose, ingen kerne-reumatologisk diagnosegruppe",
+      "suggest_remove": true
     },
     {
       "pmid": "42699819",
@@ -75311,6 +75568,7 @@
         "rhabdomyolysis"
       ],
       "flagged": "off-topic: anti-MOG encephalitis (FLAMES) case; systemic vasculitis was considered and ruled out, final diagnosis is postictal purpura/rhabdomyolysis",
+      "suggest_remove": true,
       "first_seen": "2026-08-05"
     },
     {
@@ -75777,7 +76035,8 @@
         "Purine metabolism"
       ],
       "first_seen": "2026-09-23",
-      "flagged": "Fjerkræernæringsstudie (gæslinger); ikke humanmedicin"
+      "flagged": "Fjerkræernæringsstudie (gæslinger); ikke humanmedicin",
+      "suggest_remove": true
     },
     {
       "pmid": "42695104",
@@ -75928,7 +76187,8 @@
         "lupus miliaris disseminatus faciei"
       ],
       "first_seen": "2026-09-07",
-      "flagged": "Lupus miliaris disseminatus faciei er en granulomatøs dermatose, ikke systemisk lupus erythematosus, trods navnet"
+      "flagged": "Lupus miliaris disseminatus faciei er en granulomatøs dermatose, ikke systemisk lupus erythematosus, trods navnet",
+      "suggest_remove": true
     },
     {
       "pmid": "42654395",
@@ -78053,6 +78313,7 @@
       ],
       "keywords": [],
       "flagged": "Neurologisk case; alle autoimmune/reumatologiske serologier negative, diagnose uden relation til reumatisk sygdom",
+      "suggest_remove": true,
       "first_seen": "2026-08-01"
     },
     {
@@ -79670,7 +79931,8 @@
         "wells disease"
       ],
       "first_seen": "2026-09-07",
-      "flagged": "Wells syndrom (eosinofil cellulitis), dermatologisk, ikke en kerne-reumatologisk diagnose"
+      "flagged": "Wells syndrom (eosinofil cellulitis), dermatologisk, ikke en kerne-reumatologisk diagnose",
+      "suggest_remove": true
     },
     {
       "pmid": "42638134",
@@ -80558,7 +80820,8 @@
         "Psychopathology"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Neurologisk case (GBS/encefalitis); RA kun tidligere sygehistorie"
+      "flagged": "Neurologisk case (GBS/encefalitis); RA kun tidligere sygehistorie",
+      "suggest_remove": true
     },
     {
       "pmid": "42871301",
@@ -81553,6 +81816,7 @@
         "Total hip arthroplasty"
       ],
       "flagged": "Meta-analyse om nerveskade efter hoftealloplastik; RA kun en insignifikant kovariat",
+      "suggest_remove": true,
       "first_seen": "2026-07-29"
     },
     {
@@ -82142,7 +82406,8 @@
         "Uveitis"
       ],
       "first_seen": "2026-11-09",
-      "flagged": "Arvelig retinal degeneration; vaskulit kun et billeddiagnostisk fund"
+      "flagged": "Arvelig retinal degeneration; vaskulit kun et billeddiagnostisk fund",
+      "suggest_remove": true
     },
     {
       "pmid": "42928109",
@@ -82234,7 +82499,8 @@
         "vanishing bile duct syndrome"
       ],
       "first_seen": "2026-10-06",
-      "flagged": "Lægemiddelinduceret kolestase-case; IgG4-RD kun differentialdiagnose"
+      "flagged": "Lægemiddelinduceret kolestase-case; IgG4-RD kun differentialdiagnose",
+      "suggest_remove": true
     },
     {
       "pmid": "42582152",
@@ -83206,6 +83472,7 @@
         "putaminal hemorrhage"
       ],
       "flagged": "Apopleksi-case uden reumatologisk/vaskulitisk diagnose, formentlig fejltræf",
+      "suggest_remove": true,
       "first_seen": "2026-07-27"
     },
     {
@@ -84315,7 +84582,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-10-05",
-      "flagged": "Kutan sarkoidose efter pembrolizumab; match på 'lupus pernio'"
+      "flagged": "Kutan sarkoidose efter pembrolizumab; match på 'lupus pernio'",
+      "suggest_remove": true
     },
     {
       "pmid": "42492835",
@@ -86822,7 +87090,8 @@
         "tick-borne infection"
       ],
       "first_seen": "2026-09-07",
-      "flagged": "Skovflåtbåren encefalitis-case; RA/methotrexat kun bipersonlig comorbiditet"
+      "flagged": "Skovflåtbåren encefalitis-case; RA/methotrexat kun bipersonlig comorbiditet",
+      "suggest_remove": true
     },
     {
       "pmid": "42626702",
@@ -87569,6 +87838,7 @@
         "Ulcer"
       ],
       "flagged": "off-topic: Martorell hypertensive ischemic ulcer case; vasculitis explicitly excluded by histopathology, only a differential mentioned",
+      "suggest_remove": true,
       "first_seen": "2026-07-18"
     },
     {
@@ -87652,7 +87922,8 @@
         "transforming growth factor-β1 (TGF-β1)"
       ],
       "first_seen": "2026-09-23",
-      "flagged": "Dyreforsøg (musemodel); præklinisk, ikke klinisk evidens"
+      "flagged": "Dyreforsøg (musemodel); præklinisk, ikke klinisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42631051",
@@ -88031,7 +88302,8 @@
         "viral encephalitis"
       ],
       "first_seen": "2026-11-16",
-      "flagged": "Powassan-virusmyositis; infektiøs neurologi, ikke reumatologi"
+      "flagged": "Powassan-virusmyositis; infektiøs neurologi, ikke reumatologi",
+      "suggest_remove": true
     },
     {
       "pmid": "42604208",
@@ -89120,7 +89392,8 @@
         "Spyglass DS"
       ],
       "first_seen": "2026-10-06",
-      "flagged": "Endoskopisk galdevejsdiagnostik; IgG4-RD kun differentialdiagnose"
+      "flagged": "Endoskopisk galdevejsdiagnostik; IgG4-RD kun differentialdiagnose",
+      "suggest_remove": true
     },
     {
       "pmid": "42577920",
@@ -90090,7 +90363,8 @@
         "pathologic complete response"
       ],
       "first_seen": "2026-09-23",
-      "flagged": "Ventrikelkræft-studie; intet reumatologisk indhold"
+      "flagged": "Ventrikelkræft-studie; intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42569525",
@@ -90891,7 +91165,8 @@
         "subtotal cholecystectomy"
       ],
       "first_seen": "2026-10-06",
-      "flagged": "Kirurgisk galdevejsteknik-case; intet IgG4-RD-indhold"
+      "flagged": "Kirurgisk galdevejsteknik-case; intet IgG4-RD-indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42399917",
@@ -91467,7 +91742,8 @@
         "microscopic polyangiitis"
       ],
       "first_seen": "2026-10-12",
-      "flagged": "Luftvejsstentning ved central obstruktion; intet reumatologisk indhold"
+      "flagged": "Luftvejsstentning ved central obstruktion; intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42845074",
@@ -92572,7 +92848,8 @@
         "shoulder"
       ],
       "first_seen": "2026-09-23",
-      "flagged": "Veterinær studie (hunde); ikke humanmedicin"
+      "flagged": "Veterinær studie (hunde); ikke humanmedicin",
+      "suggest_remove": true
     },
     {
       "pmid": "42360790",
@@ -95232,7 +95509,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-10-06",
-      "flagged": "Levertransplantation ved Budd-Chiari; RPF kun kirurgisk forhold"
+      "flagged": "Levertransplantation ved Budd-Chiari; RPF kun kirurgisk forhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42491879",
@@ -96061,7 +96339,8 @@
         "Situs inversus totalis"
       ],
       "first_seen": "2026-09-07",
-      "flagged": "Kardiologisk procedure-case, intet reumatologisk indhold"
+      "flagged": "Kardiologisk procedure-case, intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42535093",
@@ -96323,7 +96602,8 @@
         "tumor heterogeneity"
       ],
       "first_seen": "2026-09-23",
-      "flagged": "Onkologisk ADC-oversigt; intet reumatologisk indhold"
+      "flagged": "Onkologisk ADC-oversigt; intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42756545",
@@ -97555,7 +97835,8 @@
         "vitamin B12"
       ],
       "first_seen": "2026-09-23",
-      "flagged": "Dyreforsøg (mus); præklinisk, ikke klinisk evidens"
+      "flagged": "Dyreforsøg (mus); præklinisk, ikke klinisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42229607",
@@ -97692,7 +97973,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-09-23",
-      "flagged": "Diabetisk retinopati-studie; oftalmologi, intet reumatologisk indhold"
+      "flagged": "Diabetisk retinopati-studie; oftalmologi, intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "42585436",
@@ -98626,7 +98908,8 @@
         "Scleroderma, Systemic"
       ],
       "first_seen": "2026-09-23",
-      "flagged": "Dyreforsøg (mus); præklinisk, ikke klinisk evidens"
+      "flagged": "Dyreforsøg (mus); præklinisk, ikke klinisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42540042",
@@ -98874,7 +99157,8 @@
         "rheumatoid arthritis"
       ],
       "first_seen": "2026-09-23",
-      "flagged": "Dyreforsøg (rotter); præklinisk, ikke klinisk evidens"
+      "flagged": "Dyreforsøg (rotter); præklinisk, ikke klinisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42175562",
@@ -99236,7 +99520,8 @@
         "neutrophil extra cellular traps"
       ],
       "first_seen": "2026-09-23",
-      "flagged": "Eksperimentel inflammationsmodel hos raske; ingen reumatisk sygdom"
+      "flagged": "Eksperimentel inflammationsmodel hos raske; ingen reumatisk sygdom",
+      "suggest_remove": true
     },
     {
       "pmid": "42161318",
@@ -100822,7 +101107,8 @@
         "ulcerative colitis"
       ],
       "first_seen": "2026-09-07",
-      "flagged": "Kutane manifestationer af IBD, dermatologi/gastroenterologi ikke reumatologi"
+      "flagged": "Kutane manifestationer af IBD, dermatologi/gastroenterologi ikke reumatologi",
+      "suggest_remove": true
     },
     {
       "pmid": "42522483",
@@ -101250,7 +101536,8 @@
         "Sjögren's syndrome"
       ],
       "first_seen": "2026-09-23",
-      "flagged": "Dyreforsøg (mus); præklinisk, ikke klinisk evidens"
+      "flagged": "Dyreforsøg (mus); præklinisk, ikke klinisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42097215",
@@ -101287,7 +101574,8 @@
         "Traffic-related air pollution"
       ],
       "first_seen": "2026-09-23",
-      "flagged": "Trafikforurening/blodtryk; 'TRAPs'-akronymsammenfald, intet reumatologisk"
+      "flagged": "Trafikforurening/blodtryk; 'TRAPs'-akronymsammenfald, intet reumatologisk",
+      "suggest_remove": true
     },
     {
       "pmid": "41838419",
@@ -103096,7 +103384,8 @@
         "triptolide derivative"
       ],
       "first_seen": "2026-09-23",
-      "flagged": "Dyreforsøg (mus); præklinisk, ikke klinisk evidens"
+      "flagged": "Dyreforsøg (mus); præklinisk, ikke klinisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42604313",
@@ -103406,7 +103695,8 @@
         "metastatic hormone-sensitive prostate cancer"
       ],
       "first_seen": "2026-09-23",
-      "flagged": "Prostatakræft-studie; 'traps PARP1'-sammenfald, intet reumatologisk"
+      "flagged": "Prostatakræft-studie; 'traps PARP1'-sammenfald, intet reumatologisk",
+      "suggest_remove": true
     },
     {
       "pmid": "41979792",
@@ -104587,7 +104877,8 @@
         "propylthiouracil"
       ],
       "first_seen": "2026-10-06",
-      "flagged": "Lægemiddelinduceret pankreatitis-case; IgG4 kun nævnt"
+      "flagged": "Lægemiddelinduceret pankreatitis-case; IgG4 kun nævnt",
+      "suggest_remove": true
     },
     {
       "pmid": "42042191",
@@ -104671,7 +104962,8 @@
         "rutin-chitosan-pectin nanoparticles"
       ],
       "first_seen": "2026-09-23",
-      "flagged": "Dyreforsøg (adjuvansartrit hos dyr); præklinisk, ikke klinisk evidens"
+      "flagged": "Dyreforsøg (adjuvansartrit hos dyr); præklinisk, ikke klinisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "41932981",
@@ -104709,7 +105001,8 @@
         "Vector density"
       ],
       "first_seen": "2026-09-23",
-      "flagged": "Malaria-myggenetstudie; 'traps'-akronymsammenfald, intet reumatologisk"
+      "flagged": "Malaria-myggenetstudie; 'traps'-akronymsammenfald, intet reumatologisk",
+      "suggest_remove": true
     },
     {
       "pmid": "42540139",
@@ -106217,7 +106510,8 @@
         "systemic sclerosis"
       ],
       "first_seen": "2026-09-23",
-      "flagged": "Dyreforsøg (mus); præklinisk, ikke klinisk evidens"
+      "flagged": "Dyreforsøg (mus); præklinisk, ikke klinisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "41872105",
@@ -106293,7 +106587,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-09-23",
-      "flagged": "Trakomstudie i Etiopien; 'traps'-sammenfald, intet reumatologisk"
+      "flagged": "Trakomstudie i Etiopien; 'traps'-sammenfald, intet reumatologisk",
+      "suggest_remove": true
     },
     {
       "pmid": "41932224",
@@ -106641,7 +106936,8 @@
         "Rheumatoid arthritis"
       ],
       "first_seen": "2026-09-23",
-      "flagged": "Dyreforsøg (rotter); præklinisk, ikke klinisk evidens"
+      "flagged": "Dyreforsøg (rotter); præklinisk, ikke klinisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "41865948",
@@ -107012,7 +107308,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-09-23",
-      "flagged": "Dyreforsøg (rotter); præklinisk, ikke klinisk evidens"
+      "flagged": "Dyreforsøg (rotter); præklinisk, ikke klinisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42682341",
@@ -111200,7 +111497,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-10-12",
-      "flagged": "Nationalt nyrebiopsiregister; nefrologisk, ikke reumatologisk fokus"
+      "flagged": "Nationalt nyrebiopsiregister; nefrologisk, ikke reumatologisk fokus",
+      "suggest_remove": true
     },
     {
       "pmid": "42836498",
@@ -111400,7 +111698,8 @@
         "Substance Use Disorders"
       ],
       "first_seen": "2026-09-23",
-      "flagged": "GLP1-agonist-oversigt; diabetes/obesitas, ikke reumatologisk evidens"
+      "flagged": "GLP1-agonist-oversigt; diabetes/obesitas, ikke reumatologisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "42748322",
@@ -111436,7 +111735,8 @@
         "varicothrombophlebitis"
       ],
       "first_seen": "2026-09-21",
-      "flagged": "Åreknudekirurgi-case; arthritis urica kun tilfældig comorbiditet"
+      "flagged": "Åreknudekirurgi-case; arthritis urica kun tilfældig comorbiditet",
+      "suggest_remove": true
     },
     {
       "pmid": "42748316",
@@ -111482,7 +111782,8 @@
         "tropocollagen"
       ],
       "first_seen": "2026-09-21",
-      "flagged": "Kæbeled/kollagenregeneration, maxillofacialt ikke reumatologi"
+      "flagged": "Kæbeled/kollagenregeneration, maxillofacialt ikke reumatologi",
+      "suggest_remove": true
     },
     {
       "pmid": "42717453",
@@ -114394,7 +114695,8 @@
         "TCM"
       ],
       "first_seen": "2026-09-23",
-      "flagged": "Præklinisk fytokemi; ingen patienter, ikke klinisk evidens"
+      "flagged": "Præklinisk fytokemi; ingen patienter, ikke klinisk evidens",
+      "suggest_remove": true
     },
     {
       "pmid": "41316297",
@@ -116360,7 +116662,8 @@
         "vasculitis"
       ],
       "first_seen": "2026-09-07",
-      "flagged": "Herpes zoster ophthalmicus, infektiøs/oftalmologisk, intet reumatologisk indhold"
+      "flagged": "Herpes zoster ophthalmicus, infektiøs/oftalmologisk, intet reumatologisk indhold",
+      "suggest_remove": true
     },
     {
       "pmid": "41284548",
@@ -119908,7 +120211,8 @@
       ],
       "keywords": [],
       "first_seen": "2026-09-23",
-      "flagged": "Feasibility-studie uden resultatevidens; bør formentlig ekskluderes"
+      "flagged": "Feasibility-studie uden resultatevidens; bør formentlig ekskluderes",
+      "suggest_remove": true
     },
     {
       "pmid": "40726773",
