@@ -166,7 +166,11 @@ EVIDENCE_FILTERS = {
             ' OR "randomized clinical trial"[tiab] OR "randomised controlled trial"[tiab]'
             ' OR "randomised clinical trial"[tiab] OR "randomly assigned"[tiab]'
             ' OR "double-blind"[tiab] OR "placebo-controlled"[tiab])'),
-    "Guideline/consensus": '("Guideline"[pt] OR "Practice Guideline"[pt] OR "Consensus Development Conference"[pt] OR "recommendations"[ti])',
+    # guideline[ti] since 2026-12-07: "The 2026 BSR Guideline for ... SARD-ILD"
+    # (43039021) had no Guideline [pt] yet and no "recommendations" in its
+    # title. +1.3 records a week across PubMed.
+    "Guideline/consensus": ('("Guideline"[pt] OR "Practice Guideline"[pt] OR "Consensus Development Conference"[pt]'
+                            ' OR "recommendations"[ti] OR guideline[ti] OR guidelines[ti])'),
     "Evidence synthesis": '("Systematic Review"[pt] OR "Meta-Analysis"[pt])',
     "Observational": '("Observational Study"[pt] OR "cohort study"[tiab] OR "case-control"[tiab] OR registry[tiab])',
     "Clinical case/survey": '("Case Reports"[pt] OR "case series"[tiab] OR survey[tiab])',
@@ -294,8 +298,14 @@ EXCLUDE_TYPES = {"Preprint", "Published Erratum", "Retraction of Publication",
 # the author wrote it plural. Measured over the 24-month library the plural
 # arm matches no record at all, and over the run's own 136 hits it matches
 # that one Letter, so it costs nothing in recall.
+#
+# A title ending in "reply" is the other common shape -- "Dr. Singh et al
+# reply.", "Authors' reply.", Rheumatology (Oxford)'s "Comment on: X: reply."
+# -- and it arrives in bulk once the top journals are read in full. Measured
+# 2026-12-07: 35 titles in the tier-2 journals over 26 weeks end that way, all
+# 35 reply letters, and none of the 2942 library titles does.
 COMMENT_TITLE = re.compile(
-    r"^(comments? on|correspondence on|reply to|response to)\s*[:,\s]|^re\s*:",
+    r"^(comments? on|correspondence on|reply to|response to)\s*[:,\s]|^re\s*:|\breply\.?\s*$",
     re.IGNORECASE)
 
 # A protocol/feasibility/pilot paper describes a trial that hasn't produced
@@ -488,10 +498,24 @@ def _get(session: requests.Session, endpoint: str, params: dict, timeout: int):
     so what the parsers see is unchanged. A non-retryable error (a malformed
     query, say) still raises on the first attempt.
     """
+    return _request(session, "GET", endpoint, params, timeout)
+
+
+def _post(session: requests.Session, endpoint: str, params: dict, timeout: int):
+    """_get as a POST, for a term too long for a URL. Same retries."""
+    return _request(session, "POST", endpoint, params, timeout)
+
+
+def _request(session: requests.Session, method: str, endpoint: str, params: dict, timeout: int):
     delay = BACKOFF_START
     for attempt in range(1, MAX_ATTEMPTS + 1):
         try:
-            resp = session.get(f"{EUTILS}/{endpoint}", params=params, timeout=timeout)
+            if method == "POST":
+                # The session's own params (tool, email, api_key) still go on
+                # the URL, as requests does for every method.
+                resp = session.post(f"{EUTILS}/{endpoint}", data=params, timeout=timeout)
+            else:
+                resp = session.get(f"{EUTILS}/{endpoint}", params=params, timeout=timeout)
         except requests.exceptions.RequestException as exc:
             failure = exc
         else:
@@ -510,20 +534,35 @@ def _get(session: requests.Session, endpoint: str, params: dict, timeout: int):
         delay = min(delay * 2, BACKOFF_CAP)
 
 
-def _esearch(session: requests.Session, term: str, mindate: str, maxdate: str) -> list:
-    resp = _get(
+# esearch hands back at most this many PMIDs. It was 200, which a weekly query
+# never reached (26 was the largest on 2026-12-07) but a long window did,
+# silently: Jun-Sep 2026 had 1119 matching records missing from the library,
+# and any backfill over months would have truncated the same way. 9999 is
+# PubMed's own ceiling for a single esearch page.
+ESEARCH_RETMAX = 9999
+
+
+def _esearch(session: requests.Session, term: str, mindate: str, maxdate: str,
+             datetype: str = "edat") -> list:
+    """
+    datetype "edat" (Entrez date: the week a record first appears) for the
+    normal sweep; "mhda" (MeSH date) for the late-indexing pass -- see
+    PT_CLAUSES. The disease clauses OR'd together don't fit a GET URL in some
+    callers, so this POSTs.
+    """
+    resp = _post(
         session,
         "esearch.fcgi",
         {
             "db": "pubmed",
             "term": term,
-            "retmax": 200,
+            "retmax": ESEARCH_RETMAX,
             "retmode": "json",
-            "datetype": "edat",
+            "datetype": datetype,
             "mindate": mindate,
             "maxdate": maxdate,
         },
-        timeout=30,
+        timeout=60,
     )
     return resp.json().get("esearchresult", {}).get("idlist", [])
 
@@ -683,11 +722,49 @@ def most_specific_type(evidence_types) -> str:
     return sorted(evidence_types)[0]
 
 
+# The [pt] half of EVIDENCE_FILTERS. PubMed adds these at MeSH indexing,
+# weeks after a record's Entrez date, so a record that matches only through
+# one is invisible in its own week and -- searched by Entrez date -- never
+# again: 285 such records over the 12 weeks to 2026-12-07, 24 a week, among
+# them a phase III bimekizumab RCT (42860055). The late-indexing pass searches
+# these by MeSH date instead. No type is recorded for it: a [pt] tag is
+# decisive, so classify_evidence_type reads the type off the record itself.
+PT_CLAUSES = ('("Randomized Controlled Trial"[pt] OR "Guideline"[pt] OR "Practice Guideline"[pt]'
+              ' OR "Consensus Development Conference"[pt] OR "Systematic Review"[pt]'
+              ' OR "Meta-Analysis"[pt] OR "Observational Study"[pt] OR "Case Reports"[pt])')
+
+# Where AI reads everything relevant instead of what an evidence filter lets
+# through (owner's decision, 2026-12-07): the top rheumatology journals in
+# full, and in top-medical and other rheumatology journals every record a
+# disease query matches, whatever its type. Measured over 26 weeks the filters
+# had fetched 261 of 787 disease-matched records in seven top rheumatology
+# journals; a hand-labelled sample of the rest was 61% clinical evidence.
+# Tier 4 keeps the evidence filters: there, without them, 28% of a sample was
+# off topic altogether (insects, dogs, IBD) -- the disease queries' own false
+# positives, which the filters had been masking. Not tier 3 in full either:
+# BMC Musculoskelet Disord alone would add ~15 orthopaedic records a week.
+FULL_JOURNALS = sorted(TIER2_JOURNALS)
+ANY_TYPE_MAX_TIER = 3
+
+# A record found only by the tier paths matched no evidence query, so there is
+# no query-derived type to fall back on. It gets this placeholder and is marked
+# type_basis "default": the AI step must set its type (ROUTINE.md STEP 1).
+UNTYPED_FALLBACK = "Observational"
+
+
 def fetch_all_hits(days: int = 7, evidence_types: list = None) -> list:
     """
-    Runs the disease/evidence queries against PubMed for the past `days`
-    days (by Entrez date) and returns deduped hit dicts (no disease_group set --
-    that's assigned afterward by AI, per ROUTINE.md).
+    Runs the PubMed sweep for the past `days` days and returns deduped hit
+    dicts (no disease_group set -- that's assigned afterward by AI, per
+    ROUTINE.md). Four paths, each hit marked with the ones that found it in
+    `found_by`, and with `type_basis` ("pubmed" / "query" / "default") saying
+    where its evidence_type came from:
+      evidence     -- disease AND evidence filter, all journals (Entrez date)
+      late-indexed -- disease AND [pt] clauses, by MeSH date (PT_CLAUSES)
+      any-type     -- disease query alone, kept for tier <= ANY_TYPE_MAX_TIER
+      full-journal -- everything in FULL_JOURNALS (tier 2)
+    `found_by` and `type_basis` are for the run report and the AI step;
+    update_library doesn't store them.
 
     days: the weekly run does NOT pass the 7-day default -- it passes
     update_library.days_since_last_run(), which measures the gap back to the run
@@ -697,9 +774,11 @@ def fetch_all_hits(days: int = 7, evidence_types: list = None) -> list:
     recommendation.
 
     evidence_types: restrict to a subset of EVIDENCE_FILTERS' keys (e.g. for a
-    backfill covering a much longer window, where 60 queries would be slow).
-    Defaults to all 5 types, i.e. the normal weekly behavior.
+    backfill covering a much longer window). Given, it also turns the three
+    extra paths off -- a narrowed backfill asks for exactly those queries.
+    Omitted (the weekly run), all five types and all four paths.
     """
+    all_paths = evidence_types is None
     evidence_types = evidence_types or list(EVIDENCE_FILTERS.keys())
 
     today = datetime.now()
@@ -714,26 +793,56 @@ def fetch_all_hits(days: int = 7, evidence_types: list = None) -> list:
     # the whole set means the fallback below can pick the most specific one
     # rather than whichever query the loop happened to reach first.
     matched_types = {}
+    found_by = {}
+
+    def found(pmid, path):
+        found_by.setdefault(pmid, set()).add(path)
+
     for disease_term in DISEASE_QUERIES.values():
         for evidence_type in evidence_types:
             term = f"{disease_term} AND {EVIDENCE_FILTERS[evidence_type]} AND {LANGUAGE_FILTER}"
             for pmid in _esearch(session, term, mindate, maxdate):
                 matched_types.setdefault(pmid, set()).add(evidence_type)
+                found(pmid, "evidence")
             time.sleep(REQUEST_DELAY)
+
+    if all_paths:
+        for disease_term in DISEASE_QUERIES.values():
+            term = f"{disease_term} AND {PT_CLAUSES} AND {LANGUAGE_FILTER}"
+            for pmid in _esearch(session, term, mindate, maxdate, datetype="mhda"):
+                found(pmid, "late-indexed")
+            time.sleep(REQUEST_DELAY)
+            for pmid in _esearch(session, f"{disease_term} AND {LANGUAGE_FILTER}", mindate, maxdate):
+                found(pmid, "any-type")
+            time.sleep(REQUEST_DELAY)
+        journals = " OR ".join(f'"{j}"[ta]' for j in FULL_JOURNALS)
+        for pmid in _esearch(session, f"({journals}) AND {LANGUAGE_FILTER}", mindate, maxdate):
+            found(pmid, "full-journal")
+        time.sleep(REQUEST_DELAY)
 
     # Phase 2 -- fetch each PMID once. _parse_article prefers PubMed's own
     # PublicationType; the query-derived type is only its fallback.
     hits = []
-    pmids = list(matched_types)
+    pmids = list(found_by)
     for i in range(0, len(pmids), 200):
         root = _efetch(session, pmids[i:i + 200])
         time.sleep(REQUEST_DELAY)
         for pubmed_article in root.findall(".//PubmedArticle"):
             pmid = _text(pubmed_article.find(".//PMID"))
-            fallback = most_specific_type(matched_types.get(pmid) or evidence_types)
+            paths = found_by.get(pmid, set())
+            queried = matched_types.get(pmid)
+            fallback = most_specific_type(queried) if queried else UNTYPED_FALLBACK
             hit = _parse_article(pubmed_article, fallback)
-            if hit is not None:
-                hits.append(hit)
+            if hit is None:
+                continue
+            # The any-type path is only for tier 1-3: a tier-4 record it found
+            # stays out unless another path brought it in too.
+            if paths == {"any-type"} and hit["tier"] > ANY_TYPE_MAX_TIER:
+                continue
+            hit["found_by"] = sorted(paths)
+            hit["type_basis"] = ("pubmed" if has_decisive_type(hit["publication_types"])
+                                 else "query" if queried else "default")
+            hits.append(hit)
 
     return hits
 

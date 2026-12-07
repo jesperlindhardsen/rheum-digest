@@ -4,7 +4,8 @@
 Weekly rheumatology evidence digest. Runs autonomously, no prompts needed once set up.
 
 ## Architecture
-- **fetch_pubmed.py** (deterministic script): runs all 60 PubMed queries, parses XML —
+- **fetch_pubmed.py** (deterministic script): runs the PubMed sweep — 60 disease × evidence
+  queries plus three more paths (STEP 1, "Four search paths") — and parses XML —
   title/authors/dates/abstracts extracted verbatim, no AI involved
 - **AI**: reads each fetched hit and assigns `disease_groups` — labels only, never touches
   the fetched content. While it's already reading the hit, it also sanity-checks
@@ -153,7 +154,8 @@ knowing:
   - A record recovered this way carries the `first_seen` of the run that fetched it,
     not of the run that missed it. Don't backfill it to look otherwise; see the
     `first_seen` note in STEP 2.
-- `fetch_pubmed.py` runs all 60 queries (12 disease groups × 5 evidence types) via PubMed
+- `fetch_pubmed.py` runs the 60 disease × evidence queries (12 groups × 5 types) and,
+  since 2026-12-07, three further paths ("Four search paths" below) via PubMed
   E-utilities and parses results in code — title, journal, authors, PMID, date, and
   **structured abstract** (PubMed's labeled `AbstractText` sections — Background/Methods/
   Results/Conclusion — kept as separate `{label, text}` pairs) are extracted verbatim,
@@ -492,7 +494,40 @@ a measured save.
 
 Each record stores its `publication_types` so this stays auditable without re-fetching.
 
-### Recall audit, 2026-12-07 — measured, fixes proposed, NOT yet applied
+### Four search paths (since 2026-12-07)
+The owner's decision after the recall audit below: in the journals that matter, AI
+reads everything relevant instead of only what an evidence filter lets through;
+everywhere else the filters stay, with the audit's fixes. `fetch_all_hits()` now
+runs four paths, and marks each hit with the ones that found it (`found_by`):
+
+| path | what | journals |
+|---|---|---|
+| `evidence` | disease query AND evidence filter, by Entrez date (the old sweep) | all |
+| `late-indexed` | disease query AND the `[pt]` clauses (`PT_CLAUSES`), **by MeSH date** | all |
+| `any-type` | disease query alone, any article type | kept only for tier ≤ 3 |
+| `full-journal` | every article, no disease query | `FULL_JOURNALS` = the tier-2 list |
+
+- Tier 2 ("Top reumatologi", `TIER2_JOURNALS` — Nat Rev Rheumatol is one of them)
+  is read in full. Tier 1 and tier 3 are read whole within the disease queries.
+  Tier 3 is not read in full on purpose: BMC Musculoskelet Disord alone would add
+  ~15 orthopaedic records a week. Tier 4 keeps the evidence filters — there,
+  without them, 28% of a sample was off-topic (see the audit).
+- Expected volume: the dry run over the same 8 days as the 2026-12-07 run returned
+  266 hits against 124, **131 of them new** (tier 2: 49, tier 3: 51, tier 4: 31 — the
+  tier-4 ones all from the late-indexed path). Plan on ~250 hits and ~130 to label a week.
+- `_esearch` now POSTs and keeps up to 9999 PMIDs (`ESEARCH_RETMAX`, was 200), so a
+  long window can't silently truncate any more.
+- `guideline[ti]`/`guidelines[ti]` joined the Guideline filter (+1.3/wk).
+- `COMMENT_TITLE` now also drops a title ending in "reply" — the bulk shape of reply
+  letters once the top journals are read in full (35 of 35 in tier 2 over 26 weeks;
+  no library title ends that way).
+- Every hit carries `type_basis`: `pubmed` (a decisive PublicationType), `query` (the
+  evidence query that found it) or **`default`** — found only by `any-type` or
+  `full-journal`, so its `evidence_type` is the placeholder `UNTYPED_FALLBACK`
+  ("Observational"). **The AI step must set the type of every `default` hit** (about
+  half of the new ones). `found_by` and `type_basis` are not stored in the library.
+
+### Recall audit, 2026-12-07 — measured; fixes 1 and 2 applied as "Four search paths" above, 3 still open
 Prompted by the toc view (STEP 2b). Window: Entrez date 2026-06-07 to 2026-12-07,
 26 weeks; "seven journals" = `fetch_toc.TOC_JOURNALS`. Three separate leaks, in
 order of how plainly they are bugs rather than scope:
@@ -568,11 +603,26 @@ the 26 weeks): today ≈38% (186). With fix 2 ≈75%; with fixes 1–3 ≈88%. T
 weekly intake would rise from ~120 to ~175 with fixes 1 and 2 (plus ~12 with
 narrative reviews).
 
+**What was adopted (owner, 2026-12-07):** fix 1 as the `late-indexed` path; fix 2 not as
+the design-word bundle but as the broader `any-type`/`full-journal` paths for tiers 1–3,
+which contain it (narrative reviews included); `guideline[ti]` as proposed. The bundle
+is deliberately *not* used for tier 4, where it was the noisy part. Fix 3, the backfill,
+is still open.
+
 **AI review of new hits, each run — the second line of defence.** The deterministic
 filters above catch every *known* pattern, but each one was found by hand, after the
 fact, from a record that had already reached the library. New failure modes will keep
 surfacing. So while AI is already reading each new hit's title and abstract to assign
 `disease_groups`, it also:
+- **Sets `evidence_type` on every hit with `type_basis: "default"`** — found only by the
+  `any-type`/`full-journal` paths, so the stored type is a placeholder, not a judgment.
+- **Judges what the full-journal and any-type paths bring that the old sweep never
+  did**: editorials, opinion pieces, research highlights and news, reply letters
+  that slip past `COMMENT_TITLE` — not evidence, so `flagged` with `suggest_remove`;
+  narrative reviews are evidence synthesis and stay. A rheumatology paper about a
+  disease outside the twelve groups (osteoarthritis, fibromyalgia, osteoporosis,
+  JIA without another group) goes to General **flagged but not pre-ticked** — whether
+  such topics belong is the owner's call, and if one recurs it is a case for a group.
 - **Sanity-checks `evidence_type`** whenever the hit has no decisive `PublicationType`
   (i.e. it rests on the finding-query fallback) — does the abstract actually support
   being an RCT, a synthesis, etc., or does it read like PMID 42592900 or 42228035
@@ -969,7 +1019,7 @@ branch is not done) AND `docs/index.html` unchanged (static, no regen needed) AN
 `digests/YYYY-MM-DD.md` committed. Report: records added + total + hit count per
 disease group + `refresh_pending_types` numbers + count and PMIDs of anything
 flagged this week, split into those marked `suggest_remove` (pre-ticked as unfit)
-and those left for the owner to judge, the issue shown per journal from
+and those left for the owner to judge, new records per search path (`found_by`), the issue shown per journal from
 `update_toc()` (and any it skipped or failed on), and say outright if a window
 wider than 8 days was used and why.
 
