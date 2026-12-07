@@ -186,6 +186,18 @@ That order is for reading, not for classifying: `DISEASE_PATTERNS` in
 `update_library.py` runs in its own precedence order (most specific first,
 PMR/GCA ahead of Vasculitis, General last). Reordering one must not reorder the other.
 
+`RA` includes juvenile idiopathic arthritis (owner, 2026-12-07): the query names
+`"juvenile idiopathic arthritis"`, `"juvenile arthritis"` and `"juvenile chronic
+arthritis"` in full (+8.4 records/wk). The bare acronym `JIA` is deliberately not a
+search term — 40 of 44 sampled hits on it were the surname Jia. A JIA paper is RA,
+cross-listed only where another group is its subject too (systemic JIA → also
+Autoinflammatory, enthesitis-related → also PsA/SpA).
+
+`Vasculitis` includes Behçet's disease (owner, 2026-12-07): `"behcet"[tiab]` is in
+the query (+5.8 records/wk; PubMed folds the cedilla, so `behçet` matches too) and
+`beh[cç]et` in the fallback regex. "Behçet-like" monogenic disease (A20
+haploinsufficiency, RELA, etc.) stays under Autoinflammatory.
+
 `PMR/GCA` covers polymyalgia rheumatica *and* giant cell arteritis (incl. temporal
 arteritis) — one clinical spectrum, so GCA sits here rather than under Vasculitis.
 `Crystal` is gout and CPPD/pseudogout. Classification checks PMR/GCA before
@@ -510,7 +522,14 @@ runs four paths, and marks each hit with the ones that found it (`found_by`):
 - Tier 2 ("Top reumatologi", `TIER2_JOURNALS` — Nat Rev Rheumatol is one of them)
   is read in full. Tier 1 and tier 3 are read whole within the disease queries.
   Tier 3 is not read in full on purpose: BMC Musculoskelet Disord alone would add
-  ~15 orthopaedic records a week. Tier 4 keeps the evidence filters — there,
+  ~15 orthopaedic records a week.
+- **Orthopaedic/MSK journals are tier 4, not tier 3** (owner, 2026-12-07):
+  `MSK_NOT_RHEUM_JOURNALS` in `fetch_pubmed.py` — BMC Musculoskelet Disord,
+  J Back Musculoskelet Rehabil, Musculoskeletal Care — is checked before the tier-3
+  regex. Measured share of their output that is rheumatology: 3%, 6% and 10%,
+  against 63–99% for the rheumatology journals. As tier 4 they keep the evidence
+  filters and lose the `any-type` path. The 10 library records from them were
+  re-tiered the same day. Tier 4 keeps the evidence filters — there,
   without them, 28% of a sample was off-topic (see the audit).
 - Expected volume: the dry run over the same 8 days as the 2026-12-07 run returned
   266 hits against 124, **131 of them new** (tier 2: 49, tier 3: 51, tier 4: 31 — the
@@ -609,6 +628,36 @@ which contain it (narrative reviews included); `guideline[ti]` as proposed. The 
 is deliberately *not* used for tier 4, where it was the noisy part. Fix 3, the backfill,
 is still open.
 
+### Translational research and animal studies are out (owner, 2026-12-07)
+The library is clinical evidence. Two layers keep basic science out:
+- **Animal studies — deterministic, in `fetch_pubmed.py`.** `is_animal_study()`
+  drops a record when its MeSH headings include `Animals` without `Humans`, or its
+  title names a model organism or animal model (`ANIMAL_TITLE`: mice/mouse/murine,
+  rat, rodent, zebrafish, rabbit, porcine, piglet, minipig, collagen-/adjuvant-induced
+  arthritis, MRL/lpr, NZB, pristane). Measured on the library: the MeSH rule 19/19
+  correct; the title rule 9/9 once made case-sensitive — the case-insensitive
+  version caught the RABBIT-SpA registry (PMID 42881477), so the words match only
+  lowercase or capitalised, never all-caps. Neither rule writes a log entry: the
+  records are simply never fetched, like a preprint.
+- **Human translational work — AI, as the label `exclude`.** While labelling, set
+  `hit["exclude"] = "<Danish reason>"` on a hit whose endpoint is biology rather than
+  diagnosis, prognosis or treatment: cell or tissue mechanisms, transcriptomics or
+  single-cell atlases, cytokine/pathway studies, in-vitro work on patient cells,
+  biomarker discovery with no clinical endpoint. Keep: biomarker studies with a
+  clinical endpoint (diagnostic accuracy, prediction of flare/response/outcome),
+  genetic epidemiology and Mendelian randomisation, and trials with mechanistic
+  secondary endpoints. When in doubt, don't exclude — flag instead
+  (`flagged` without `suggest_remove`), so the owner sees it.
+- **`update_library.py` keeps a hit with `exclude` out of the library and logs it** in
+  `docs/data/excluded.json` (`{pmid: {title, reason, date}}`). The log is read on every
+  run and its PMIDs count as already seen, so an excluded paper is never re-added
+  when a later, wider window re-fetches it. To readmit one, delete its entry.
+  `update_library()` returns the list as `excluded`.
+- **Clean-up, 2026-12-07:** 67 records removed from the library and logged — 44
+  translational (judged by hand from a 236-title keyword shortlist; clinical-endpoint
+  biomarker studies, RCTs and MR studies were kept), 19 by the MeSH animal rule, 4 by
+  the title rule.
+
 **AI review of new hits, each run — the second line of defence.** The deterministic
 filters above catch every *known* pattern, but each one was found by hand, after the
 fact, from a record that had already reached the library. New failure modes will keep
@@ -620,8 +669,8 @@ surfacing. So while AI is already reading each new hit's title and abstract to a
   did**: editorials, opinion pieces, research highlights and news, reply letters
   that slip past `COMMENT_TITLE` — not evidence, so `flagged` with `suggest_remove`;
   narrative reviews are evidence synthesis and stay. A rheumatology paper about a
-  disease outside the twelve groups (osteoarthritis, fibromyalgia, osteoporosis,
-  JIA without another group) goes to General **flagged but not pre-ticked** — whether
+  disease outside the twelve groups (osteoarthritis, fibromyalgia, osteoporosis)
+  goes to General **flagged but not pre-ticked** — whether
   such topics belong is the owner's call, and if one recurs it is a case for a group.
 - **Sanity-checks `evidence_type`** whenever the hit has no decisive `PublicationType`
   (i.e. it rests on the finding-query fallback) — does the abstract actually support
@@ -674,7 +723,9 @@ with a flag, and omits it rather than writing `False`. Unfit means at least one 
   criterion or a keyword** — `RA kun justeringsvariabel` is the shape.
 - **It isn't evidence:** a comment or reply letter, a protocol or trial-design
   paper, an editorial or opinion piece, a software platform, a bibliometric map.
-- **Preclinical only** — animal or in-vitro work, or healthy volunteers.
+- **Preclinical only** — healthy-volunteer work, or animal or in-vitro work that
+  slipped past both the animal rule and the `exclude` label (which should catch it
+  first, see "Translational research and animal studies are out").
 - **An eye or skin paper with no systemic rheumatic disease in it** (AMD, dry
   eye, birdshot uveitis, psoriasis without arthritis outcomes, pemphigoid).
 
@@ -730,7 +781,8 @@ fall back to it either. Such records sit under whichever other query caught them
 
 ## STEP 2 — UPDATE LIBRARY (run update_library.py)
 Pass the classified hits into `update_library(new_hits, "docs/data/library.json")`. The script:
-- Dedups by PMID against existing records
+- Dedups by PMID against existing records and against `docs/data/excluded.json`
+- Leaves out hits carrying `exclude` and appends them to `excluded.json` (STEP 1)
 - Prepends new records (newest first)
 - Drops records >24 months old
 - Stamps `first_seen` (the run date) on every new record, and backfills it on any
@@ -970,6 +1022,11 @@ If any of this week's hits carry a `flagged` reason (see Step 1), open with a
 {pmid}` — before the normal per-group listing, sorted by title. Omit the section
 entirely when nothing was flagged.
 
+If anything was excluded this run (`update_library()`'s `excluded`, i.e. the
+`excluded.json` entries dated today), close with a "## Frasorteret" section —
+`**{title}** -- {reason}, PMID {pmid}` — so a wrong exclusion is visible and can be
+undone by deleting its entry. Omit it when nothing was excluded.
+
 **The separator inside a line is ` -- `, two hyphens, not an em dash.** Every
 digest since 2026-09-14 is written that way and a reader greps across them; the
 em dash appears only in the `# Weekly Digest — YYYY-MM-DD` heading. (This file
@@ -993,7 +1050,8 @@ merge call (`gh api -X PUT repos/jesperlindhardsen/rheum-digest/pulls/<n>/merge`
 so the session doesn't stop to ask. A stylesheet change still needs its
 `style.css?v=` cache key bumped in `docs/index.html`, or the merge reaches
 nobody's browser (#39 shipped without it; #40 fixed it):
-1. Commit `docs/data/library.json`, `docs/data/toc.json` and `digests/YYYY-MM-DD.md`.
+1. Commit `docs/data/library.json`, `docs/data/excluded.json` (when it changed),
+   `docs/data/toc.json` and `digests/YYYY-MM-DD.md`.
 2. `git push -u origin <branch>`.
 3. Open a pull request against `master` — or find the one the push created
    automatically, which has the commit message as its body, and fill in the real
@@ -1019,7 +1077,8 @@ branch is not done) AND `docs/index.html` unchanged (static, no regen needed) AN
 `digests/YYYY-MM-DD.md` committed. Report: records added + total + hit count per
 disease group + `refresh_pending_types` numbers + count and PMIDs of anything
 flagged this week, split into those marked `suggest_remove` (pre-ticked as unfit)
-and those left for the owner to judge, new records per search path (`found_by`), the issue shown per journal from
+and those left for the owner to judge, count and PMIDs excluded as translational
+(`exclude`), new records per search path (`found_by`), the issue shown per journal from
 `update_toc()` (and any it skipped or failed on), and say outright if a window
 wider than 8 days was used and why.
 
@@ -1028,7 +1087,8 @@ wider than 8 days was used and why.
   `fetch_pubmed.fetch_all_hits(days=update_library.days_since_last_run("docs/data/library.json"))`
   → AI assigns `disease_groups` to each hit (reading only, never rewriting
   title/authors/abstract), checks `evidence_type`, and sets `flagged` — plus
-  `suggest_remove` on a flag it judges unfit outright (STEP 1) →
+  `suggest_remove` on a flag it judges unfit outright, and `exclude` on human
+  translational work (STEP 1) →
   `update_library.update_library()` →
   `update_library.refresh_pending_types()` → `fetch_toc.update_toc("docs/data/toc.json")`
   → digest → commit, push, PR, **merge**.
