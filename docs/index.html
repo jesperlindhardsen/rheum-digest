@@ -6,7 +6,7 @@
 <title>Reuma-evidens</title>
 <!-- Bump ?v= when the stylesheet changes: GitHub Pages caches assets, so
      without it a deploy can leave visitors on the previous CSS. -->
-<link rel="stylesheet" href="assets/style.css?v=33">
+<link rel="stylesheet" href="assets/style.css?v=34">
 <!-- Optional live-write layer (see the firebaseConfig comment in the script
      below) -- safe to load even before a real project is configured. -->
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
@@ -123,6 +123,20 @@ const EVIDENCE_BADGE = {
   "Evidence synthesis": "Meta/review", "Observational": "Observationel",
   "Clinical case/survey": "Case"
 };
+// "Seneste numre": the latest issue's table of contents for each journal in
+// fetch_toc.TOC_JOURNALS, read from data/toc.json. The section keys are what
+// fetch_toc.py stores (in its SECTION_ORDER, which the list already follows);
+// only these labels are Danish. "Article" is deliberately not "Originalartikler":
+// plain "Journal Article" also covers comments, profiles and news pieces.
+const TOC_SECTION_LABEL = {
+  "Editorial": "Leder", "Guideline": "Retningslinjer", "Review": "Oversigter",
+  "Article": "Artikler", "Correspondence": "Korrespondance", "Correction": "Rettelser"
+};
+// Loaded on first visit to the view, not with the page: most readers never
+// open it, and it is ~400 KB of abstracts.
+let onlyToc = false;
+let tocData = null;
+let tocState = "idle";  // idle | loading | ready | error
 const MONTHS_DA = ["januar","februar","marts","april","maj","juni",
                    "juli","august","september","oktober","november","december"];
 
@@ -497,7 +511,7 @@ function newRecords() { return library.filter(isNewRecord); }
 function toggleNewOnly() {
   onlyNew = !onlyNew;
   if (onlyNew) {
-    onlyStarred = false; onlyFlagged = false; onlyEdited = false;
+    onlyStarred = false; onlyFlagged = false; onlyEdited = false; onlyToc = false;
     resetFilters();
     // Marks this run as looked at -- committed on the next load, so the
     // badge doesn't vanish out from under the view it just opened.
@@ -667,7 +681,7 @@ function toggleStar(pmid) {
 
 function toggleStarredOnly() {
   onlyStarred = !onlyStarred;
-  if (onlyStarred) { onlyFlagged = false; onlyEdited = false; onlyNew = false; }  // one bypass view at a time
+  if (onlyStarred) { onlyFlagged = false; onlyEdited = false; onlyNew = false; onlyToc = false; }  // one bypass view at a time
   refresh();
 }
 
@@ -753,7 +767,7 @@ function passesFlagFilter(rec) {
 function toggleFlaggedOnly() {
   onlyFlagged = !onlyFlagged;
   bulkRemove = new Set();
-  if (onlyFlagged) { onlyStarred = false; onlyEdited = false; onlyNew = false; }  // one bypass view at a time
+  if (onlyFlagged) { onlyStarred = false; onlyEdited = false; onlyNew = false; onlyToc = false; }  // one bypass view at a time
   resetFilters();
   refresh();
 }
@@ -775,7 +789,7 @@ function renderFlagBanner() {
 function toggleEditedOnly() {
   if (!isOwner()) return;
   onlyEdited = !onlyEdited;
-  if (onlyEdited) { onlyStarred = false; onlyFlagged = false; onlyNew = false; }
+  if (onlyEdited) { onlyStarred = false; onlyFlagged = false; onlyNew = false; onlyToc = false; }
   resetFilters();
   refresh();
 }
@@ -1165,7 +1179,111 @@ function renderGroupedItems(items, emptyMessage) {
   }).join("");
 }
 
+// ---------- Seneste numre (latest-issue tables of contents) ----------
+// Its own place in the rail rather than a header badge: it is a way of
+// reading, like the evidence types above it, not a queue. The evidence tabs
+// stay drawn while it is open, so tapping one is the way back.
+function toggleToc() {
+  onlyToc = !onlyToc;
+  if (onlyToc) {
+    onlyStarred = false; onlyFlagged = false; onlyEdited = false; onlyNew = false;
+    loadToc();
+  }
+  refresh();
+}
+
+// A failed load can be retried by opening the view again; a good one is kept
+// for the rest of the visit.
+function loadToc() {
+  if (tocState === "loading" || tocState === "ready") return;
+  tocState = "loading";
+  fetch("data/toc.json", {cache: "no-cache"})
+    .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(d => { tocData = d; tocState = "ready"; if (onlyToc) refresh(); })
+    .catch(err => {
+      console.error("Kunne ikke hente indholdsfortegnelserne", err);
+      tocState = "error";
+      if (onlyToc) refresh();
+    });
+}
+
+// "2087-2098" is a page range; "e007412" is an online-only article number.
+function tocPages(pages) {
+  const dashed = pages.replace(/-/g, "–");
+  return /^\d/.test(pages) ? "s. " + dashed : dashed;
+}
+
+function renderTocEntry(a, inLibrary) {
+  const rec = inLibrary.get(a.pmid);
+  const body = (a.abstract_sections || []).filter(s => s.text).map(s =>
+    s.label ? `<p><strong>${esc(s.label)}:</strong> ${esc(s.text)}</p>` : `<p>${esc(s.text)}</p>`
+  ).join("");
+  const parts = [];
+  if (a.first_author) parts.push(esc(authorLine(a)));
+  if (a.pages) parts.push(esc(tocPages(a.pages)));
+  parts.push(`<a href="https://pubmed.ncbi.nlm.nih.gov/${encodeURIComponent(a.pmid)}/" target="_blank">PMID ${esc(a.pmid)}</a>`);
+  // Most of an issue is in the library already -- the disease queries cover
+  // these journals -- and saying so tells the reader how it was classified.
+  const lib = rec
+    ? ` <span class="evidence-chip">I biblioteket · ${esc(EVIDENCE_BADGE[rec.evidence_type] || rec.evidence_type)}</span>`
+    : "";
+  return `
+    <div class="toc-entry">
+      <p class="toc-title">${esc(a.title)}</p>
+      <p class="meta">${parts.join(" · ")}${lib}</p>
+      ${body ? `<details class="abstract-toggle">
+        <summary>Abstract</summary>
+        <div class="abstract-full">${body}</div>
+      </details>` : ""}
+    </div>`;
+}
+
+function renderToc() {
+  const panel = document.getElementById("panel");
+  if (tocState !== "ready") {
+    announceCount(0);
+    panel.innerHTML = `<p class="empty-note">${tocState === "error"
+      ? "Indholdsfortegnelserne kunne ikke hentes. Prøv igen om lidt."
+      : "Henter indholdsfortegnelser…"}</p>`;
+    return;
+  }
+  const journals = (tocData && tocData.journals) || [];
+  if (journals.length === 0) {
+    announceCount(0);
+    panel.innerHTML = `<p class="empty-note">Ingen indholdsfortegnelser endnu.</p>`;
+    return;
+  }
+  // `library`, not rawLibrary: a hidden record shouldn't be advertised as
+  // being in the library.
+  const inLibrary = new Map(library.map(r => [r.pmid, r]));
+  announceCount(journals.reduce((n, j) => n + j.articles.length, 0));
+  // Every journal starts folded: seven issues open at once is a few hundred
+  // entries, and the summary line already says which issue each one is.
+  panel.innerHTML = `<p class="toc-intro">Seneste nummer i PubMed af ${journals.length} reumatologiske tidsskrifter,
+      opdateret ${esc(tocData.generated_at)}. Fold et tidsskrift ud for at se indholdet.</p>`
+    + journals.map(j => {
+      const sections = Object.keys(TOC_SECTION_LABEL)
+        .map(key => [key, j.articles.filter(a => a.section === key)])
+        .filter(([, items]) => items.length)
+        .map(([key, items]) => `<h3 class="toc-section">${TOC_SECTION_LABEL[key]} (${items.length})</h3>`
+          + items.map(a => renderTocEntry(a, inLibrary)).join(""))
+        .join("");
+      const when = j.month ? " · " + monthLabel(j.month) : "";
+      return `
+        <details class="time-bucket toc-journal">
+          <summary><span class="toc-head"><span class="toc-name">${esc(j.name)}</span>
+            <span class="toc-issue">Vol. ${esc(j.volume)}, nr. ${esc(j.issue)}${when} · ${j.count} artikler</span></span></summary>
+          <div class="toc-body">${sections}</div>
+        </details>`;
+    }).join("");
+}
+
 function renderPanel() {
+  if (onlyToc) {
+    renderToc();
+    return;
+  }
+
   if (onlyEdited) {
     renderGroupedItems(editedRecords(), "Ingen rettelser at se på.");
     return;
@@ -1238,7 +1356,23 @@ function refresh() {
   // The search box is part of the filter row the bypass views take down, so
   // it goes with them rather than sitting there looking like it still applies.
   const searchBox = document.getElementById("search");
-  if (searchBox) searchBox.hidden = onlyStarred || onlyEdited || onlyNew;
+  if (searchBox) searchBox.hidden = onlyStarred || onlyEdited || onlyNew || onlyToc;
+  const filterRow = document.querySelector(".filter-row");
+  if (filterRow) filterRow.hidden = onlyToc;
+  // The tables of contents take down the group and tier rows like the other
+  // bypass views, but keep the evidence tabs: the toc tab lives among them,
+  // and a tap on a type is how you leave.
+  if (onlyToc) {
+    renderEvidenceTabs();
+    document.getElementById("disease-tabs").innerHTML = "";
+    document.getElementById("tier-filter").innerHTML = "";
+    renderFlagBanner();
+    renderEditBanner();
+    renderPanel();
+    renderBulkBar();
+    restoreFocus(focused);
+    return;
+  }
   // Both bypass views ignore every other filter, so the rows that no longer
   // apply come down rather than sitting there stale.
   if (onlyStarred || onlyEdited || onlyNew) {
@@ -1263,6 +1397,7 @@ function refresh() {
 }
 
 function selectEvidence(type) {
+  onlyToc = false;
   activeEvidence = type;
   saveFilters();
   refresh();
@@ -1294,15 +1429,21 @@ function renderEvidenceTabs() {
     const count = library.filter(r =>
       inTier(r) && inDisease(r) && passesFlagFilter(r) && matchesQuery(r)
       && matchesEvidence(r, type)).length;
-    const active = type === activeEvidence ? "active" : "";
+    // While the tables of contents are open, no type is the current view.
+    const current = !onlyToc && type === activeEvidence;
     const short = EVIDENCE_LABEL_SHORT[type];
     const label = short
       ? `<span class="tab-long">${EVIDENCE_LABEL[type]}</span><span class="tab-short">${short}</span>`
       : EVIDENCE_LABEL[type];
-    return `<button type="button" class="tab-item ${active}" onclick="selectEvidence('${escJs(type)}')"
-      data-focus-key="ev:${esc(type)}" aria-pressed="${type === activeEvidence}"
+    return `<button type="button" class="tab-item ${current ? "active" : ""}" onclick="selectEvidence('${escJs(type)}')"
+      data-focus-key="ev:${esc(type)}" aria-pressed="${current}"
       ><span>${label}</span><span class="count">${count}</span></button>`;
-  }).join("");
+  }).join("")
+  // A heading of its own, below the types: these are whole issues, not a
+  // filter on the library, so they get no count to compare with the others.
+    + `<span class="tabs-caption" aria-hidden="true">Tidsskrifter</span>
+      <button type="button" class="tab-item toc-tab ${onlyToc ? "active" : ""}" onclick="toggleToc()"
+        data-focus-key="toc" aria-pressed="${onlyToc}"><span>Seneste numre</span></button>`;
 }
 
 // Checkboxes rather than tabs, and every group is always drawn: a chip that

@@ -637,6 +637,70 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
   transition: transform var(--dur-base) var(--ease-out);
 }
 .time-bucket[open] > summary::before { transform: rotate(45deg); }
+
+/* ---------- Seneste numre (latest-issue tables of contents) ---------- */
+/* The rail heading above the toc tab: set like the tier row's label, with
+   the line that separates the run date from the tabs, so it reads as a
+   second group rather than one more evidence type. */
+.tabs-caption {
+  display: block;
+  margin: var(--s-5) 0 var(--s-1);
+  padding: var(--s-3) 0 0 14px;
+  border-top: 1px solid var(--line-soft);
+  font-size: var(--fs-cap);
+  font-weight: var(--w-semi);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--ink-4);
+}
+.toc-intro {
+  margin: 0 0 var(--s-2);
+  font-size: var(--fs-sm);
+  color: var(--ink-3);
+  max-width: none;
+}
+/* Name on one line, issue under it in the muted caption size: the summary
+   row is a flex line with the chevron, and side by side the two crowded
+   each other off a phone. */
+.toc-head { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.toc-issue {
+  font-weight: var(--w-reg);
+  font-size: var(--fs-cap);
+  color: var(--ink-3);
+}
+.toc-body { padding: 0 0 var(--s-5) var(--s-5); }
+/* h3 for the outline, but .salix h3 (colors_and_type.css) sets 32px and
+   outranks a bare class -- hence the extra qualifiers. */
+.toc-body h3.toc-section {
+  margin: var(--s-5) 0 var(--s-1);
+  line-height: var(--lh-snug);
+  font-family: var(--font-body);
+  font-size: var(--fs-cap);
+  font-weight: var(--w-semi);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--ink-4);
+}
+.toc-body h3.toc-section:first-child { margin-top: 0; }
+/* The group and tier rows are emptied in this view; without this their
+   sticky box would stay behind as an empty band with a rule under it.
+   display:flex above would otherwise beat the hidden attribute. */
+.filter-row[hidden] { display: none; }
+/* Lighter than a library card: a table of contents is scanned, not read. */
+.toc-entry {
+  padding: var(--s-3) 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+.toc-entry:last-child { border-bottom: none; }
+.toc-title {
+  margin: 0 0 var(--s-1);
+  font-size: var(--fs-sm);
+  font-weight: var(--w-semi);
+  color: var(--ink);
+  max-width: none;
+}
+.toc-entry .evidence-chip { margin-left: var(--s-1); white-space: nowrap; }
+.toc-entry .abstract-toggle { margin-top: var(--s-2); }
 .bucket-items {
   display: flex;
   flex-direction: column;
@@ -674,6 +738,8 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
 /* Same reasoning for the rest of the card's prose: DOIs, long journal names,
    and abstract terms are all capable of the same thing. */
 .item .meta,
+.toc-entry .meta,
+.toc-title,
 .abstract-full,
 .flag-note { overflow-wrap: anywhere; }
 .star-btn {
@@ -707,19 +773,22 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
 .tier-badge.t3 { background: var(--ochre-wash); color: var(--ochre-deep); }
 .tier-badge.t4 { background: var(--paper-2);    color: var(--ink-3); }
 
-.item .meta {
+.item .meta,
+.toc-entry .meta {
   margin: 0;
   font-size: var(--fs-cap);
   color: var(--ink-3);
   letter-spacing: var(--tracking-wide);
   max-width: none;
 }
-.item .meta a { font-family: var(--font-mono); font-size: 0.95em; white-space: nowrap; }
+.item .meta a,
+.toc-entry .meta a { font-family: var(--font-mono); font-size: 0.95em; white-space: nowrap; }
 /* The PMID is the one thing on a card that leaves the site, and in mono at
    0.95em the moss link colour alone wasn't reading as clickable. An ::after
    rather than markup: it stays out of the copied text, so the PMID still
    pastes clean, and out of textContent, which the tests read. */
-.item .meta a::after {
+.item .meta a::after,
+.toc-entry .meta a::after {
   content: "\2197";
   font-family: var(--font-body);
   font-size: 0.9em;
@@ -1038,6 +1107,11 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
     padding-bottom: var(--s-2);
   }
   .tab-item { flex-shrink: 0; }
+  /* In the sideways row the heading would be one more thing to scroll past;
+     a gap marks the toc tab off from the types instead. */
+  .tabs-caption { display: none; }
+  .toc-tab { margin-left: var(--s-3); }
+  .toc-body { padding-left: 0; }
   /* See EVIDENCE_LABEL_SHORT in index.html: the rail scrolls sideways from
      here down, so the widest label decides how many types you can see. */
   .tab-long { display: none; }
