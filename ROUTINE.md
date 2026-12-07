@@ -816,7 +816,13 @@ the 2026-11-02 run was lost (#28, opened 04:16, still open a week later) while
 its session reported success and its branch held all 135 records.
 
 So the last step of the run, in order, and it is pre-approved — no confirmation
-needed for any of it:
+needed for any of it. The owner has extended that to every pull request Claude
+opens in this repo, not just the weekly one (2026-12-07): open it, then merge it
+to `master`. `.claude/settings.json` carries the matching allow rule for the
+merge call (`gh api -X PUT repos/jesperlindhardsen/rheum-digest/pulls/<n>/merge`),
+so the session doesn't stop to ask. A stylesheet change still needs its
+`style.css?v=` cache key bumped in `docs/index.html`, or the merge reaches
+nobody's browser (#39 shipped without it; #40 fixed it):
 1. Commit `docs/data/library.json` and `digests/YYYY-MM-DD.md`.
 2. `git push -u origin <branch>`.
 3. Open a pull request against `master` — or find the one the push created
