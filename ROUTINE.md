@@ -763,6 +763,18 @@ library: 304 ticked, 59 left for the owner. Records from earlier runs were judge
 from the title and the stored flag reason, which already says what the paper is
 and why it was found — not from a re-read of every abstract.
 
+**Queue purge, 2026-12-07 (owner).** After the backfill the queue held 1200 flags.
+The owner had all of them deleted except a few important records where the doubt is
+real. 12 were kept, all RCTs or tier 1–2 papers whose only doubt is format (a letter
+without an abstract that may be a research letter) or scope:
+42788816 42606943 42641199 42476665 42575540 42603719 42457345 42748952 42679472
+42627371 42560698 42778331. The other 1188 were removed from `library.json` and logged
+in `excluded.json` with the reason "Fjernet fra gennemsynskøen (ejer, 2026-12-07):
+<flag>", so they don't return on a re-fetch. Delete an entry to readmit a record. A
+flag the owner had already cleared on the site (`dismissed_flag` in Firestore) could not
+be seen from the cloud session, because Firestore is not reachable there. If such a
+record is missing, that is why.
+
 **How a flag actually gets resolved: on the site, in one click, immediately.** A
 `flagged` field, once set, would otherwise sit on that record forever —
 `update_library.py` only ever touches new PMIDs, so nothing revisits it on its
