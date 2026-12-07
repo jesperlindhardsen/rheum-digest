@@ -671,27 +671,41 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
 .toc-body { padding: 0 0 var(--s-5) var(--s-5); }
 /* h3 for the outline, but .salix h3 (colors_and_type.css) sets 32px and
    outranks a bare class -- hence the extra qualifiers. */
+/* A section heading has to stand out against a column of cards: full ink,
+   body size, a moss rule on the left and the count as a pill. */
 .toc-body h3.toc-section {
-  margin: var(--s-5) 0 var(--s-1);
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  margin: var(--s-8) 0 var(--s-3);
+  padding: var(--s-1) 0 var(--s-1) var(--s-3);
+  border-left: 3px solid var(--moss);
   line-height: var(--lh-snug);
   font-family: var(--font-body);
-  font-size: var(--fs-cap);
+  font-size: var(--fs-body);
   font-weight: var(--w-semi);
-  letter-spacing: var(--tracking-wide);
-  text-transform: uppercase;
-  color: var(--ink-4);
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--ink);
+}
+.toc-count {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: var(--r-pill);
+  background: var(--moss-wash);
+  color: var(--moss-deep);
 }
 .toc-body h3.toc-section:first-child { margin-top: 0; }
 /* The group and tier rows are emptied in this view; without this their
    sticky box would stay behind as an empty band with a rule under it.
    display:flex above would otherwise beat the hidden attribute. */
 .filter-row[hidden] { display: none; }
-/* Lighter than a library card: a table of contents is scanned, not read. */
-.toc-entry {
-  padding: var(--s-3) 0;
-  border-bottom: 1px solid var(--line-soft);
-}
-.toc-entry:last-child { border-bottom: none; }
+/* Each article is a card, like the library's (.item), so neighbours don't
+   run together; a little tighter, since a table of contents is scanned. */
+.toc-items { display: flex; flex-direction: column; gap: var(--s-3); }
+.item.toc-entry { padding: var(--s-4) var(--s-5); }
 .toc-title {
   margin: 0 0 var(--s-1);
   font-size: var(--fs-sm);
