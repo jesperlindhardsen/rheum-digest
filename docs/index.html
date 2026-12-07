@@ -6,7 +6,7 @@
 <title>Reuma-evidens</title>
 <!-- Bump ?v= when the stylesheet changes: GitHub Pages caches assets, so
      without it a deploy can leave visitors on the previous CSS. -->
-<link rel="stylesheet" href="assets/style.css?v=34">
+<link rel="stylesheet" href="assets/style.css?v=35">
 <!-- Optional live-write layer (see the firebaseConfig comment in the script
      below) -- safe to load even before a real project is configured. -->
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
@@ -1228,7 +1228,7 @@ function renderTocEntry(a, inLibrary) {
     ? ` <span class="evidence-chip">I biblioteket · ${esc(EVIDENCE_BADGE[rec.evidence_type] || rec.evidence_type)}</span>`
     : "";
   return `
-    <div class="toc-entry">
+    <div class="item toc-entry">
       <p class="toc-title">${esc(a.title)}</p>
       <p class="meta">${parts.join(" · ")}${lib}</p>
       ${body ? `<details class="abstract-toggle">
@@ -1265,8 +1265,8 @@ function renderToc() {
       const sections = Object.keys(TOC_SECTION_LABEL)
         .map(key => [key, j.articles.filter(a => a.section === key)])
         .filter(([, items]) => items.length)
-        .map(([key, items]) => `<h3 class="toc-section">${TOC_SECTION_LABEL[key]} (${items.length})</h3>`
-          + items.map(a => renderTocEntry(a, inLibrary)).join(""))
+        .map(([key, items]) => `<h3 class="toc-section">${TOC_SECTION_LABEL[key]}<span class="toc-count">${items.length}</span></h3>`
+          + `<div class="toc-items">${items.map(a => renderTocEntry(a, inLibrary)).join("")}</div>`)
         .join("");
       const when = j.month ? " · " + monthLabel(j.month) : "";
       return `
