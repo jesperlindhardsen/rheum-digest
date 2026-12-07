@@ -112,35 +112,6 @@
       "suggest_remove": true
     },
     {
-      "pmid": "43144500",
-      "languages": [
-        "eng"
-      ],
-      "publication_types": [
-        "Letter"
-      ],
-      "disease_groups": [
-        "RA"
-      ],
-      "evidence_type": "Observational",
-      "tier": 3,
-      "journal": "Clin Rheumatol",
-      "first_author": "Vijayvergia",
-      "last_author": "Kumar",
-      "date": "2026-12-06",
-      "title": "Letter to: \"Neutrophil extracellular trap suppression in rheumatoid arthritis patients treated with biologic therapy: a prospective observational study\".",
-      "abstract_sections": [
-        {
-          "label": null,
-          "text": ""
-        }
-      ],
-      "keywords": [],
-      "first_seen": "2026-12-07",
-      "flagged": "Kommentarbrev til anden artikel; ikke selvstændig evidens",
-      "suggest_remove": true
-    },
-    {
       "pmid": "43145647",
       "languages": [
         "eng"
@@ -10830,35 +10801,6 @@
       "first_seen": "2026-11-23"
     },
     {
-      "pmid": "43035220",
-      "languages": [
-        "eng"
-      ],
-      "publication_types": [
-        "Letter"
-      ],
-      "disease_groups": [
-        "Vasculitis"
-      ],
-      "evidence_type": "Observational",
-      "tier": 4,
-      "journal": "Clin Chim Acta",
-      "first_author": "Zhou",
-      "last_author": "Li",
-      "date": "2026-11-15",
-      "title": "Letter to the editor regarding: \"routine antinuclear antibody testing as an independent prognostic biomarker for end-stage renal disease in ANCA-associated vasculitis: A longitudinal cohort study\". Clinica Chimica acta 594 (2027) 122940.",
-      "abstract_sections": [
-        {
-          "label": null,
-          "text": ""
-        }
-      ],
-      "keywords": [],
-      "first_seen": "2026-11-23",
-      "flagged": "Læserbrev om anden artikel; sekundær korrespondance, ikke selvstændig evidens",
-      "suggest_remove": true
-    },
-    {
       "pmid": "43035928",
       "languages": [
         "eng"
@@ -17637,75 +17579,6 @@
         "Lupus Erythematosus, Systemic"
       ],
       "first_seen": "2026-11-09"
-    },
-    {
-      "pmid": "42977166",
-      "languages": [
-        "eng"
-      ],
-      "publication_types": [
-        "Letter"
-      ],
-      "disease_groups": [
-        "SLE"
-      ],
-      "evidence_type": "Observational",
-      "tier": 4,
-      "journal": "J Am Acad Dermatol",
-      "first_author": "Li",
-      "last_author": "Wei",
-      "date": "2026-11-03",
-      "title": "RE: Hydroxychloroquine Use and 5-Year Cardiometabolic Profile and Cardiovascular Risk in Isolated Discoid Lupus Erythematosus: A Retrospective Cohort Study.",
-      "abstract_sections": [
-        {
-          "label": null,
-          "text": ""
-        }
-      ],
-      "keywords": [
-        "discoid lupus erythematosus",
-        "hydroxychloroquine",
-        "logistic regression",
-        "observational study methodology",
-        "penalized regression"
-      ],
-      "first_seen": "2026-11-09",
-      "flagged": "Kritikbrev (RE:) om en anden artikel; ikke selvstændig evidens",
-      "suggest_remove": true
-    },
-    {
-      "pmid": "42977168",
-      "languages": [
-        "eng"
-      ],
-      "publication_types": [
-        "Letter"
-      ],
-      "disease_groups": [
-        "SLE"
-      ],
-      "evidence_type": "Observational",
-      "tier": 4,
-      "journal": "J Am Acad Dermatol",
-      "first_author": "Srikumar",
-      "last_author": "Kang",
-      "date": "2026-11-03",
-      "title": "Response to, \"RE: Hydroxychloroquine Use and 5-Year Cardiometabolic Profile and Cardiovascular Risk in Isolated Discoid Lupus Erythematosus: A Retrospective Cohort Study\".",
-      "abstract_sections": [
-        {
-          "label": null,
-          "text": ""
-        }
-      ],
-      "keywords": [
-        "Discoid lupus erythematosus",
-        "atherosclerosis",
-        "cardiovascular disease",
-        "hydroxychloroquine"
-      ],
-      "first_seen": "2026-11-09",
-      "flagged": "Svarbrev om en anden artikel; ikke selvstændig evidens",
-      "suggest_remove": true
     },
     {
       "pmid": "42979850",
@@ -28184,35 +28057,6 @@
       ],
       "first_seen": "2026-10-26",
       "flagged": "Demyeliniserende CNS-sygdom (MOGAD/NMOSD); ikke reumatisk sygdom",
-      "suggest_remove": true
-    },
-    {
-      "pmid": "42891899",
-      "languages": [
-        "eng"
-      ],
-      "publication_types": [
-        "Letter"
-      ],
-      "disease_groups": [
-        "Vasculitis"
-      ],
-      "evidence_type": "Guideline/consensus",
-      "tier": 4,
-      "journal": "Clin Exp Nephrol",
-      "first_author": "Shimizu",
-      "last_author": "Kaneko",
-      "date": "2026-10-17",
-      "title": "Authors' reply to the Letter to the Editor by Dotis J: Pediatric IgA vasculitis nephritis: Japanese guidance in the context of IPNA and KDIGO recommendations.",
-      "abstract_sections": [
-        {
-          "label": null,
-          "text": ""
-        }
-      ],
-      "keywords": [],
-      "first_seen": "2026-10-19",
-      "flagged": "Forfatterbesvarelse på læserbrev; ikke primær evidens",
       "suggest_remove": true
     },
     {
