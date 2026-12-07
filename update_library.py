@@ -41,7 +41,8 @@ DISEASE_PATTERNS = [
                 r"mikulicz|riedel'?s? thyroiditis|k[uü]ttner tumou?r|"
                 r"type 1 autoimmune pancreatitis|retroperitoneal fibrosis|"
                 r"ormond'?s? disease"),
-    ("RA", r"rheumatoid arthritis"),
+    # JIA sits under RA (owner, 2026-12-07); full names only, as in the query.
+    ("RA", r"rheumatoid arthritis|juvenile idiopathic arthritis|juvenile (?:chronic )?arthritis"),
     ("PsA/SpA", r"psoriatic arthritis|spondyloarthritis|ankylosing spondylitis"),
     ("SLE", r"systemic lupus erythematosus|\blupus\b"),
     ("IIM", r"myositis|dermatomyositis|inclusion body myositis|antisynthetase"),
@@ -51,7 +52,9 @@ DISEASE_PATTERNS = [
                 r"\bGCA\b|\bPMR\b"),
     ("Vasculitis", r"vasculitis|\bANCA\b|\bGPA\b|\bEGPA\b|"
                    r"eosinophilic granulomatosis|takayasu|IgA vasculitis|"
-                   r"henoch-schonlein|cryoglobulin|small vessel vasculitis"),
+                   r"henoch-schonlein|cryoglobulin|small vessel vasculitis|"
+                   # Behçet under Vasculitis (owner, 2026-12-07).
+                   r"beh[cç]et"),
     ("Sjögren", r"sj[oö]gren"),
     ("SSc", r"systemic sclerosis|scleroderma"),
     ("Crystal", r"\bgout\b|\bgouty\b|calcium pyrophosphate|\bCPPD\b|pseudogout|"
@@ -162,9 +165,37 @@ def days_since_last_run(library_path: str, today: datetime = None,
     return max(minimum, (today - last_run).days + 1)
 
 
+# Records ruled out of the library for good, with why and when: the AI step's
+# `exclude` label (translational research) and the 2026-12-07 clean-up. Kept
+# beside library.json as the audit trail of what was dropped; the viewer
+# never reads it.
+EXCLUDED_FILE = "excluded.json"
+
+
+def load_excluded(path: Path) -> dict:
+    if not path.exists():
+        return {}
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def save_excluded(path: Path, log: dict) -> None:
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(dict(sorted(log.items())), f, ensure_ascii=False, indent=2)
+
+
 def update_library(new_hits: list, library_path: str, today: datetime = None) -> dict:
     """
-    Returns: {"added": int, "total": int, "by_group": {group: count}}
+    Returns: {"added": int, "total": int, "by_group": {group: count},
+              "excluded": [{"pmid", "title", "reason"}]}
+
+    A hit carrying `exclude` (a short Danish reason) is not added. The AI step
+    sets it on human translational research -- mechanistic laboratory work whose
+    endpoint is biology, not diagnosis, prognosis or treatment -- which the
+    owner ruled out on 2026-12-07; animal work is already dropped in code
+    (fetch_pubmed.is_animal_study). Every exclusion comes back in "excluded"
+    so the digest can list it: a record dropped without a trace would be the
+    one failure nothing downstream can see.
     """
     if today is None:
         today = datetime.now()
@@ -172,11 +203,24 @@ def update_library(new_hits: list, library_path: str, today: datetime = None) ->
     path = Path(library_path)
     library = load_library(path)
     existing_pmids = {rec["pmid"] for rec in library}
+    # Once excluded, always excluded: the late-indexed path re-finds old records
+    # whenever PubMed indexes them, so without this a translational paper ruled
+    # out one week would be back the next.
+    excluded_path = path.with_name(EXCLUDED_FILE)
+    excluded_log = load_excluded(excluded_path)
+    existing_pmids |= excluded_log.keys()
 
     added = 0
+    excluded = []
     for hit in new_hits:
         if hit["pmid"] in existing_pmids:
             continue  # dedup
+        if hit.get("exclude"):
+            excluded.append({"pmid": hit["pmid"], "title": hit["title"], "reason": hit["exclude"]})
+            excluded_log[hit["pmid"]] = {"title": hit["title"], "reason": hit["exclude"],
+                                         "date": today.strftime("%Y-%m-%d")}
+            existing_pmids.add(hit["pmid"])
+            continue
 
         # Prefer AI-assigned groups (labels, not a content change) if given;
         # fall back to regex only when the hit wasn't pre-classified. Accepts
@@ -272,6 +316,8 @@ def update_library(new_hits: list, library_path: str, today: datetime = None) ->
     path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
+    if excluded:
+        save_excluded(excluded_path, excluded_log)
 
     # A cross-listed record counts once per group it appears under, so these
     # sum to more than `total` -- that's the tab counts, not a record count.
@@ -280,7 +326,7 @@ def update_library(new_hits: list, library_path: str, today: datetime = None) ->
         for group in rec["disease_groups"]:
             by_group[group] = by_group.get(group, 0) + 1
 
-    return {"added": added, "total": len(library), "by_group": by_group}
+    return {"added": added, "total": len(library), "by_group": by_group, "excluded": excluded}
 
 
 def refresh_pending_types(library_path: str) -> dict:

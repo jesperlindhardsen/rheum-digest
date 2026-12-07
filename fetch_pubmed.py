@@ -58,12 +58,20 @@ RETRY_STATUS = {429, 500, 502, 503, 504}
 # Order matters only for readability -- search terms, not classification.
 # (Final disease_group is assigned by AI reading the fetched hit; see ROUTINE.md.)
 DISEASE_QUERIES = {
-    "RA": '"rheumatoid arthritis"[tiab]',
+    # JIA belongs under RA (owner, 2026-12-07). Full names only: the bare acronym
+    # "JIA"[tiab] is the Chinese surname Jia and the herbal "Lian-Jia-San-Jie" --
+    # 40 of its 44 records over 26 weeks. The full names add 8.4 a week, cleanly;
+    # "juvenile rheumatoid arthritis" was already inside the RA phrase.
+    "RA": ('("rheumatoid arthritis"[tiab] OR "juvenile idiopathic arthritis"[tiab]'
+           ' OR "juvenile arthritis"[tiab] OR "juvenile chronic arthritis"[tiab])'),
     "PsA/SpA": '("psoriatic arthritis"[tiab] OR "spondyloarthritis"[tiab] OR "ankylosing spondylitis"[tiab])',
     "SLE": '("systemic lupus erythematosus"[tiab] OR "lupus"[tiab])',
     "IIM": '("myositis"[tiab] OR "dermatomyositis"[tiab] OR "inclusion body myositis"[tiab] OR "antisynthetase syndrome"[tiab])',
     # GCA lives with PMR, not here -- the two are one clinical spectrum.
-    "Vasculitis": '("vasculitis"[tiab] OR "ANCA"[tiab] OR "granulomatosis with polyangiitis"[tiab] OR "eosinophilic granulomatosis"[tiab] OR "takayasu arteritis"[tiab] OR "IgA vasculitis"[tiab] OR "henoch-schonlein"[tiab] OR "cryoglobulinemic vasculitis"[tiab])',
+    "Vasculitis": '("vasculitis"[tiab] OR "ANCA"[tiab] OR "granulomatosis with polyangiitis"[tiab] OR "eosinophilic granulomatosis"[tiab] OR "takayasu arteritis"[tiab] OR "IgA vasculitis"[tiab] OR "henoch-schonlein"[tiab] OR "cryoglobulinemic vasculitis"[tiab]'
+                   # Behçet under Vasculitis (owner, 2026-12-07): +5.8/wk. PubMed folds
+                   # the cedilla, so one spelling finds Behçet and Behcet alike.
+                   ' OR "behcet"[tiab])',
     "PMR/GCA": '("polymyalgia rheumatica"[tiab] OR "giant cell arteritis"[tiab] OR "temporal arteritis"[tiab])',
     "Sjögren": '("sjogren syndrome"[tiab] OR "sjögren"[tiab])',
     "SSc": '("systemic sclerosis"[tiab] OR "scleroderma"[tiab])',
@@ -467,6 +475,15 @@ NON_RHEUM_JOURNAL = re.compile(r"radiol|arthroplast|surg|orthop", re.IGNORECASE)
 # Rheumatology journals whose names carry none of the keywords above.
 TIER3_JOURNALS = {"Joint Bone Spine"}
 
+# Musculoskeletal/orthopaedic journals that RHEUM_JOURNAL's "musculoskelet" arm
+# would put in tier 3. Measured 2026-12-07 as the share of each journal's
+# records over 26 weeks that match a disease query: 3%, 6% and 10%, against
+# 63-99% for the rheumatology journals (Best Pract Res Clin Rheumatol, 21%, is
+# a rheumatology review journal and stays). Tier 4, so the any-type path
+# doesn't read them whole.
+MSK_NOT_RHEUM_JOURNALS = {"BMC Musculoskelet Disord", "J Back Musculoskelet Rehabil",
+                          "Musculoskeletal Care"}
+
 
 def journal_tier(iso_abbrev: str) -> int:
     """1 top medicine, 2 top rheumatology, 3 rheumatology, 4 everything else."""
@@ -474,6 +491,8 @@ def journal_tier(iso_abbrev: str) -> int:
         return 1
     if iso_abbrev in TIER2_JOURNALS:
         return 2
+    if iso_abbrev in MSK_NOT_RHEUM_JOURNALS:
+        return 4
     if iso_abbrev in TIER3_JOURNALS:
         return 3
     if RHEUM_JOURNAL.search(iso_abbrev) and not NON_RHEUM_JOURNAL.search(iso_abbrev):
@@ -647,6 +666,31 @@ def _parse_date(pubmed_article: ET.Element):
     return implausible.strftime("%Y-%m-%d") if implausible else None
 
 
+# Translational and animal research is out of scope (owner, 2026-12-07). The
+# deterministic half of that is animal work; human mechanistic studies are left
+# to the AI step's `exclude` label (ROUTINE.md STEP 1), since nothing in a
+# PubMed record separates them from clinical research.
+#
+# Two signals. MeSH "Animals" without "Humans" is exact once a record is
+# indexed: over the 3072-record library on 2026-12-07 it matched 19, all 19
+# animal or veterinary (18 already hand-flagged). Indexing lags by weeks, so
+# the title stands in until then. Case-sensitive on purpose, with an optional
+# capital: a case-blind "rabbit" matched the RABBIT-SpA register (42881477),
+# the German biologics registry, and "RAT"/"MOUSE" are study acronyms too.
+# Over the library the title rule matches 9 records, all animal studies.
+ANIMAL_TITLE = re.compile(
+    r"\b(?:[Mm]ice|[Mm]ouse|[Mm]urine|[Rr]ats?|[Rr]odents?|[Zz]ebrafish|[Rr]abbits?|[Pp]orcine|"
+    r"[Pp]iglets?|[Mm]inipigs?|[Cc]ollagen-induced arthritis|[Aa]djuvant[- ]induced arthritis|"
+    r"MRL/lpr|NZB|[Pp]ristane)\b")
+
+
+def is_animal_study(pubmed_article: ET.Element, title: str) -> bool:
+    mesh = {_text(d) for d in pubmed_article.findall(".//MeshHeadingList/MeshHeading/DescriptorName")}
+    if "Animals" in mesh and "Humans" not in mesh:
+        return True
+    return bool(ANIMAL_TITLE.search(title or ""))
+
+
 def _parse_article(pubmed_article: ET.Element, evidence_type: str) -> dict:
     article = pubmed_article.find(".//Article")
     if article is None:
@@ -693,6 +737,9 @@ def _parse_article(pubmed_article: ET.Element, evidence_type: str) -> dict:
     # because its gate reads the keywords and abstract, which aren't parsed
     # yet up there.
     if is_ossificans_only(title, keywords, abstract_sections):
+        return None
+
+    if is_animal_study(pubmed_article, title):
         return None
 
     raw_text = title + " " + " ".join(s["text"] for s in abstract_sections)
