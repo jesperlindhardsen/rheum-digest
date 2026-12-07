@@ -732,8 +732,12 @@ def _parse_article(pubmed_article: ET.Element, evidence_type: str) -> dict:
     tier = journal_tier(iso_abbrev)
 
     abstract_sections = _parse_abstract(article)
-    if not abstract_sections:
-        abstract_sections = [{"label": None, "text": ""}]
+    # No abstract, no record (owner, 2026-12-07): letters, clinical images, short
+    # comment pieces and editorials make up nearly all of them, and there is
+    # nothing to label or read. Not logged in excluded.json: if PubMed adds an
+    # abstract later, a later window may still pick the paper up.
+    if not "".join(s.get("text") or "" for s in abstract_sections).strip():
+        return None
 
     keywords = _parse_keywords(pubmed_article)
 
