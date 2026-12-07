@@ -177,7 +177,11 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
   letter-spacing: var(--tracking-tight);
   color: var(--ink);
   white-space: nowrap;
+  /* A link now (it reloads the page), but it should still read as the
+     wordmark, not as blue underlined text. */
+  text-decoration: none;
 }
+.brand .wordmark:hover { opacity: 0.8; }
 .brand .wordmark em {
   font-style: italic;
   color: var(--moss-deep);
@@ -295,6 +299,16 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
   transition: color var(--dur-fast) var(--ease-out);
 }
 .auth-slot .auth-banner-btn:hover { color: var(--moss-deep); background: none; }
+/* The rail is a fixed 232px, and the nowrap above (meant for the header
+   badges) let a long account name run out of it and across the article
+   column: jesper.lindhardsen@regionh.dk overshot by 52px. In the rail it
+   wraps instead, breaking inside the address only if it has to. */
+#auth-banner .auth-banner-btn {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: left;
+  max-width: 100%;
+}
 
 /* Slate: the fourth signal colour, so an edited record never reads as either
    a flagged one (ochre) or a deletion (clay). */
