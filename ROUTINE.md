@@ -492,6 +492,82 @@ a measured save.
 
 Each record stores its `publication_types` so this stays auditable without re-fetching.
 
+### Recall audit, 2026-12-07 — measured, fixes proposed, NOT yet applied
+Prompted by the toc view (STEP 2b). Window: Entrez date 2026-06-07 to 2026-12-07,
+26 weeks; "seven journals" = `fetch_toc.TOC_JOURNALS`. Three separate leaks, in
+order of how plainly they are bugs rather than scope:
+
+**1. Late indexing — a bug in the current design.** Every weekly sweep searches by
+Entrez date, i.e. the week a record first appears. Several filter clauses are
+`[pt]` tags (`"Randomized Controlled Trial"[pt]`, `"Observational Study"[pt]`,
+`"Systematic Review"[pt]`, …) that PubMed adds at MeSH indexing, weeks later. A
+record that matches only through such a tag is invisible in its own week and is
+never searched again. Of six top-journal records lost since regular runs began,
+five match only via a `[pt]` tag — among them a phase III RCT of bimekizumab in
+PsA (42860055) and an ANCA relapse-risk study in ARD (42772989). Searched by MeSH
+date instead (`datetype=mhda`, same window, [pt] clauses only), the 12 weeks
+2026-09-14..12-07 return **285 records the library lacks that `_parse_article`
+would keep — 24 a week** (tier 2: 33, tier 3: 63, tier 4: 189), against ~120 a
+week added. *Proposed:* a second, `mhda`-dated pass in `fetch_all_hits` over the
+`[pt]` clauses; `update_library` dedups, so overlap costs nothing.
+
+**2. The evidence filters miss most clinical research — scope, with a clean fix.**
+In the seven journals 787 records matched a disease query; the five evidence
+filters caught 261, so 526 were never fetched. A hand-labelled random sample of 90
+of the "Journal Article only" ones: 55 clinical evidence (cohorts, registries,
+diagnostic accuracy, post hoc trial analyses, the 2026 BSR SARD-ILD guideline),
+22 translational/basic, 13 commentary/qualitative. `"Observational"` asks for
+`"cohort study"`, `"case-control"` or `registry` — not `cohort`, `retrospective`,
+`prospective`, `cross-sectional`, `longitudinal`, `population-based`/`nationwide`,
+`real-world`, `post hoc`. Each measured separately (records in the seven
+journals' gap | sample clinical/translational/other caught | extra per week,
+all journals):
+
+| clause | gap7 | C/T/O | +/wk |
+|---|---|---|---|
+| `cohort` | 109 | 20/0/0 | 33.5 |
+| `retrospective` | 36 | 5/0/0 | 22.2 |
+| `prospective` | 45 | 8/0/0 | 20.3 |
+| `"cross-sectional"` | 28 | 6/2/0 | 22.4 |
+| `longitudinal` | 50 | 9/0/0 | 15.6 |
+| `"population-based"`/`nationwide` | 14 | 4/0/0 | 3.8 |
+| `"real-world"` | 27 | 6/0/0 | 10.2 |
+| `"post hoc"` | 4 | 1/0/0 | 2.2 |
+| all eight together | 195 | 35/2/0 | 84.4 |
+| `guideline[ti]` (Guideline filter) | 8 | 2/0/0 | 1.3 |
+| `"Review"[pt]` (narrative reviews) | 58 | — | 60.9 |
+
+The bundle is near-perfect *inside* rheumatology journals and dirty outside
+them: a 60-record sample of its additions beyond the seven journals was 29
+clinical, 6 translational, 8 review/commentary and **17 off-topic — every one of
+the 17 in tier 4** (pine wilt in insects, a dog smell test via *Canis lupus*, JAK
+inhibitors in IBD, rheumatic mitral stenosis). The evidence filter had been
+masking the disease queries' false positives. Tier 1–3 alone: 10 clinical,
+4 review, 1 translational, 0 off-topic. *Proposed:* the eight design words as one
+extra Observational query per disease, **kept only when `journal_tier()` ≤ 3**
+— +30/wk (780 of the 2195), recovering 195 of the 526 in the seven journals; and
+`guideline[ti]` added to the Guideline filter (+1.3/wk). *Owner's call:*
+`"Review"[pt]` restricted the same way, +11.8/wk — narrative reviews; Nat Rev
+Rheumatol, a review journal, has none of its last issue in the library.
+Translational science stays out under all of these.
+
+**3. The months before regular runs — a one-off backfill.** Entrez dates
+2026-06-07..09-13: 2119 records match the current filters, 1000 are in the
+library, **1119 are not** (56 of them in the seven journals). `fetch_all_hits()`
+can't simply be given a 100-day window: `_esearch` keeps 200 PMIDs per query
+(`retmax`) and a busy query reaches ~26 a week, so a long window silently
+truncates — the likely reason that stretch is thin. A backfill has to run in
+weekly chunks (or page past 200), then go through the normal AI labelling, which
+at that size is a session of its own.
+
+Ruled out: the weekly `retmax: 200` is not a weekly leak — the largest single
+query over the 8 days to 2026-12-07 returned 26.
+
+Estimated recall of clinical evidence in the seven journals (≈494 records over
+the 26 weeks): today ≈38% (186). With fix 2 ≈75%; with fixes 1–3 ≈88%. The
+weekly intake would rise from ~120 to ~175 with fixes 1 and 2 (plus ~12 with
+narrative reviews).
+
 **AI review of new hits, each run — the second line of defence.** The deterministic
 filters above catch every *known* pattern, but each one was found by hand, after the
 fact, from a record that had already reached the library. New failure modes will keep
@@ -649,12 +725,9 @@ line per journal for the report.
 - **A journal that fails keeps last week's entry** rather than vanishing, and the
   report line says so.
 
-**Worth knowing, found while building it:** only 29 of 175 research articles in
-those seven issues were in the library on 2026-12-07. Most match a disease query
-but none of the five `EVIDENCE_FILTERS` (e.g. "parenteral vs oral glucocorticoids
-in early RA", PMID 42665531), so the sweep never fetches them; at least one
-(42471275, entered 2026-07-18) predates the weekly runs. The viewer's
-"I biblioteket" chip makes the gap visible per issue. Not yet acted on.
+**The "I biblioteket" chip is how the library's recall gap was found** — 29 of 175
+research articles in these seven issues were in the library on 2026-12-07. The
+measured causes and the proposed fixes are in STEP 1, "Recall audit, 2026-12-07".
 
 ## STEP 3 — VIEWER (static, no regeneration)
 `docs/index.html` + `docs/assets/style.css` read `docs/data/library.json` at load time via fetch
