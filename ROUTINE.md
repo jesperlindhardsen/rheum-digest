@@ -13,6 +13,9 @@ Weekly rheumatology evidence digest. Runs autonomously, no prompts needed once s
 - **update_library.py** (deterministic script): dedups, buckets, writes `docs/data/library.json`
   (falls back to its own regex classifier only if AI didn't label a hit)
 - **docs/index.html** (static page): reads `docs/data/library.json` client-side via JS — no regeneration needed per run
+- **fetch_toc.py** (deterministic script): the latest issue's table of contents for seven
+  rheumatology journals, written to `docs/data/toc.json` (STEP 2b). No AI, and nothing
+  filtered out — a table of contents is the whole issue
 - **digests/YYYY-MM-DD.md** (optional weekly snapshot): audit trail of that week's new items only
 
 This split matters: AI's only touch on the data is assigning a category label — it never
@@ -617,6 +620,42 @@ Pass the classified hits into `update_library(new_hits, "docs/data/library.json"
   deliberately *not* the newest record's publication date (journals post-date issues,
   so that would read as a future date).
 
+## STEP 2b — TABLES OF CONTENTS (run fetch_toc.py)
+`fetch_toc.update_toc("docs/data/toc.json")` refreshes "Seneste numre": the latest
+issue of each journal in `TOC_JOURNALS` (Ann Rheum Dis, Arthritis Rheumatol, Lancet
+Rheumatol, Nat Rev Rheumatol, Rheumatology (Oxford), Arthritis Care Res, RMD Open).
+Deterministic end to end; titles, authors and abstracts verbatim. It returns one
+line per journal for the report.
+
+- **"Latest" is PubMed's own volume/issue fields**, read with esummary over the
+  journal's records dated 200 days back to 120 ahead (ahead, because a January
+  issue printed in December carries a January date). Supplements are left out —
+  J Rheumatol's "Suppl 2" sorted above its December issue.
+- **An issue PubMed is still filling is skipped for the previous one**: the newest
+  issue counts once it holds at least half the median of the three before it. On
+  2026-12-07 Rheumatology (Oxford) 65(12) held 13 records against 52–79 for its
+  predecessors, so 65(11) was shown. The report says when this happens.
+- **Only journals with real issues can be on the list.** PubMed has no issue at
+  all for Semin Arthritis Rheum, and Arthritis Res Ther files a whole year as issue
+  1. J Rheumatol and Scand J Rheumatol were checked and would work.
+- **The whole issue is kept** — editorials, letters, corrections — unlike the
+  library. Each article gets a `section` key from its PubMed type (Editorial,
+  Guideline, Review, Article, Correspondence, Correction; the viewer relabels them
+  in Danish). A "Comment on:"-style title (`COMMENT_TITLE`) is read first, because
+  Rheumatology (Oxford) tags its comment letters Comment + Editorial. "Article" is
+  deliberately not "original research": plain "Journal Article" also covers
+  comments, profiles and research highlights. Within a section, page or article
+  number order; Rheumatology (Oxford) has neither, so PMID order stands in.
+- **A journal that fails keeps last week's entry** rather than vanishing, and the
+  report line says so.
+
+**Worth knowing, found while building it:** only 29 of 175 research articles in
+those seven issues were in the library on 2026-12-07. Most match a disease query
+but none of the five `EVIDENCE_FILTERS` (e.g. "parenteral vs oral glucocorticoids
+in early RA", PMID 42665531), so the sweep never fetches them; at least one
+(42471275, entered 2026-07-18) predates the weekly runs. The viewer's
+"I biblioteket" chip makes the gap visible per issue. Not yet acted on.
+
 ## STEP 3 — VIEWER (static, no regeneration)
 `docs/index.html` + `docs/assets/style.css` read `docs/data/library.json` at load time via fetch
 (cache-busted). Layout:
@@ -788,6 +827,14 @@ Pass the classified hits into `update_library(new_hits, "docs/data/library.json"
   rendered as labeled paragraphs (not flattened text). The chip row sits above the
   toggle so it stays visible while the abstract is collapsed.
 - Empty combo: "Ingen nye."
+- **"Seneste numre"** sits under its own "Tidsskrifter" heading below the evidence
+  types (on a phone, at the end of the same sideways row, heading dropped). It loads
+  `data/toc.json` on first use only — ~400 KB of abstracts most readers never open.
+  The view takes down the group and tier rows and the search box but keeps the
+  evidence tabs, so a tap on a type is the way back. One collapsed section per
+  journal (name, volume, issue, month, count); inside, the issue's sections, each
+  entry with authors, pages, PMID, an abstract toggle, and an "I biblioteket" chip
+  with the evidence type when the article is in the library.
 
 No AI involvement in this step — it's pure JS reading JSON.
 
@@ -823,7 +870,7 @@ merge call (`gh api -X PUT repos/jesperlindhardsen/rheum-digest/pulls/<n>/merge`
 so the session doesn't stop to ask. A stylesheet change still needs its
 `style.css?v=` cache key bumped in `docs/index.html`, or the merge reaches
 nobody's browser (#39 shipped without it; #40 fixed it):
-1. Commit `docs/data/library.json` and `digests/YYYY-MM-DD.md`.
+1. Commit `docs/data/library.json`, `docs/data/toc.json` and `digests/YYYY-MM-DD.md`.
 2. `git push -u origin <branch>`.
 3. Open a pull request against `master` — or find the one the push created
    automatically, which has the commit message as its body, and fill in the real
@@ -849,8 +896,9 @@ branch is not done) AND `docs/index.html` unchanged (static, no regen needed) AN
 `digests/YYYY-MM-DD.md` committed. Report: records added + total + hit count per
 disease group + `refresh_pending_types` numbers + count and PMIDs of anything
 flagged this week, split into those marked `suggest_remove` (pre-ticked as unfit)
-and those left for the owner to judge, and say outright if a window wider than
-8 days was used and why.
+and those left for the owner to judge, the issue shown per journal from
+`update_toc()` (and any it skipped or failed on), and say outright if a window
+wider than 8 days was used and why.
 
 ## Notes for whoever (AI or human) runs this weekly
 - Run order each week: check for an unmerged weekly PR (STEP 5) →
@@ -859,7 +907,8 @@ and those left for the owner to judge, and say outright if a window wider than
   title/authors/abstract), checks `evidence_type`, and sets `flagged` — plus
   `suggest_remove` on a flag it judges unfit outright (STEP 1) →
   `update_library.update_library()` →
-  `update_library.refresh_pending_types()` → digest → commit, push, PR, **merge**.
+  `update_library.refresh_pending_types()` → `fetch_toc.update_toc("docs/data/toc.json")`
+  → digest → commit, push, PR, **merge**.
 - **Run the scripts with the interpreter `pip` installed into, not whatever `python3`
   resolves to.** In the 2026-10-12 container they were different Pythons — `pip` was
   3.13's while `python3` was a 3.11 on an earlier `PATH` entry — so
