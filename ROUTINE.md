@@ -307,6 +307,11 @@ includes `Comment`; `COMMENT_TITLE` drops the title-pattern cases PubMed's
 structured fields don't otherwise flag. `Editorial` alone is *not* excluded — a
 society sometimes publishes its own recommendations in that format (e.g. PMID
 41652650, the Qazaq College of Rheumatology's guidance), which is real content.
+Since 2026-12-07 `COMMENT_TITLE` also catches titles opening "Letter to (the
+editor)", "Authors' reply" and "In reply": over 26 weeks, 12 of the 25 such titles
+in the disease queries matched, all letters, and three had reached the library
+because PubMed had not yet tagged them `Comment` (43144500, 43035220, 42891899 —
+removed, with two older `RE:`/`Response to,` letters that predated the pattern).
 Known gap: a critique with neither a recognisable title nor a `Comment` tag (e.g.
 PMID 42170841, "'More guidelines than rules': reconsidering key gaps...") slips
 through and needs manual removal — there's no PubMed field to catch it by.
@@ -546,7 +551,7 @@ runs four paths, and marks each hit with the ones that found it (`found_by`):
   ("Observational"). **The AI step must set the type of every `default` hit** (about
   half of the new ones). `found_by` and `type_basis` are not stored in the library.
 
-### Recall audit, 2026-12-07 — measured; fixes 1 and 2 applied as "Four search paths" above, 3 still open
+### Recall audit, 2026-12-07 — measured; all three fixes applied (1 and 2 as "Four search paths" above, 3 as the backfill below)
 Prompted by the toc view (STEP 2b). Window: Entrez date 2026-06-07 to 2026-12-07,
 26 weeks; "seven journals" = `fetch_toc.TOC_JOURNALS`. Three separate leaks, in
 order of how plainly they are bugs rather than scope:
@@ -625,8 +630,23 @@ narrative reviews).
 **What was adopted (owner, 2026-12-07):** fix 1 as the `late-indexed` path; fix 2 not as
 the design-word bundle but as the broader `any-type`/`full-journal` paths for tiers 1–3,
 which contain it (narrative reviews included); `guideline[ti]` as proposed. The bundle
-is deliberately *not* used for tier 4, where it was the noisy part. Fix 3, the backfill,
-is still open.
+is deliberately *not* used for tier 4, where it was the noisy part.
+
+**Fix 3 — the backfill, done 2026-12-07 (owner).** All four paths were run over Entrez
+dates 2026-06-07..2026-11-29 in 25 weekly chunks (`fetch_all_hits(days=7, end=...)` —
+`end` was added for this; a single long window would hit `ESEARCH_RETMAX`). It covered
+the weekly runs' weeks too, since those had only ever used the `evidence` path.
+3864 PMIDs were new to the library; AI labelled each from its abstract (same rules as
+the weekly step, in parallel batches). **3656 added, 208 excluded as translational**
+(logged in `excluded.json`), 455 of the additions flagged with `suggest_remove` and
+393 flagged for the owner; 10 more fell outside the 24-month retention. The library
+went from 3000 to 6646 records. The June–July weeks were thinnest — ~280 new a week,
+against ~100 a week for the autumn ones the weekly runs had partly covered.
+Their `first_seen` is the week each would have been seen (the chunk's end date,
+clamped to the record's date) rather than the run date — the opposite of the rule in
+STEP 2 for a recovered missed week, deliberately: 3656 records stamped "new" would have
+buried the weekly "nyt siden sidst" view. Flags and exclusions are listed in
+`digests/2026-12-07-backfill.md`.
 
 ### Translational research and animal studies are out (owner, 2026-12-07)
 The library is clinical evidence. Two layers keep basic science out:
