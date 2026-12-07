@@ -298,6 +298,16 @@ Catastrophic Antiphospholipid Syndrome (PMID 42559394, an SLE case correctly
 classified as SLE despite using "CAPS" for the latter). The fallback regex
 requires "cryopyrin" nearby before accepting a bare CAPS match.
 
+**Records without an abstract are excluded (owner, 2026-12-07).** `_parse_article`
+returns `None` when PubMed has no abstract text. These are nearly all letters, clinical
+images, short comment pieces and editorials, and there is nothing to label from. The
+rule is deliberately not logged in `excluded.json`: if PubMed adds an abstract later,
+a later window can still pick the paper up. The same day, 314 such records were removed
+from the library (222 cases/images, 72 observational letters, 9 guidelines, 8 short
+pieces, 3 RCT letters). That includes a few guidelines published without an abstract,
+e.g. the 2026 BSR guideline on systemic autoimmune rheumatic disease (43039021) and the
+2025 BSR ANCA recommendations (40845173). The rule covers guidelines too.
+
 **Comments and correspondence are excluded, not classified.** A `Comment` on
 someone else's article, or a `Letter` that opens "Comment on:" / "Correspondence
 on:" / "Reply to:" / "Response to:", is secondary literature about another paper —
