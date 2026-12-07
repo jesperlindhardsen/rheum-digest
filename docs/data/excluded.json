@@ -4,6 +4,11 @@
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
+  "40850474": {
+    "title": "Ferroptosis in patients with rheumatoid arthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
   "40917788": {
     "title": "Pathotype-Specific Expression of Granzyme-Perforin Pathway Genes and Their Association With Clinical Disease Activity in Early Rheumatoid Arthritis and in a Randomized Clinical Trial.",
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
@@ -14,6 +19,11 @@
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
+  "41193458": {
+    "title": "A Systematic Review on Natural Products, Nanotechnology and their Recent Updates Towards Management of CFA-induced Rheumatoid Arthritis.",
+    "reason": "Oversigt over naturprodukter i dyremodel (CFA-artritis); uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
   "41345127": {
     "title": "Autoantibody landscape and functional role of anti-C-C motif chemokine receptor 8 autoantibodies in systemic sclerosis: post-hoc analysis of a B-cell depletion trial.",
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
@@ -21,6 +31,11 @@
   },
   "41364167": {
     "title": "Influence of anti-tumor necrosis factor (TNF) treatments on T cell cytokine production in patients with inflammatory joint diseases - comparison of etanercept and anti-TNF monoclonal antibodies. A double-blind, prospective, placebo-controlled study.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "41390732": {
+    "title": "AFG2B gene variants and elevated protein expression in lupus nephritis: new insights into childhood-onset systemic lupus erythematosus.",
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
@@ -34,9 +49,19 @@
     "reason": "Dyreforsøg (MeSH: Animals uden Humans); præklinisk",
     "date": "2026-12-07"
   },
+  "41896698": {
+    "title": "Oral Microbiome in Systemic Autoimmune Diseases: A Systematic Review.",
+    "reason": "Oralt mikrobiom-sammensætning; translationel forskning uden klinisk endepunkt",
+    "date": "2026-12-07"
+  },
   "41909652": {
     "title": "Insights into the pathogenesis of rheumatic and immune diseases from single-cell omics.",
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "41910732": {
+    "title": "Immunopharmacological effects of shikonin in experimental rheumatoid arthritis: a systematic review and meta-analysis of in vivo studies.",
+    "reason": "Dyreforsøg (eksperimentel artritis); uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
   "42072279": {
@@ -64,9 +89,29 @@
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
+  "42202678": {
+    "title": "Increased TLR9 protein level and upregulated serum cytokines IL-10 and IFN1A in systemic lupus erythematous patients.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
   "42211851": {
     "title": "Effect of Pulsed Radiofrequency with Various Time-Course on Rheumatoid Arthritis Joint Pain in Rats.",
     "reason": "Dyreforsøg (titel); præklinisk",
+    "date": "2026-12-07"
+  },
+  "42252893": {
+    "title": "Identifying Antigen-Specific Autoreactive B Cells in Sjögren's Disease: Methodological Challenges and Emerging Strategies.",
+    "reason": "Translationel forskning (metodebrev om B-celler); uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42254336": {
+    "title": "Characterization of calcifications in posterior horn of human meniscus using micro-computed tomography.",
+    "reason": "Ex vivo vævsanalyse af meniskforkalkninger; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42256625": {
+    "title": "Transcriptomic profiling of myocardial biopsies reveals metabolic suppression and autophagy activation in systemic sclerosis-associated primary heart involvement.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
   "42256627": {
@@ -74,13 +119,348 @@
     "reason": "Dyreforsøg (titel); præklinisk",
     "date": "2026-12-07"
   },
+  "42260594": {
+    "title": "Molecular classification of primary Sjögren's syndrome based on salivary gland omics.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42261909": {
+    "title": "Molecular Mechanisms of Polysaccharides in Regulating Immune Function and Treating Rheumatoid Arthritis Through Modulation of Gut Microbiota.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42270499": {
+    "title": "Time-resolved immune dynamics in rheumatoid arthritis under methotrexate therapy.",
+    "reason": "Translationel forskning (single-cell multiomics); uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42272094": {
+    "title": "CCL17 Production and Responsiveness by Synovial Macrophages in Rheumatoid Arthritis Identified by Multiplex Immunohistochemistry.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42272274": {
+    "title": "Distinct Molecular Pathways Supporting Sjögren Disease Clusters and Disease Progression.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
   "42281265": {
     "title": "Genome-Wide DNA Methylation Changes Induced by High-Fat Diet and Methyl Donor Supplementation in Female Lupus Models: An Exploratory Study.",
     "reason": "Dyreforsøg (MeSH: Animals uden Humans); præklinisk",
     "date": "2026-12-07"
   },
+  "42285873": {
+    "title": "Longitudinal profiling reveals immune dynamics and distinct plasma cell signatures during B-cell depletion in IgG4-related disease.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42294735": {
+    "title": "Synovial Telocytes Are Characterized by Efhd1, Dpp4, and Pi16 Expression, Show High Responsiveness to Osmotic Stress, and Exhibit Fibroblast Plasticity Potential.",
+    "reason": "Musestudie og enkeltcelle-sekventering; translationel forskning",
+    "date": "2026-12-07"
+  },
+  "42297438": {
+    "title": "Single-Cell and Spatial Omics Uncover Disease-Specific Synovial Landscapes in Rheumatoid and Psoriatic Arthritis.",
+    "reason": "Mødereferat af basalvidenskabeligt symposium; translationel forskning",
+    "date": "2026-12-07"
+  },
+  "42303382": {
+    "title": "Spatial gene expression of salivary glands in Sjögren's disease highlights T follicular helper cell signalling as an indicator of disease pathogenesis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42303414": {
+    "title": "Stage-resolved mapping of RP105 (CD180)-negative B cells reveals residual plasmablast-lineage skewing in SLE: a cross-sectional study.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42312387": {
+    "title": "Effects of Metabolic Dysregulation on Macrophage Polarization in Rheumatoid Arthritis.",
+    "reason": "Narrativ review om makrofagbiologi ved RA; translationel forskning",
+    "date": "2026-12-07"
+  },
+  "42316370": {
+    "title": "The anti-inflammatory potential of nicotinamide (vitamin B3) in JIA: modulating Treg numbers and function with nicotinamide.",
+    "reason": "In vitro-forskning i Treg-celler ved JIA; translationel, uden klinisk endepunkt",
+    "date": "2026-12-07"
+  },
+  "42319616": {
+    "title": "Targeting RIPK1 is a promising therapeutic avenue for systemic lupus erythematosus.",
+    "reason": "Musestudie; translationel forskning uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42321858": {
+    "title": "Osteoarthritis pain inversely correlates with histidine and glutamine following CSF and serum profiling.",
+    "reason": "Metabolomisk biomarkørstudie i artrose; translationel forskning",
+    "date": "2026-12-07"
+  },
+  "42328892": {
+    "title": "IgG Glycosylation-Dependent CLEC7A Signaling Drives Podocyte Dysfunction in Lupus Nephritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42328894": {
+    "title": "Comparative Transcriptional Profiling of Key Macrophage and Fibroblast Subpopulations in Rheumatoid Arthritis-Associated Lung Disease.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42328895": {
+    "title": "The Role of IgM Anti-acetylated Protein Antibodies and B Cells in the Origin of Antimodified Protein Autoimmunity in Rheumatoid Arthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42330716": {
+    "title": "The Efficacy of Mesenchymal Stem Cell-Based Therapy for Sjögren's Syndrome: A Systematic Review and Meta-Analysis of Preclinical Studies.",
+    "reason": "Metaanalyse af dyreforsøg; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42332762": {
+    "title": "Targeting inflammatory and angiogenic responses by small-molecule kinase inhibitors in a 3D macrophage-containing spheroid model of rheumatoid arthritis synovial tissue.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42333029": {
+    "title": "Colchicine Inhibits Chemokine Production in Monosodium Urate-Stimulated Innate Immune Cells.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42334244": {
+    "title": "Fibroblast Mitochondrial Ca2+ Overload Drives Skin Fibrosis via Mitochondrial DNA Leakage and Cyclic GMP-AMP Synthase-Stimulator of Interferon Genes Activation in Systemic Sclerosis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42340684": {
+    "title": "Targeting LRRC15-expressing fibroblasts holds therapeutic potential to ameliorate inflammation and fibrosis in autoimmune diseases.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42362496": {
+    "title": "Synovial Fluid Cell Profiling Identifies Distinct Inflammatory Phenotypes in Late-Onset Rheumatoid Arthritis and Polymyalgia Rheumatica.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42364159": {
+    "title": "Exploratory comparison of immune cell compositions across organs in IgG4-related disease.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42368994": {
+    "title": "An Observational Case-Control Study of the Anti-Inflammatory Effects of Bromelain on Peripheral Blood Mononuclear Cells from Patients with Systemic Lupus Erythematosus.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42370500": {
+    "title": "Ultrastructural alterations in the bronchial mucosa of patients with early interstitial lung disease associated with systemic sclerosis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42370510": {
+    "title": "Synovial resident macrophage-derived PU.1 alleviates rheumatoid arthritis by promoting efferocytosis of fibroblast-like synoviocytes.",
+    "reason": "Dyreforsøg og cellemekanismer; translationel forskning uden for afgrænsningen",
+    "date": "2026-12-07"
+  },
+  "42373139": {
+    "title": "Type I interferons enhance B cell activation and promote differentiation of double negative 2 cells in SLE.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42373566": {
+    "title": "Dnmt3a Mutations Limit Normal and Autoreactive CD4+ T Follicular Helper Responses and Attenuate T Cell-Driven Joint Inflammation.",
+    "reason": "Dyreforsøg; translationel forskning uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42381053": {
+    "title": "Machine learning reveals X chromosome transcriptional signatures that classify systemic lupus erythematosus in females.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42381080": {
+    "title": "Elucidating the mechanism of taurine in alleviating osteoarthritis progression based on bioinformatics, machine learning algorithm, and experimental validation.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42384965": {
+    "title": "Disease activity and anti-topoisomerase I antibody positivity are associated with elevated serum B cell activating factor levels and a B cell subset-wide reduction of BAFF-receptor expression in SSc.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42386273": {
+    "title": "Anti-endothelin receptor A autoantibodies associate with immunovascular risk and activate endothelial signalling in SLE.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42386282": {
+    "title": "Distinct Gut Microbiomic and Metabolomic Signatures in Knee and Hip Osteoarthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42387644": {
+    "title": "Metabolomics and cardiovascular risk factors in autoimmune-mediated connective tissue diseases - an exploratory, hypothesis-generating study.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42389289": {
+    "title": "Oral Contraceptive Pill Use is Associated with Lower Levels of Plasma Calprotectin in Premenopausal Women.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42389881": {
+    "title": "T-bet expression in B cell subsets: Association with T peripheral helper cells and clinical activity in systemic lupus erythematosus.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42393599": {
+    "title": "Molecular endotypes in musculoskeletal disorders: a systematic review.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42399123": {
+    "title": "PD-1 signalling restrains pathogenic T peripheral helper and effector CD4⁺ T cell functions in rheumatoid arthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42405423": {
+    "title": "Deep Immunophenotyping Reveals Distinct Immune Signatures in Axial Spondyloarthritis and Psoriatic Arthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42410622": {
+    "title": "Differential gene expression of retrotransposons (LTR and non-LTR) in peripheral blood leukocytes of people with gout.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42419788": {
+    "title": "Colchicine enhances macrophage cholesterol efflux by targeting DTL-mediated ubiquitination and degradation of ABCA1.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42420674": {
+    "title": "On the correlation of tryptophan and its kynurenine pathway metabolites level in blood, saliva and urine in systemic sclerosis patients.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42423821": {
+    "title": "Identification of ferroptosis hub gene cDKN1A relating to immune microenvironment in rheumatoid arthritis via bioinformatic analysis and experimental verification.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42425798": {
+    "title": "Functional insights into autoantibodies targeting muscarinic acetylcholine receptors in Sjögren's disease.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
   "42428274": {
     "title": "From inflammatory initiation to fibrotic remodeling: mechanisms and precision therapeutic strategies in otorhinolaryngologic involvement of IgG4-related disease.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42429909": {
+    "title": "Integrated machine learning framework identifies EPSTI1 as a key diagnostic biomarker for Sjögren's disease: multi-cohort transcriptomic validation and single-cell characterization.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42431785": {
+    "title": "Symmetrical dimethylarginine as the central antigenic determinant of anti-Smith autoantibodies in systemic lupus erythematosus.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42432372": {
+    "title": "Reduction of monocyte activation and oxidative stress by phosphodiesterase 4 blockade in Behçet's syndrome.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42438152": {
+    "title": "Examining the role of dipeptidyl peptidase IV (DPPIV) in psoriatic disease.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42439461": {
+    "title": "Transcriptomic Profiling and Drug Repurposing Identify Fostamatinib as a Candidate Therapeutic Agent for IgG4-Related Sialadenitis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42444142": {
+    "title": "Free IL-18 in NLRC4-associated autoinflammatory disease without macrophage activation syndrome.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42457337": {
+    "title": "Integrated immune profiling identifies a coordinated T-cell activation and inflammatory signature in SLE.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42458217": {
+    "title": "Targeting ERK1/2 attenuates neutrophil extracellular traps-mediated pro-inflammatory and pro-fibrotic effects in myositis-associated interstitial lung disease.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42459084": {
+    "title": "Expression Profile and Clinical Significance of Ferroptosis-Related Genes in Peripheral Blood Mononuclear Cells of Patients with Systemic Sclerosis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42461565": {
+    "title": "Adventitial root extract of oplopanax elatus alleviates rheumatoid arthritis via inhibiting NETosis.",
+    "reason": "Urteekstrakt, NETosis in vitro og musemodel; translationel forskning",
+    "date": "2026-12-07"
+  },
+  "42461566": {
+    "title": "Platelet ferroptosis promotes oxidized DNA release and SLE progression.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42467826": {
+    "title": "Kidney-infiltrating proteinase 3-positive granulocytes are abundant in lupus nephritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42469880": {
+    "title": "Distinct cytokine and chemokine alterations in bronchoalveolar fluid from patients with systemic juvenile idiopathic arthritis associated lung disease (SJIA-LD).",
+    "reason": "Cytokinmåling i BAL-væske; translationel forskning uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42471274": {
+    "title": "Single-cell analysis identifies monocyte signatures of disease activity and clinical subtypes in Behçet's disease.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42480797": {
+    "title": "Interleukin-33 drives abnormal bone remodeling in ankylosing spondylitis via inhibition of osteoclast differentiation.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42482111": {
+    "title": "Dysregulated IL-6 pathway activity in idiopathic inflammatory myopathies.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42484797": {
+    "title": "Reticuline alleviates rheumatoid arthritis by suppressing the JAK/STAT signaling pathway.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42489126": {
+    "title": "A Combined Transcriptomics and Proteomics Approach to Identify Immune Signatures in ANCA-Associated Glomerulonephritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42489790": {
+    "title": "Gold nanoparticles (AuNPs) as emerging anti-inflammatory agents: mechanisms, therapeutic advances, and future directions-a systematic review and meta-analysis.",
+    "reason": "Præklinisk nanopartikel-meta-analyse; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42490203": {
+    "title": "One-carbon metabolism upregulated in lupus promotes the differentiation and effector functions of human B and T cells.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42493309": {
+    "title": "Spatial transcriptomics reveals mechanism of autoimmunity driven by internalised autoantibodies.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42493310": {
+    "title": "CNS immune remodelling in SLE associated with anti-CD19 CAR-T therapy.",
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
@@ -89,8 +469,23 @@
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
+  "42498579": {
+    "title": "Rheumatoid arthritis susceptibility genes show pathotype-specific expression in synovial tissue of patients with early treatment-naïve RA.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
   "42499440": {
     "title": "Alterations in gut microbiota composition in adult patients with familial Mediterranean fever: a pilot case-control study.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42506551": {
+    "title": "Polymer Microneedles for Localized Drug Delivery in Musculoskeletal Tissue Regeneration.",
+    "reason": "Biomaterialeforskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42516097": {
+    "title": "Persistent SARS-CoV-2 Spike Protein in Vasculitic Skin Lesions after Infection or mRNA Vaccination: A Retrospective Case control Immunofluorescence Study.",
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
@@ -104,6 +499,16 @@
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
+  "42538826": {
+    "title": "Association of Th2-like inflammation with Tfh/Tph-germinal center immune programmes in submandibular gland lesions of IgG4-related disease.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42549483": {
+    "title": "Age-Associated B Cells Contribute to Inflammation Via Antibody-Independent Mechanisms in Takayasu Arteritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
   "42551186": {
     "title": "Serum sPD-1 and sTIM-3 as T-cell exhaustion biomarkers in systemic lupus erythematosus: the IL-6-associated exhaustion axis and the SLE Immune Exhaustion Index.",
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
@@ -114,14 +519,114 @@
     "reason": "Dyreforsøg (MeSH: Animals uden Humans); præklinisk",
     "date": "2026-12-07"
   },
+  "42556859": {
+    "title": "CircSMURF2 alleviates cell apoptosis by binding DIABLO promote ubiquitination and its expression level and clinical significance in lupus nephritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42562756": {
+    "title": "EXTL3 dysfunction identified as a driver of aberrant bone development in severe familial ankylosing spondylitis.",
+    "reason": "Genetisk-mekanistisk studie med musemodel; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42574063": {
+    "title": "Type I Interferon Drives Dysfunction of a Distinct CD8+ HLA-DRB1+ T Cell Subset in Systemic Lupus Erythematosus.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42578414": {
+    "title": "Elevated Histamine Receptor 2 and Toll-Like Receptor 7 Expression in Rheumatoid Arthritis: Insights Into Inflammatory Mechanisms and Potential Therapeutic Strategies.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42578513": {
+    "title": "Single-Cell Profiling of Lymphoid and Myeloid Compartments Reveals Coordinated Immune Dysregulation and Enhanced Monocyte-Centric Intercellular Communication in Relapsing Polychondritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42593283": {
+    "title": "Gut microbiota dysbiosis and plasma lipidomic signatures in systemic lupus erythematosus.",
+    "reason": "Mikrobiom/lipidomik-studie uden klinisk endepunkt; uden for afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42595656": {
+    "title": "Spatially distinct macrophage subsets drive myofibroblast heterogeneity and maladaptive fibrosis in lupus nephritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
   "42604416": {
     "title": "Hypomethylation of the Human OAS2 Gene in Blood Cells as a Potential Biomarker for Rheumatoid Arthritis: Findings from an Iranian Case-control Study.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42605074": {
+    "title": "Early longitudinal proteomic changes during sirolimus therapy in tocilizumab-refractory idiopathic multicentric Castleman disease.",
+    "reason": "Proteomisk tilægsanalyse ved Castleman; translationel, uden for afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42606942": {
+    "title": "TMEM176B is co-expressed with TMEM176A and upregulated in peripheral blood monocytes of patients with primary Sjögren's syndrome.",
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
   "42607743": {
     "title": "Mosquito Diversity and Meteorological Factors across Agro-Climatic Zones of the Western Ghats Mountain in Maharashtra, India (2023-2024).",
     "reason": "Dyreforsøg (MeSH: Animals uden Humans); præklinisk",
+    "date": "2026-12-07"
+  },
+  "42608142": {
+    "title": "Large-Scale Autoantibody Reactome Analysis Reveals Shared and Specific Signatures Across Different Immune-Mediated Inflammatory Diseases.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42608901": {
+    "title": "FSCN1 Promotes Rheumatoid Arthritis Progression via Inhibiting TRIM38-Mediated Ubiquitination of IGF2BP1 in Fibroblast-Like Synoviocytes.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42609091": {
+    "title": "Induction of type I and III interferons by viral and endogenous stimuli in systemic sclerosis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42623113": {
+    "title": "Sjögren's disease patients with no hyposalivation and with short oral dryness complaints contain more T cells in salivary gland parenchyma.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42624615": {
+    "title": "SIK inhibitor HG-9-91-01 suppresses the pathogenic activity of fibroblast-like synoviocytes in rheumatoid arthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42632785": {
+    "title": "The private truncating Toll-like receptor 7 p.Glu834* variant associates with juvenile-onset systemic lupus erythematosus and pathological cytokine expression in vitro.",
+    "reason": "Genvariant med in vitro-mekanismestudie; translationel, uden for afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42634083": {
+    "title": "Exploratory Analysis of the Inhibitory Effects of Propranolol on NLRP3 and Pyrin Inflammasomes.",
+    "reason": "In vitro-studie af inflammasomer i muse- og humane celler; translationel forskning",
+    "date": "2026-12-07"
+  },
+  "42635289": {
+    "title": "Interleukin-12 Signaling Promotes Podocyte Senescence in Lupus Nephritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42635554": {
+    "title": "Single-cell profiling reveals senescent bone marrow mesenchymal stem cell subpopulations driving pathological ossification in ankylosing spondylitis.",
+    "reason": "Single-cell-studie af stamceller; translationel forskning uden for afgrænsningen",
+    "date": "2026-12-07"
+  },
+  "42640011": {
+    "title": "Complement Activation Linked to Type II Interferon Signaling in Still Disease.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42657656": {
+    "title": "Efficacy of the Bispecific Anti-BAFF/IL-21 Antibody CZ105 Bis2 in Models of Systemic Lupus Erythematosus.",
+    "reason": "Prækliniske modeller af nyt antistof; translationel forskning uden for afgrænsningen",
     "date": "2026-12-07"
   },
   "42665181": {
@@ -134,13 +639,103 @@
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
+  "42674810": {
+    "title": "Crotonylome profiling identifies MLKL crotonylation in lupus nephritis associated with RAB1A-mTOR signalling and autophagy changes in tubular epithelial cells.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42676739": {
+    "title": "Follow the Molecule from Crystal Arthropathy to Comorbidities: The 2024 G-CAN Gold Medal Award Awardee Lecture.",
+    "reason": "Translationel prisforelæsning om molekylære mekanismer; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42677343": {
+    "title": "A Comprehensive Analysis of Differential Protein Expression in the Plasma of Rheumatoid Arthritis Patients Utilizing Data-Independent Acquisition (DIA) Proteomics Technology.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42678170": {
+    "title": "Persistent Interleukin-18 Fuels Expansion of CD38+HLA-DR+CD8+ T Cells in Still Disease and Macrophage Activation Syndrome.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42681974": {
+    "title": "Down-Regulated Fli1 in Scleroderma Myeloid Cells Contributes to Cardiac Fibrosis Via a Galectin-3/mTOR Dependent Pathway.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
   "42685339": {
     "title": "A SINE-like insertion in intron 13 of the ATP7A gene is associated with a mild form of Menkes-like disease in a Cavalier King Charles Spaniel.",
     "reason": "Dyreforsøg (MeSH: Animals uden Humans); præklinisk",
     "date": "2026-12-07"
   },
+  "42687564": {
+    "title": "Early Synovial Regulatory T Cell Engagement in Posttraumatic Osteoarthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42693941": {
+    "title": "Inflammaging reshapes the immune ecosystem in IgG4-related dacryoadenitis and sialadenitis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42695806": {
+    "title": "CASTOR1 Regulates Humoral Immune Responses and Contributes to the Pathogenesis of Systemic Lupus Erythematosus.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42696213": {
+    "title": "NETs mediate neuropathic pain in PSS-PN by participating in inflammatory injury to the vasa nervorum.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42697828": {
+    "title": "SDH inhibition quenches rheumatoid arthritis flare-associated IL-1β+IFN-γ+ macrophages via NF-κB/STAT4.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42697981": {
+    "title": "Antibiotic-induced loss of gut SCFAs exacerbates alphavirus arthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
   "42703413": {
     "title": "A Shared EGR1-IL-32-Macrophage Polarisation Signature in Rheumatoid Arthritis and Metabolic Dysfunction-Associated Steatotic Liver Disease.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42703760": {
+    "title": "Single-Cell RNA Sequencing of Peripheral Blood Defines Two Immunologic Subtypes of Sjögren's Disease Distinguished by Anti-SSA Antibodies and Aberrant B Cell Populations.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42703771": {
+    "title": "The synergistic impact of granulocytic myeloid-derived suppressor cells and innate lymphoid cells in systemic sclerosis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42703787": {
+    "title": "Inhibition of Endothelial BRD4 Alleviates Lupus Nephritis Partly Through Interacting With FLI-1.",
+    "reason": "Dyre- og cellestudie; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42703802": {
+    "title": "Optimizing Efficacy to Safety Ratio of Glucocorticoids in Rheumatoid Arthritis Models by Leveraging Peroxisome Proliferator-Activated Nuclear Receptor-α Agonism.",
+    "reason": "Dyremodelstudie; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42703964": {
+    "title": "Human Monocytic Models Reveal Genotype-Dependent Inflammatory Programs in VEXAS Syndrome.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42714959": {
+    "title": "Systemic and local autoantibody responses to extracellular matrix proteins define inflammatory phenotypes across arthropathies.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42716669": {
+    "title": "Proinflammatory autoantibodies enhancing tumor necrosis factor and RANKL signaling in axial spondyloarthritis associate with hyperphosphorylated progranulin and osteoprotegerin.",
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
@@ -154,14 +749,94 @@
     "reason": "Dyreforsøg (titel); præklinisk",
     "date": "2026-12-07"
   },
+  "42731883": {
+    "title": "Unveiling the molecular and immune heterogeneity across distinct disease activity states of systemic lupus erythematosus through integrative bulk and single-cell transcriptomics.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42731886": {
+    "title": "Identification and functional characterisation of SCO1 as a mitochondria-related biomarker in lupus nephritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42731887": {
+    "title": "Integrated metabolomics and DNA methylation signatures and their association with flare remission in SLE.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
   "42738862": {
     "title": "SLE-Associated rs2295613(A) Allele Strengthens a Predicted c-MYC Motif and Enhances SLAMF1 Promoter Reporter Activity in B Cells.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42745343": {
+    "title": "Differential regulation of SOCS signalling and immunoproteasome pathways by JAK inhibitors and TNF inhibitors in rheumatoid arthritis.",
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
   "42748316": {
     "title": "The role of collagen types I and II in the regeneration of temporomandibular joint and bone tissues - from molecular mechanisms to modern treatment protocols: Literature review.",
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42750572": {
+    "title": "Transcriptomic Profiling in Skeletal Muscle Identifies Associations With Knee Osteoarthritis: The Study of Muscle, Mobility and Aging.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42752301": {
+    "title": "Clinical implication and tissue-specific activation of the OX40-OX40L costimulatory pathway in Sjögren's disease.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42755331": {
+    "title": "Dysregulation of Peripheral Blood B Cells and Natural Killer Cells Is Associated With Myocarditis in Idiopathic Inflammatory Myopathies.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42760261": {
+    "title": "Multiple autoantibody-producing B-cell clones coexist within a single human salivary gland.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42765437": {
+    "title": "Aryl Hydrocarbon Receptor Regulates Uric Acid Homeostasis.",
+    "reason": "Dyreforsøg om urinsyrehomeostase; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42778309": {
+    "title": "Inhibition of STING modulates dendritic cell responses and ameliorates podocyte injury in SLE.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42778335": {
+    "title": "Distinct molecular signature in relapsed patients with ANCA-associated vasculitis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42778485": {
+    "title": "HOXD13 links positional identity to primary cilia-dependent signalling in synovial fibroblasts.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42782481": {
+    "title": "A mitoxyperiosis-associated gene signature correlates with immune disturbance and provides a potential diagnostic biomarker for systemic lupus erythematosus.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42786675": {
+    "title": "Development and Characterization of a Fully Human Recombinant MPO-ANCA Monoclonal Antibody as Candidate Quality Control Material.",
+    "reason": "Laboratorieudvikling af ANCA-kontrolmateriale; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42788850": {
+    "title": "Dual Effects of β-TrCP2 Deletion in Bone Homeostasis: Suppression of Osteoclastogenesis and Enhancement of Osteoblast Activity.",
+    "reason": "Dyreforsøg om knogleomsætning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42791579": {
+    "title": "Reversing detrimental effects of OA-related terminal maturation in high-throughput in vitro and biomimetic ex vivo human models.",
+    "reason": "In vitro-organoidmodel af artrose; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
   "42794842": {
@@ -179,8 +854,23 @@
     "reason": "Dyreforsøg (MeSH: Animals uden Humans); præklinisk",
     "date": "2026-12-07"
   },
+  "42805835": {
+    "title": "BAFF-APRIL blockade reveals isotype-specific pathogenic autoantibody remodelling in antiphospholipid syndrome.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42806909": {
+    "title": "Neutrophil-Driven Inflammation in Pediatric Chronic Recurrent Multifocal Osteomyelitis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
   "42810367": {
     "title": "Cellular and proteomic changes following administration of peresolimab in patients with rheumatoid arthritis: a post-hoc analysis of a randomised phase 2a trial.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42810773": {
+    "title": "Protein biomarkers of inflammation in women with SLE and their newborn children.",
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
@@ -189,9 +879,34 @@
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
+  "42814600": {
+    "title": "PD-1 on CD8+T cells are low in Behçet's disease and is not normalised with type-I interferon.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42816712": {
+    "title": "Identification and functional characterization of ASCC2 as a diagnostic biomarker and immune regulatory hub in Kawasaki disease.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
   "42816751": {
     "title": "The Role of Innate Lymphoid Cells in Autoimmune, Allergic and Infectious Diseases: A Systematic Review.",
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42817078": {
+    "title": "Extraintestinal Reprogramming of Colon-Derived CD4+ Intraepithelial Lymphocytes Reveals a Mechanism Underlying the Gut-Joint Axis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42823099": {
+    "title": "Early features of cellular ageing impair differentiation capacity in human lymph node fibroblasts prior to rheumatoid arthritis onset.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42839246": {
+    "title": "Temporal dynamics of inflammatory proteins in the pre-symptomatic phase of rheumatoid arthritis related to seroconversion.",
+    "reason": "Proteomisk biomarkøropdagelse i præklinisk RA; uden klinisk endepunkt",
     "date": "2026-12-07"
   },
   "42839869": {
@@ -209,8 +924,93 @@
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
+  "42855418": {
+    "title": "Multiomics landscape of systemic sclerosis: from autoantibody-positivity to established disease.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42856848": {
+    "title": "4-Octyl itaconate inhibits synovial fibroblast activation by targeting Nrf2 to exert anti-inflammatory effects in rheumatoid arthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42862270": {
+    "title": "Increased METTL1 expression in B cell subsets correlates with disease activity and immunological features in SLE.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42864497": {
+    "title": "Trained immunity in chronic, relapsing and low-grade joint inflammation.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42864678": {
+    "title": "Proteomic landscape of IGF-I gene transfer in osteoarthritis-derived human bone marrow stromal cells undergoing chondrogenesis.",
+    "reason": "Translationel forskning (proteomik i stamceller); uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42865188": {
+    "title": "A3 Adenosine Receptor in Rheumatoid Arthritis: Friend or Foe? A Key Mediator of Different Signaling Pathways.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42873679": {
+    "title": "Serum zonulin levels and intestinal permeability in Behçet's syndrome: a cross-sectional study.",
+    "reason": "Translationel forskning (tarmpermeabilitet); uden klinisk endepunkt",
+    "date": "2026-12-07"
+  },
+  "42873685": {
+    "title": "Neutrophil extracellular traps activate lymphocytes in systemic lupus erythematosus.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42873690": {
+    "title": "FMO2+ fibroblasts as a potential disease-associated subset in the submandibular gland of IgG4-related disease: insights from single-cell RNA sequencing comparative analysis with the labial gland in primary Sjögren's syndrome.",
+    "reason": "Translationel forskning (single-cell RNA-sekventering); uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42873698": {
+    "title": "Prokineticin 2 promotes endoplasmic reticulum stress in rheumatoid arthritis by potentiating IL-1β-induced inflammation.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42873708": {
+    "title": "Serum advanced glycation end products and glyoxalase-1 levels in Behçet's disease: a cross-sectional study.",
+    "reason": "Translationel forskning (AGE/glyoxalase-signalvej); uden klinisk endepunkt",
+    "date": "2026-12-07"
+  },
+  "42880393": {
+    "title": "Modeling progressive pseudorheumatoid arthropathy of childhood: Disease progression and cartilage pathology in CCN6 knockout sheep.",
+    "reason": "Dyremodel (får); uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42886522": {
+    "title": "The trajectory of gout: mapping pathogenic cell states from flares to tophus.",
+    "reason": "Translationel forskning (single-cell-review af cellestadier); uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
   "42888447": {
     "title": "Exploring gut microbiome dysbiosis in vasculitis in adults: a systematic review.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42894224": {
+    "title": "CYBB regulates synovial fibroblast inflammatory activation and sEV-mediated synovial-cartilage communication in osteoarthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42897363": {
+    "title": "Single-cell eQTL Mendelian randomization reveals the monocyte-associated PRKCB-CTSL axis as a candidate regulatory pathway and potential therapeutic target in rheumatoid arthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42897680": {
+    "title": "Roflumilast mitigates cartilage degeneration in osteoarthritis by activating CFTR-mediated anti-apoptotic signaling.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42897993": {
+    "title": "Activated B cells steer fibroblasts towards a proinflammatory phenotype in giant cell arteritis.",
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
@@ -219,9 +1019,64 @@
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
+  "42899616": {
+    "title": "Mechanistic Landscape and Therapeutic Opportunities of Non-Coding RNAs in Modulating Fibroblast-Like Synoviocytes in Rheumatoid Arthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42901778": {
+    "title": "Single-cell analysis reveals CXCL16+ dendritic cells and clonally expanded GZMK+ CD4 T cells driving joint inflammation in psoriatic arthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42905497": {
+    "title": "Dysregulation of macrophage colony stimulating factor in Paget's disease of bone.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42918701": {
+    "title": "Type I interferon activation in classical monocytes and GZMK+ CD8+ T cells characterises the ultrasound-negative phase of imminent rheumatoid arthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42918857": {
+    "title": "Primary cilia as regulators of fibrosis and potential therapeutic targets.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42919619": {
+    "title": "Synovial fluid cell isolation protocol affects immune cell recovery and composition across inflammatory states.",
+    "reason": "Laboratoriemetode for celleisolation; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42919622": {
+    "title": "Interleukin-4-induced transcription of immunoglobulin genes in CD8+ T cells: implications for rheumatoid arthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42924268": {
+    "title": "Single-cell RNA sequencing highlights the heterogeneity of neutrophils in granulomatosis with polyangiitis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
   "42928512": {
     "title": "Novel Therapy for Severe Bilateral Pyogranulomatous Blepharitis Secondary to Hyaluronic Acid Filler in a Dog.",
     "reason": "Dyreforsøg (MeSH: Animals uden Humans); præklinisk",
+    "date": "2026-12-07"
+  },
+  "42934003": {
+    "title": "Kidney spatial multiomics mapping decodes scleroderma renal crisis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42934005": {
+    "title": "A CCL20+ macrophage subpopulation is the major producer of TNF in axial spondyloarthritis synovium and is driven by CD40L and a myeloid autocrine circuit.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42935446": {
+    "title": "The Secretome of Umbilical Cord-Derived Mesenchymal Stromal Cells Reprogrammed to a Glycolytic Metabolism Promotes Treg Generation and Naive CD4 T Cells Stability in Peripheral Blood Mononuclear Cells From Patients With Rheumatoid Arthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
   "42937681": {
@@ -229,14 +1084,69 @@
     "reason": "Dyreforsøg (MeSH: Animals uden Humans); præklinisk",
     "date": "2026-12-07"
   },
+  "42944788": {
+    "title": "CD226⁺TIGIT⁺ MAIT cells exhibit an increased relative frequency and a checkpoint-enriched phenotype in Sjögren's disease.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42947249": {
+    "title": "Diffuse large B cell lymphoma in rheumatoid arthritis express polyreactive and autoreactive BCRs binding protein modifications.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42954236": {
+    "title": "Exploring the faecal miRNA profile in familial Mediterranean fever patients and the role of miR-21-5p in inflammatory pathways associated with FMF pathogenesis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
   "42960181": {
     "title": "Clinical and 18F-FDG PET/CT imaging features in a dog with bacterial sepsis of unknown origin.",
     "reason": "Dyreforsøg (MeSH: Animals uden Humans); præklinisk",
     "date": "2026-12-07"
   },
+  "42963274": {
+    "title": "Spatial transcriptomics in immune-mediated necrotising myopathy uncovers a specific necrotic signature related to immune-driven fibrosis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
   "42965615": {
     "title": "Sarcocystis sp. infection associated to encephalomyelitis and myositis in a Brazilian dog.",
     "reason": "Dyreforsøg (MeSH: Animals uden Humans); præklinisk",
+    "date": "2026-12-07"
+  },
+  "42965755": {
+    "title": "Integration of bioinformatics and machine learning reveals oxidative stress-associated gene signatures and molecular subtypes in myositis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42966666": {
+    "title": "Proinflammatory strains of Mediterraneibacter gnavus are enriched during spondyloarthritis and bolster disease severity in animal model.",
+    "reason": "Mikrobiom- og dyremodelstudie; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42966831": {
+    "title": "Frequency of CD4⁺CXCR5⁺CD127^(lo) TFR cells in patients with rheumatoid arthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42971883": {
+    "title": "Nicotinamide N-methyltransferase drives fibroblast activation and skin fibrosis in systemic sclerosis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42978065": {
+    "title": "Identification of C3d Complement Fragments in Lesional Tissues in ANCA-Associated Vasculitis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42980335": {
+    "title": "Differentiation and Pathologic Significance of Tissue-Resident Memory-Like CD8+ T Cells in Systemic Lupus Erythematosus.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42980364": {
+    "title": "Spatial Proteomics Identifies Distinct Synovial Microenvironments in Hip and Knee Osteoarthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
   "42983427": {
@@ -249,9 +1159,84 @@
     "reason": "Dyreforsøg (MeSH: Animals uden Humans); præklinisk",
     "date": "2026-12-07"
   },
+  "42983754": {
+    "title": "Depth-specific characterization of bone microarchitecture in the femoral head: implications for osteoarthritis and osteoporosis research.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42986514": {
+    "title": "Integrated bulk and single-cell transcriptomic analyses prioritize candidate genes associated with lysosomes and ferroptosis in rheumatoid arthritis synovium.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42988555": {
+    "title": "Sex-specific transcriptional reprogramming of CD4+ T cells and monocytes in giant cell arteritis reveals female-biased immune dysregulation.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42988692": {
+    "title": "Making sense of publicly available omics dataset.",
+    "reason": "Metodeoversigt om omics-datasæt; translationel, uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42988916": {
+    "title": "Novel platform recapitulates microbe-gut-cartilage axis in vitro.",
+    "reason": "Translationel forskning (in vitro-model); uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42989003": {
+    "title": "Expression of herpes simplex virus-related genes in peripheral blood leukocytes of patients with behçet's disease: a case-control study.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "42998025": {
+    "title": "Intrinsic chondrogenic transcriptional marker expression is preserved in rheumatoid arthritis synovial fibroblasts but is negatively associated with methotrexate dose.",
+    "reason": "In vitro-studie af synoviale fibroblaster; translationel forskning",
+    "date": "2026-12-07"
+  },
+  "43001850": {
+    "title": "Systematic evaluation of animal models for systemic sclerosis-associated interstitial lung disease: focus on pulmonary and extrapulmonary pathophysiology.",
+    "reason": "Oversigt over dyremodeller; translationel forskning uden for afgrænsningen",
+    "date": "2026-12-07"
+  },
   "43001851": {
     "title": "WTAP regulates PTEN through m6A methylation to modulate the inflammatory response in CD4+ T cells from patients with ankylosing spondylitis.",
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "43001854": {
+    "title": "Obesity-exacerbated lupus via leptin-induced putrescine depletion and Tfh cell hyperactivation.",
+    "reason": "Mekanismestudie af leptin og Tfh-celler; translationel forskning",
+    "date": "2026-12-07"
+  },
+  "43001861": {
+    "title": "Serum cytokine profiling identifies distinct immune phenotypes in eosinophilic granulomatosis with polyangiitis: interleukin-25- and interleukin-5-driven eosinophilic subtypes.",
+    "reason": "Serum-cytokinprofilering; translationel forskning uden klinisk endepunkt",
+    "date": "2026-12-07"
+  },
+  "43016348": {
+    "title": "Endothelial IFI16 drives vasculopathy and profibrotic remodelling in SSc by activating JAK/STAT signalling.",
+    "reason": "Endotel-IFI16 og JAK/STAT-mekanismer; translationel forskning",
+    "date": "2026-12-07"
+  },
+  "43032780": {
+    "title": "Synovial and serum S100A4 expression in rheumatoid arthritis is observed across disease stages and synovial pathotypes.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "43037860": {
+    "title": "Identification of IFI44L as a potential immune-associated molecule and theoretical CAR-T target for systemic lupus erythematosus: a cross-platform bioinformatic analysis.",
+    "reason": "Bioinformatisk gen-screening; translationel forskning uden klinisk endepunkt",
+    "date": "2026-12-07"
+  },
+  "43039800": {
+    "title": "Shared and distinct inflammatory signatures in gout flare and acute CPP crystal arthritis: systemic inflammation persists in gout despite achieving serum urate target.",
+    "reason": "Inflammatorisk proteomprofil; translationel forskning uden klinisk endepunkt",
+    "date": "2026-12-07"
+  },
+  "43049597": {
+    "title": "Metabolomic signatures in synovial tissue characterize osteoarthritis-like phenotypes in rheumatoid arthritis of knee.",
+    "reason": "Synovial metabolomprofilering; translationel forskning",
     "date": "2026-12-07"
   },
   "43058319": {
@@ -259,14 +1244,69 @@
     "reason": "Dyreforsøg (MeSH: Animals uden Humans); præklinisk",
     "date": "2026-12-07"
   },
+  "43059603": {
+    "title": "Sjögren's Disease Salivary Gland Fibroblast Subsets are Interferon Enriched and Aberrantly Promote Pain.",
+    "reason": "Enkeltcelle-RNA-sekventering af spytkirtel; translationel forskning",
+    "date": "2026-12-07"
+  },
+  "43064606": {
+    "title": "Citrullinated antigens induce TLR4-mediated cross-presentation to drive cytotoxic anti-citrullinated antigen CD8⁺ T cell responses in rheumatoid arthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "43064879": {
+    "title": "Shared genetic susceptibility to ulcerative colitis and rheumatoid arthritis: an integrative analysis of B cells and candidate genes.",
+    "reason": "Genetisk-cellulær integrationsanalyse; translationel, uden for afgrænsningen",
+    "date": "2026-12-07"
+  },
+  "43067572": {
+    "title": "The musculin-DUSP22 axis drives a mechanically hyperactive cytotoxic program in CD8⁺ T cells to promote SLE progression.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "43069280": {
+    "title": "Immunometabolic mechanisms across psoriatic disease: linking psoriasis to psoriatic arthritis.",
+    "reason": "Oversigt over immunmetaboliske mekanismer; translationel forskning",
+    "date": "2026-12-07"
+  },
+  "43069465": {
+    "title": "Developing a patient-specific induced pluripotent stem cell-derived monocyte model for FMF and mevalonate kinase deficiency.",
+    "reason": "iPSC-cellemodel; translationel forskning uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
   "43073894": {
     "title": "Single-cell RNA sequencing of subretinal fluid reveals an immunosuppressive macrophage phenotype in exudative retinal detachment: a case report.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "43075282": {
+    "title": "Molecular Docking and Molecular Dynamics-Based Investigation of the Potential Anti-Inflammatory and Cell-Survival Regulatory Mechanisms of Dapansutrile in Rheumatoid Arthritis.",
+    "reason": "In silico-docking-studie; translationel, uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "43081875": {
+    "title": "Metabolomics in ankylosing spondylitis: insights into pathogenesis and biomarker discovery.",
+    "reason": "Oversigt over metabolomforskning; translationel, uden for afgrænsningen",
+    "date": "2026-12-07"
+  },
+  "43081889": {
+    "title": "ISG15+ CD4+ T cells are enriched in anti-MDA5 dermatomyositis and promote IL-1β production via LFA-1.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
+    "date": "2026-12-07"
+  },
+  "43086152": {
+    "title": "METTL1-mediated m7G methylation promoting CD4+ T-cell exhaustion-like phenotype in lupus nephritis.",
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
   "43091722": {
     "title": "Preventive Supplementation with Taif Black Mulberry (Morus nigra) Attenuates Systemic Inflammation, Hepatic Oxidative Stress and Liver Alterations in Rats with Collagen-Induced Rheumatoid Arthritis.",
     "reason": "Dyreforsøg (MeSH: Animals uden Humans); præklinisk",
+    "date": "2026-12-07"
+  },
+  "43099334": {
+    "title": "Integrated absolute-quantitative gut microbiota profiling and targeted metabolomics reveal microbial and metabolic alterations in children with juvenile idiopathic arthritis.",
+    "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
     "date": "2026-12-07"
   },
   "43113808": {

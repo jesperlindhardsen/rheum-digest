@@ -313,7 +313,11 @@ EXCLUDE_TYPES = {"Preprint", "Published Erratum", "Retraction of Publication",
 # 2026-12-07: 35 titles in the tier-2 journals over 26 weeks end that way, all
 # 35 reply letters, and none of the 2942 library titles does.
 COMMENT_TITLE = re.compile(
-    r"^(comments? on|correspondence on|reply to|response to)\s*[:,\s]|^re\s*:|\breply\.?\s*$",
+    r"^(comments? on|correspondence on|reply to|response to)\s*[:,\s]|^re\s*:|\breply\.?\s*$"
+    # "Letter to (the editor)...", "Authors' reply ...", "In reply ..." -- added
+    # 2026-12-07: 12 of 25 such titles over 26 weeks; every one a letter, and
+    # 3 had reached the library because PubMed hadn't tagged them Comment yet.
+    r"|^(an? )?letters? to\b|^authors?'? (reply|response)\b|^in reply\b",
     re.IGNORECASE)
 
 # A protocol/feasibility/pilot paper describes a trial that hasn't produced
@@ -799,7 +803,7 @@ ANY_TYPE_MAX_TIER = 3
 UNTYPED_FALLBACK = "Observational"
 
 
-def fetch_all_hits(days: int = 7, evidence_types: list = None) -> list:
+def fetch_all_hits(days: int = 7, evidence_types: list = None, end: datetime = None) -> list:
     """
     Runs the PubMed sweep for the past `days` days and returns deduped hit
     dicts (no disease_group set -- that's assigned afterward by AI, per
@@ -824,11 +828,15 @@ def fetch_all_hits(days: int = 7, evidence_types: list = None) -> list:
     backfill covering a much longer window). Given, it also turns the three
     extra paths off -- a narrowed backfill asks for exactly those queries.
     Omitted (the weekly run), all five types and all four paths.
+
+    end: the last day of the window (default today). A backfill passes it to walk
+    an old stretch in weekly chunks -- each path keeps at most ESEARCH_RETMAX
+    PMIDs per query, so a single months-long window is not safe.
     """
     all_paths = evidence_types is None
     evidence_types = evidence_types or list(EVIDENCE_FILTERS.keys())
 
-    today = datetime.now()
+    today = end or datetime.now()
     mindate = (today - timedelta(days=days)).strftime("%Y/%m/%d")
     maxdate = today.strftime("%Y/%m/%d")
 
