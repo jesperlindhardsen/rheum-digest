@@ -23894,6 +23894,44 @@
       "first_seen": "2026-10-26"
     },
     {
+      "pmid": "43039021",
+      "languages": [
+        "eng"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "disease_groups": [
+        "General"
+      ],
+      "evidence_type": "Guideline/consensus",
+      "tier": 2,
+      "journal": "Rheumatology (Oxford)",
+      "first_author": "Rodziewicz",
+      "last_author": "Nisar",
+      "date": "2026-11-01",
+      "title": "The 2026 BSR Guideline for the diagnosis and management of systemic autoimmune rheumatic disease associated interstitial lung disease (SARD-ILD).",
+      "abstract_sections": [
+        {
+          "label": null,
+          "text": ""
+        }
+      ],
+      "keywords": [
+        "connective tissue disease",
+        "guidelines",
+        "interstitial lung disease",
+        "management",
+        "myositis",
+        "pulmonary fibrosis",
+        "rheumatoid arthritis",
+        "sjogren disease",
+        "systemic autoimmune rheumatic disease",
+        "systemic sclerosis"
+      ],
+      "first_seen": "2026-11-01"
+    },
+    {
       "pmid": "42966492",
       "languages": [
         "eng"
@@ -44287,6 +44325,34 @@
         {
           "label": "CONCLUSION",
           "text": "The definition of CDAI so-called low disease activity is likely overly broad and includes patients in the upper range of LDA with an inferior prognosis. These differences in outcomes across the range of LDA should be incorporated into therapeutic recommendations that recognize these disparate outcomes."
+        }
+      ],
+      "keywords": [],
+      "first_seen": "2026-10-12"
+    },
+    {
+      "pmid": "42838839",
+      "languages": [
+        "eng"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "disease_groups": [
+        "General"
+      ],
+      "evidence_type": "Guideline/consensus",
+      "tier": 4,
+      "journal": "J Physiother",
+      "first_author": "Eyles",
+      "last_author": "Eyles",
+      "date": "2026-10-06",
+      "title": "Appraisal of Clinical Practice Guideline: European Alliance of Associations for Rheumatology recommendations for physical activity in people with inflammatory arthritis and osteoarthritis: 2025 update.",
+      "abstract_sections": [
+        {
+          "label": null,
+          "text": ""
         }
       ],
       "keywords": [],
@@ -97194,6 +97260,33 @@
       "first_seen": "2026-08-10"
     },
     {
+      "pmid": "42573954",
+      "evidence_type": "Guideline/consensus",
+      "tier": 4,
+      "journal": "Clin Exp Nephrol",
+      "first_author": "Dotis",
+      "last_author": "Dotis",
+      "date": "2026-08-10",
+      "title": "Pediatric IgA vasculitis nephritis: Japanese guidance in the context of IPNA and KDIGO recommendations.",
+      "abstract_sections": [
+        {
+          "label": null,
+          "text": ""
+        }
+      ],
+      "keywords": [],
+      "disease_groups": [
+        "Vasculitis"
+      ],
+      "languages": [
+        "eng"
+      ],
+      "publication_types": [
+        "Letter"
+      ],
+      "first_seen": "2026-08-10"
+    },
+    {
       "pmid": "42713316",
       "languages": [
         "eng"
@@ -136757,6 +136850,33 @@
       "first_seen": "2026-07-01"
     },
     {
+      "pmid": "41922000",
+      "evidence_type": "Guideline/consensus",
+      "tier": 2,
+      "journal": "J Rheumatol",
+      "first_author": "Richard",
+      "last_author": "Rohekar",
+      "date": "2026-07-01",
+      "title": "Canadian Rheumatology Association/Spondyloarthritis Research Consortium of Canada Living Treatment Recommendations for the Management of Axial Spondyloarthritis: Update #1.",
+      "abstract_sections": [
+        {
+          "label": null,
+          "text": ""
+        }
+      ],
+      "keywords": [],
+      "disease_groups": [
+        "PsA/SpA"
+      ],
+      "languages": [
+        "eng"
+      ],
+      "publication_types": [
+        "Letter"
+      ],
+      "first_seen": "2026-07-01"
+    },
+    {
       "pmid": "42334960",
       "languages": [
         "eng"
@@ -164877,6 +164997,39 @@
         "Journal Article",
         "Practice Guideline",
         "Research Support, Non-U.S. Gov't"
+      ],
+      "first_seen": "2026-06-03"
+    },
+    {
+      "pmid": "42336387",
+      "languages": [
+        "eng"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "disease_groups": [
+        "SLE"
+      ],
+      "evidence_type": "Guideline/consensus",
+      "tier": 2,
+      "journal": "Rheumatology (Oxford)",
+      "first_author": "Md Yusof",
+      "last_author": "Vital",
+      "date": "2026-06-03",
+      "title": "Executive Summary: The 2026 British Society for Rheumatology guideline for the management of children, young people and adults with systemic lupus erythematosus.",
+      "abstract_sections": [
+        {
+          "label": null,
+          "text": ""
+        }
+      ],
+      "keywords": [
+        "biological DMARD",
+        "guideline",
+        "lupus nephritis",
+        "management",
+        "systemic lupus erythematosus"
       ],
       "first_seen": "2026-06-03"
     },
@@ -193266,6 +193419,33 @@
       "first_seen": "2026-02-01"
     },
     {
+      "pmid": "41652650",
+      "evidence_type": "Guideline/consensus",
+      "tier": 3,
+      "journal": "Int J Rheum Dis",
+      "first_author": "Togizbayev",
+      "last_author": "Eraliyeva",
+      "date": "2026-02-01",
+      "title": "Clinical Recommendations of the Qazaq College of Rheumatology for the Diagnosis and Treatment of Rheumatoid Arthritis: 2025 National Initiative.",
+      "abstract_sections": [
+        {
+          "label": null,
+          "text": ""
+        }
+      ],
+      "keywords": [],
+      "disease_groups": [
+        "RA"
+      ],
+      "languages": [
+        "eng"
+      ],
+      "publication_types": [
+        "Editorial"
+      ],
+      "first_seen": "2026-02-01"
+    },
+    {
       "pmid": "41615445",
       "languages": [
         "eng"
@@ -200340,6 +200520,33 @@
       "first_seen": "2025-12-24"
     },
     {
+      "pmid": "41536914",
+      "evidence_type": "Guideline/consensus",
+      "tier": 3,
+      "journal": "Rheumatol Adv Pract",
+      "first_author": "Gregory",
+      "last_author": "McCrum",
+      "date": "2025-12-23",
+      "title": "Closing the gaps between science, recommendations and practice of physical activity in rheumatoid arthritis.",
+      "abstract_sections": [
+        {
+          "label": null,
+          "text": ""
+        }
+      ],
+      "keywords": [],
+      "disease_groups": [
+        "RA"
+      ],
+      "languages": [
+        "eng"
+      ],
+      "publication_types": [
+        "Editorial"
+      ],
+      "first_seen": "2025-12-23"
+    },
+    {
       "pmid": "41428217",
       "languages": [
         "eng"
@@ -205010,6 +205217,33 @@
       "first_seen": "2025-11-01"
     },
     {
+      "pmid": "40845173",
+      "evidence_type": "Guideline/consensus",
+      "tier": 2,
+      "journal": "Rheumatology (Oxford)",
+      "first_author": "Pagnoux",
+      "last_author": "Mendel",
+      "date": "2025-11-01",
+      "title": "New 2025 British Society for Rheumatology (BSR) management recommendations for ANCA-associated vasculitis: what each new guideline tells us and why we should read them all.",
+      "abstract_sections": [
+        {
+          "label": null,
+          "text": ""
+        }
+      ],
+      "keywords": [],
+      "disease_groups": [
+        "Vasculitis"
+      ],
+      "languages": [
+        "eng"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "first_seen": "2025-11-01"
+    },
+    {
       "pmid": "41244818",
       "evidence_type": "RCT",
       "tier": 4,
@@ -206856,6 +207090,34 @@
         "Journal Article",
         "Practice Guideline",
         "Review"
+      ],
+      "first_seen": "2025-10-01"
+    },
+    {
+      "pmid": "40975564",
+      "evidence_type": "Guideline/consensus",
+      "tier": 4,
+      "journal": "Kidney Int",
+      "first_author": "Rovin",
+      "last_author": "Floege",
+      "date": "2025-10-01",
+      "title": "KDIGO 2025 Clinical Practice Guideline for the Management of Immunoglobulin A Nephropathy (IgAN) and Immunoglobulin A Vasculitis (IgAV).",
+      "abstract_sections": [
+        {
+          "label": null,
+          "text": ""
+        }
+      ],
+      "keywords": [],
+      "disease_groups": [
+        "Vasculitis"
+      ],
+      "languages": [
+        "eng"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
       ],
       "first_seen": "2025-10-01"
     },

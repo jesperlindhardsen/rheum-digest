@@ -736,8 +736,12 @@ def _parse_article(pubmed_article: ET.Element, evidence_type: str) -> dict:
     # comment pieces and editorials make up nearly all of them, and there is
     # nothing to label or read. Not logged in excluded.json: if PubMed adds an
     # abstract later, a later window may still pick the paper up.
+    # Guidelines are exempt (owner, same day): societies often publish them
+    # without one -- the 2026 BSR SARD guideline (43039021) among them.
     if not "".join(s.get("text") or "" for s in abstract_sections).strip():
-        return None
+        if evidence_type != "Guideline/consensus":
+            return None
+        abstract_sections = [{"label": None, "text": ""}]
 
     keywords = _parse_keywords(pubmed_article)
 

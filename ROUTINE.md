@@ -306,7 +306,9 @@ a later window can still pick the paper up. The same day, 314 such records were 
 from the library (222 cases/images, 72 observational letters, 9 guidelines, 8 short
 pieces, 3 RCT letters). That includes a few guidelines published without an abstract,
 e.g. the 2026 BSR guideline on systemic autoimmune rheumatic disease (43039021) and the
-2025 BSR ANCA recommendations (40845173). The rule covers guidelines too.
+2025 BSR ANCA recommendations (40845173). **Guidelines are exempt** (owner, the same
+day): a record whose `evidence_type` is `Guideline/consensus` is kept without an
+abstract, and the 9 removed guidelines were put back.
 
 **Comments and correspondence are excluded, not classified.** A `Comment` on
 someone else's article, or a `Letter` that opens "Comment on:" / "Correspondence
