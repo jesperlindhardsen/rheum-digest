@@ -1007,9 +1007,12 @@ measured causes and the proposed fixes are in STEP 1, "Recall audit, 2026-12-07"
     what's new is the latest weekly batch. `previousRun()` takes the largest
     `first_seen` strictly below the run date, which lands exactly on that batch
     because nothing can be stamped later than the run that fetched it.
-- The three filter selections are remembered in localStorage (as the stars are),
-  so a returning reader lands where they left. The search box is not — it is a
-  question you asked once, not a way of browsing.
+- **Filters are not remembered** (owner, 2026-12-08). Every visit and every reload
+  starts from the defaults: RCT + retningslinjer, all groups, tiers 1–3, empty search.
+  They used to be stored in localStorage, and a forgotten "Top medicin only" made the
+  owner think there were 3 myositis RCTs in a year rather than 10. The rail's counts
+  also show the count with every journal type in parentheses when the tier filter
+  hides records, e.g. "3 (10)". Stars and the "nye" marker are still stored.
 - Within each disease × evidence-type combo: one collapsible section per calendar
   month, newest first, each with a count, at the same font size as the disease tabs.
   Enough leading sections are open to hold the newest `LEAD_ARTICLES` (5)
@@ -1056,7 +1059,7 @@ measured causes and the proposed fixes are in STEP 1, "Recall audit, 2026-12-07"
   library filter: the evidence types, the group and tier rows and the search box.
   "Bibliotek" is the way back. The rail lists the journals in place of the evidence
   types, with each issue's count. Clicking one shows that issue, so there is nothing to
-  fold open. The choice is remembered in localStorage. Above the issue: name, volume,
+  fold open. The choice is not remembered; a reload starts at the first journal. Above the issue: name, volume,
   issue, month and count. Below that, one run of cards with no section headings (owner,
   2026-12-08), in section order (guidelines, reviews, articles) and then page order. Each entry is a
   card like the library's, with authors, pages, PMID, an abstract toggle and an
