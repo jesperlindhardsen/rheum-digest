@@ -1048,7 +1048,8 @@ measured causes and the proposed fixes are in STEP 1, "Recall audit, 2026-12-07"
 - Empty combo: "Ingen nye."
 - **"Reumablade – seneste numre"** is one of two view tabs beside the wordmark,
   next to **Bibliotek** (since 2026-12-08). Leaders, correspondence and corrections
-  are left out of `toc.json` (`DROPPED_SECTIONS` in `fetch_toc.py`), and an issue's
+  are left out of `toc.json` (`DROPPED_SECTIONS` in `fetch_toc.py`), as is any entry
+  without an abstract (owner, 2026-12-08: no guideline exemption here). An issue's
   count excludes them. It used to sit in the rail under the evidence
   types, where it read as one more filter. It loads `data/toc.json` on first use
   only, ~400 KB of abstracts that most readers never open. The view hides every
