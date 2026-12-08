@@ -6,7 +6,7 @@
 <title>Reuma-evidens</title>
 <!-- Bump ?v= when the stylesheet changes: GitHub Pages caches assets, so
      without it a deploy can leave visitors on the previous CSS. -->
-<link rel="stylesheet" href="assets/style.css?v=42">
+<link rel="stylesheet" href="assets/style.css?v=43">
 <!-- Optional live-write layer (see the firebaseConfig comment in the script
      below) -- safe to load even before a real project is configured. -->
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
@@ -650,12 +650,10 @@ let currentMonth = null;  // "YYYY-MM" of the digest run
 
 // The tier filter applies everywhere, not just to the list: tab counts and the
 // set of visible tabs follow it, so a count never promises hidden items.
-// A guideline is worth reading wherever it was printed -- Kidney Int sits at
-// tier 9 and BMJ Open at tier 10, and the tier filter was hiding a third of
-// all guidelines from a default view called "RCT + retningslinjer". The tier
-// chips still govern everything else; the chip row says so.
+// Guidelines follow it like everything else (owner, 2026-12-08); they used to
+// be exempt, which the reader couldn't see and found confusing.
 function inTier(rec) {
-  return rec.evidence_type === "Guideline/consensus" || activeTiers.has(rec.tier);
+  return activeTiers.has(rec.tier);
 }
 
 // Journals post-date issues, so a record can be dated ahead of the run month.
@@ -1390,7 +1388,7 @@ function toggleTier(tier) {
 
 function renderTierFilter() {
   const el = document.getElementById("tier-filter");
-  el.innerHTML = `<span class="tier-filter-label">Tidsskrifttype<span class="tier-filter-hint">retningslinjer vises altid</span></span>` + TIERS.map(tier => {
+  el.innerHTML = `<span class="tier-filter-label">Tidsskrifttype</span>` + TIERS.map(tier => {
     const on = activeTiers.has(tier);
     const count = library.filter(r =>
       r.tier === tier && inDisease(r) && inEvidence(r) && passesFlagFilter(r) && matchesQuery(r)).length;
