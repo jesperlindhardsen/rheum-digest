@@ -6,7 +6,7 @@
 <title>Reuma-evidens</title>
 <!-- Bump ?v= when the stylesheet changes: GitHub Pages caches assets, so
      without it a deploy can leave visitors on the previous CSS. -->
-<link rel="stylesheet" href="assets/style.css?v=43">
+<link rel="stylesheet" href="assets/style.css?v=44">
 <!-- Optional live-write layer (see the firebaseConfig comment in the script
      below) -- safe to load even before a real project is configured. -->
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
@@ -1157,7 +1157,7 @@ function renderTocRail() {
   const journals = (tocState === "ready" && tocData && tocData.journals) || [];
   if (!journals.length) { el.innerHTML = ""; return; }
   const cur = currentTocJournal(journals);
-  el.innerHTML = journals.map(j => {
+  el.innerHTML = `<span class="rail-heading">Tidsskrifter</span>` + journals.map(j => {
     const on = j === cur;
     return `<button type="button" class="tab-item ${on ? "active" : ""}" onclick="selectTocJournal('${escJs(j.journal)}')"
       data-focus-key="toc:${esc(j.journal)}" aria-pressed="${on}"
@@ -1401,7 +1401,7 @@ function renderTierFilter() {
 
 function renderEvidenceTabs() {
   const el = document.getElementById("evidence-tabs");
-  el.innerHTML = [TOP_EVIDENCE, ALL_EVIDENCE, ...EVIDENCE_ORDER].map(type => {
+  el.innerHTML = `<span class="rail-heading">Artikeltype</span>` + [TOP_EVIDENCE, ALL_EVIDENCE, ...EVIDENCE_ORDER].map(type => {
     const count = library.filter(r =>
       inTier(r) && inDisease(r) && passesFlagFilter(r) && matchesQuery(r)
       && matchesEvidence(r, type)).length;

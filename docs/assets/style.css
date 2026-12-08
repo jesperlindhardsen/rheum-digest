@@ -395,8 +395,8 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
    travels with the tabs instead of scrolling away on its own. */
 .rail {
   /* Wide enough for "Klinisk case/opgørelse" and "RCT + retningslinjer" on one
-     line beside a count and its "(total)" -- see .ev-label. */
-  width: 272px;
+     line beside a count and its "(total)", inside the panel's padding. */
+  width: 292px;
   flex-shrink: 0;
   position: sticky;
   top: calc(var(--header-h) + var(--s-5));
@@ -406,6 +406,24 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
   display: flex;
   flex-direction: column;
   gap: 2px;
+}
+/* The rail's list as one panel, like a card: it sets the article types (or,
+   in Reumablade, the journals) off from the page behind them as a group. */
+.rail .tabs-col:not(:empty) {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--r-md);
+  box-shadow: var(--shadow-sm);
+  padding: var(--s-2);
+}
+.rail-heading {
+  display: block;
+  padding: var(--s-2) 14px var(--s-2);
+  font-size: var(--fs-cap);
+  font-weight: var(--w-semi);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--ink-3);
 }
 .tab-item {
   /* Element defaults cleared: this is a <button> so it can be reached by
@@ -1118,6 +1136,9 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
     top: var(--header-h);
     background: var(--paper);
   }
+  /* Below 820px the list is a sideways row: no panel, no heading. */
+  .rail .tabs-col:not(:empty) { background: none; border: none; box-shadow: none; padding: 0; }
+  .rail-heading { display: none; }
   .tabs-col {
     flex-direction: row;
     flex-wrap: nowrap;
