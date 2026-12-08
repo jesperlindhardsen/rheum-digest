@@ -247,8 +247,10 @@ def fetch_issue(session, iso: str, volume: str, issue: str) -> list:
         for pa in root.findall(".//PubmedArticle"):
             rec = parse_toc_article(pa, iso)
             # No abstract, no entry (owner, 2026-12-08): research highlights,
-            # short comments and letters, as in the library (fetch_pubmed).
-            if rec and rec["section"] not in DROPPED_SECTIONS and rec["abstract_sections"]:
+            # short comments and letters. Guidelines are exempt, as in the
+            # library (fetch_pubmed): societies often publish them without one.
+            if rec and rec["section"] not in DROPPED_SECTIONS and (
+                    rec["abstract_sections"] or rec["section"] == "Guideline"):
                 articles.append(rec)
 
     # Section order first, then the order the journal printed them in. Without

@@ -688,9 +688,9 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
   font-size: var(--fs-cap);
   color: var(--ink-3);
 }
-.toc-body { padding: 0 0 var(--s-5); }
-/* The chosen issue's name and number above its sections. h2 qualified for
-   the same reason as h3.toc-section below: .salix sets its own sizes. */
+.toc-body { padding: var(--s-5) 0 var(--s-5); }
+/* The chosen issue's name and number above its cards. h2 qualified because
+   .salix h2 (colors_and_type.css) sets its own size and outranks a bare class. */
 .toc-issue-head { margin: 0 0 var(--s-2); }
 .toc-issue-head h2.toc-name {
   margin: 0 0 var(--s-1);
@@ -701,35 +701,6 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
   color: var(--ink);
 }
 .toc-issue-head .toc-issue { margin: 0; max-width: none; }
-/* h3 for the outline, but .salix h3 (colors_and_type.css) sets 32px and
-   outranks a bare class -- hence the extra qualifiers. */
-/* A section heading has to stand out against a column of cards: full ink,
-   body size, a moss rule on the left and the count as a pill. */
-.toc-body h3.toc-section {
-  display: flex;
-  align-items: center;
-  gap: var(--s-2);
-  margin: var(--s-8) 0 var(--s-3);
-  padding: var(--s-1) 0 var(--s-1) var(--s-3);
-  border-left: 3px solid var(--moss);
-  line-height: var(--lh-snug);
-  font-family: var(--font-body);
-  font-size: var(--fs-body);
-  font-weight: var(--w-semi);
-  letter-spacing: normal;
-  text-transform: none;
-  color: var(--ink);
-}
-.toc-count {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  font-weight: 500;
-  padding: 2px 8px;
-  border-radius: var(--r-pill);
-  background: var(--moss-wash);
-  color: var(--moss-deep);
-}
-.toc-body h3.toc-section:first-child { margin-top: var(--s-5); }
 /* The group and tier rows are emptied in this view; without this their
    sticky box would stay behind as an empty band with a rule under it.
    display:flex above would otherwise beat the hidden attribute. */
@@ -1256,7 +1227,7 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
 body.salix { -webkit-font-smoothing:auto; }
 /* 4. Mindre spredt tekst */
 .item .meta, .toc-entry .meta, .keyword-chip, #updated-date { letter-spacing:normal; }
-.evidence-chip, .disease-chip, .tier-badge, .group-chip, .tier-chip, .tab-item .count, .toc-count {
+.evidence-chip, .disease-chip, .tier-badge, .group-chip, .tier-chip, .tab-item .count {
   font-family: var(--font-body); letter-spacing:normal; font-weight:600; }
 /* 5. Stærkere mærker */
 .evidence-chip { color:#4A2436; box-shadow: inset 0 0 0 1px var(--plum-soft); }
