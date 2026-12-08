@@ -18,8 +18,8 @@
 <header class="site-header">
   <div class="brand">
     <!-- A plain link to the page itself: a full reload, so a new weekly run
-         and fresh corrections come in. Filters survive it (localStorage);
-         the search box doesn't, by design. -->
+         and fresh corrections come in. Filters and the search box start
+         from the defaults on every load. -->
     <a class="wordmark" href="./" title="Genindlæs siden">Reuma-<em>evidens</em></a>
     <!-- The two parts of the site, side by side under the name: the library
          and the latest-issue tables of contents. Up here rather than in the
@@ -88,10 +88,6 @@ const DISEASE_ORDER = ["RA","PsA/SpA","PMR/GCA","Crystal","SLE","IIM","Vasculiti
 // A viewer-only pseudo-group shown first and selected by default: never a
 // stored label, so it stays out of DISEASE_ORDER and out of the digests.
 const ALL_GROUP = "__all__";
-// Groups added after a reader could already have stored a filter selection.
-// Read only by restoreFilters, to tell an old "Alle" from an old deliberate
-// pick of everything-that-existed-then.
-const GROUPS_ADDED_SINCE = ["IgG4-RD"];
 const DISEASE_LABEL = {
   "RA": "RA", "PsA/SpA": "PsA/SpA", "SLE": "SLE", "IIM": "IIM",
   "Vasculitis": "Vaskulitis", "PMR/GCA": "PMR og GCA", "Sjögren": "Sjögren", "SSc": "SSc",
@@ -608,7 +604,6 @@ function clearFilters() {
   activeGroups = new Set(DISEASE_ORDER);
   activeEvidence = ALL_EVIDENCE;
   activeTiers = new Set(TIERS);
-  saveFilters();
   refresh();
 }
 
@@ -624,55 +619,7 @@ function resetFilters() {
   if (box) box.value = "";
 }
 
-// ---------- Filter memory ----------
-// Same reasoning as the stars below: a returning reader shouldn't have to
-// rebuild the view they were using. Storage can throw in a locked-down
-// context, so every access is best-effort and a failure just means defaults.
-const FILTER_STORAGE_KEY = "reuma-evidens-filters";
 
-function saveFilters() {
-  try {
-    localStorage.setItem(FILTER_STORAGE_KEY, JSON.stringify({
-      evidence: activeEvidence, groups: [...activeGroups], tiers: [...activeTiers],
-      // Recorded alongside the list, because the list alone can't say whether
-      // a reader picked every group or just happened to tick them all: when a
-      // group is added later, a stored all-on selection has to stay all-on
-      // (see restoreFilters) or the new group is hidden from everyone who has
-      // used the page before.
-      allGroups: allGroupsOn(),
-    }));
-  } catch (e) { /* best effort */ }
-}
-
-function restoreFilters() {
-  let saved = null;
-  try { saved = JSON.parse(localStorage.getItem(FILTER_STORAGE_KEY) || "null"); }
-  catch (e) { /* fall through to defaults */ }
-  if (!saved) return;
-  if (saved.evidence) activeEvidence = saved.evidence;
-  // An empty set would render an empty page, so a stored one is ignored --
-  // for the groups as for the tiers.
-  if (Array.isArray(saved.groups)) {
-    const kept = saved.groups.filter(g => DISEASE_ORDER.includes(g));
-    // A reader who had every group on means everything, not "the eleven that
-    // existed in October" -- so an all-on selection picks up groups added
-    // since. Selections stored before `allGroups` was written carry no flag;
-    // one that holds every group except GROUPS_ADDED_SINCE was all-on when it
-    // was stored, and is treated as such. Entries can be dropped from that
-    // list once no stored selection predates them.
-    const wasAll = saved.allGroups === true || (saved.allGroups === undefined
-      && kept.length === saved.groups.length
-      && DISEASE_ORDER.every(g => kept.includes(g) || GROUPS_ADDED_SINCE.includes(g)));
-    if (wasAll) activeGroups = new Set(DISEASE_ORDER);
-    else if (kept.length) activeGroups = new Set(kept);
-  } else if (saved.disease) {
-    // Written by the single-select version of this row. Carried over rather
-    // than dropped, so the one group someone was reading survives the change.
-    activeGroups = saved.disease === ALL_GROUP
-      ? new Set(DISEASE_ORDER) : new Set([saved.disease]);
-  }
-  if (Array.isArray(saved.tiers) && saved.tiers.length) activeTiers = new Set(saved.tiers);
-}
 
 function isStarred(rec) { return starredSet.has(rec.pmid); }
 
@@ -744,7 +691,6 @@ function inDisease(rec) {
 function toggleGroup(group) {
   if (activeGroups.has(group)) activeGroups.delete(group);
   else activeGroups.add(group);
-  saveFilters();
   refresh();
 }
 
@@ -752,7 +698,6 @@ function toggleGroup(group) {
 // everything, or a clean slate to pick from.
 function toggleAllGroups() {
   activeGroups = allGroupsOn() ? new Set() : new Set(DISEASE_ORDER);
-  saveFilters();
   refresh();
 }
 
@@ -1195,13 +1140,11 @@ function setView(toc) {
 }
 function toggleToc() { setView(!onlyToc); }
 
-// Which journal's issue the toc view shows; the rail lists them all. Kept for
-// the visit (and across reloads, as a convenience), defaulting to the first.
+// Which journal's issue the toc view shows; the rail lists them all. Not
+// remembered across reloads, like the filters; the first journal by default.
 let activeTocJournal = null;
-try { activeTocJournal = localStorage.getItem("tocJournal"); } catch (e) {}
 function selectTocJournal(iso) {
   activeTocJournal = iso;
-  try { localStorage.setItem("tocJournal", iso); } catch (e) {}
   refresh();
   window.scrollTo(0, 0);
 }
@@ -1436,14 +1379,12 @@ function refresh() {
 function selectEvidence(type) {
   onlyToc = false;
   activeEvidence = type;
-  saveFilters();
   refresh();
 }
 
 function toggleTier(tier) {
   if (activeTiers.has(tier)) activeTiers.delete(tier);
   else activeTiers.add(tier);
-  saveFilters();
   refresh();
 }
 
@@ -1541,10 +1482,12 @@ Promise.all([
     // Set before any rendering: monthKey() folds post-dated records into it.
     currentMonth = (generatedAt || new Date().toISOString()).slice(0, 7);
     initSeenRun(generatedAt);
-    // Defaults first, then whatever this reader last chose on this device.
+    // Every visit and every reload starts from the defaults (owner,
+    // 2026-12-08): a remembered filter was hiding records without anyone
+    // noticing. The key the old filter memory wrote is cleared on the way.
     activeGroups = new Set(DISEASE_ORDER);
     activeEvidence = TOP_EVIDENCE;
-    restoreFilters();
+    try { localStorage.removeItem("reuma-evidens-filters"); localStorage.removeItem("tocJournal"); } catch (e) {}
     refresh();
   })
   .catch(err => {
