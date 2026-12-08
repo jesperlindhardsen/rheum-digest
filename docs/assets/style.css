@@ -394,7 +394,9 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
 /* The sticky box is the whole left column now, so the run date at its foot
    travels with the tabs instead of scrolling away on its own. */
 .rail {
-  width: 232px;
+  /* Wide enough for "Klinisk case/opgørelse" and "RCT + retningslinjer" on one
+     line beside a count and its "(total)" -- see .ev-label. */
+  width: 272px;
   flex-shrink: 0;
   position: sticky;
   top: calc(var(--header-h) + var(--s-5));
@@ -451,6 +453,7 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
   min-width: 26px;
   text-align: center;
 }
+.ev-label { white-space: nowrap; }
 .count-wrap { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
 .count-total {
   font-family: var(--font-body);

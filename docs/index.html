@@ -6,7 +6,7 @@
 <title>Reuma-evidens</title>
 <!-- Bump ?v= when the stylesheet changes: GitHub Pages caches assets, so
      without it a deploy can leave visitors on the previous CSS. -->
-<link rel="stylesheet" href="assets/style.css?v=41">
+<link rel="stylesheet" href="assets/style.css?v=42">
 <!-- Optional live-write layer (see the firebaseConfig comment in the script
      below) -- safe to load even before a real project is configured. -->
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
@@ -1422,7 +1422,7 @@ function renderEvidenceTabs() {
       : EVIDENCE_LABEL[type];
     return `<button type="button" class="tab-item ${current ? "active" : ""}" onclick="selectEvidence('${escJs(type)}')"
       data-focus-key="ev:${esc(type)}" aria-pressed="${current}"
-      ><span>${label}</span><span class="count-wrap"><span class="count">${count}</span>${totalNote}</span></button>`;
+      ><span class="ev-label">${label}</span><span class="count-wrap"><span class="count">${count}</span>${totalNote}</span></button>`;
   }).join("");
 }
 
