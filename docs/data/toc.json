@@ -7,7 +7,7 @@
       "volume": "85",
       "issue": "11",
       "month": "2026-11",
-      "count": 30,
+      "count": 18,
       "articles": [
         {
           "pmid": "42409723",
@@ -530,150 +530,6 @@
               "text": "NMU-expressing IGHV1-69+ plasma cells represent a pathogenic effector population driving IgG4-RD recurrence. These findings establish a mechanistic framework for B-cell depletion and identify specific cellular and molecular biomarkers to improve disease monitoring and relapse prediction in clinical practice."
             }
           ]
-        },
-        {
-          "pmid": "42399122",
-          "title": "Remission of refractory lupus nephritis is temporally associated with antitumour therapy, including durvalumab for endometrial carcinoma.",
-          "first_author": "Aso",
-          "last_author": "Horita",
-          "pages": "e115-e116",
-          "publication_types": [
-            "Letter"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42957382",
-          "title": "Correspondence on 'Teclistamab induces rapid clinical response and deep tissue depletion in refractory systemic sclerosis-a case series' by Siegert et al.",
-          "first_author": "Li",
-          "last_author": "Zhang",
-          "pages": "e117-e118",
-          "publication_types": [
-            "Letter"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42957383",
-          "title": "Response to a Correspondence on 'Teclistamab induces rapid clinical response and deep tissue depletion in refractory systemic sclerosis - a case series'.",
-          "first_author": "Siegert",
-          "last_author": "Simon",
-          "pages": "e119-e120",
-          "publication_types": [
-            "Letter"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42493311",
-          "title": "Correspondence on 'Composite outcome measures that successfully differentiate active treatments from placebo in psoriatic arthritis trials' by Annfeldt et al.",
-          "first_author": "Jiang",
-          "last_author": "Li",
-          "pages": "e121-e122",
-          "publication_types": [
-            "Letter"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42957384",
-          "title": "Response to correspondence on 'Composite outcome measures that successfully differentiate active treatments from placebo in psoriatic arthritis trials' by Annfeldt et al.",
-          "first_author": "Annfeldt",
-          "last_author": "Christensen",
-          "pages": "e123-e125",
-          "publication_types": [
-            "Letter"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42957385",
-          "title": "Correspondence on 'Development and validation of a model to predict the disease activity score: towards a remote treat-to-target approach for rheumatoid arthritis' by Looijen et al.",
-          "first_author": "Zhang",
-          "last_author": "Liang",
-          "pages": "e126-e127",
-          "publication_types": [
-            "Letter"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42957386",
-          "title": "Response to correspondence on 'Development and validation of a model to predict the disease activity score: towards a remote treat-to-target approach for rheumatoid arthritis' by Zhang et al.",
-          "first_author": "Looijen",
-          "last_author": "de Jong",
-          "pages": "e128-e130",
-          "publication_types": [
-            "Letter"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42957387",
-          "title": "Correspondence on 'Spacing of a TNF inhibitor or dose reduction of methotrexate vs continued treatment in patients with rheumatoid arthritis in remission or low disease activity (SORAIRO trial)' by Imai et al.",
-          "first_author": "Lamba",
-          "last_author": "Sharma",
-          "pages": "e131-e132",
-          "publication_types": [
-            "Letter"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42957388",
-          "title": "Response to correspondence on 'Spacing of a TNF inhibitor or dose reduction of methotrexate vs continued treatment in patients with rheumatoid arthritis in remission or low disease activity (SORAIRO trial)'.",
-          "first_author": "Imai",
-          "last_author": "Kaneko",
-          "pages": "e133-e134",
-          "publication_types": [
-            "Letter"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42463324",
-          "title": "A novel STAT4 gain-of-function variant defines a monogenic form of juvenile-onset systemic lupus erythematosus.",
-          "first_author": "Sormani",
-          "last_author": "Belot",
-          "pages": "2288-2293",
-          "publication_types": [
-            "Letter"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42034509",
-          "title": "Corrigendum to Osteoarthritis risk associated with romosozumab compared with teriparatide in individuals with osteoporosis: A target trial emulation study Ann Rheum Dis 2025;84(11):1938-1947.",
-          "first_author": "Hatano",
-          "last_author": "Yasunaga",
-          "pages": "e135",
-          "publication_types": [
-            "Published Erratum"
-          ],
-          "section": "Correction",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42502007",
-          "title": "Corrigendum to EULAR/ACR risk stratification criteria for development of rheumatoid arthritis in the risk stage of arthralgia Ann Rheum Dis. 2025 Sep;84(9):1445-1457. doi: 10.1016/j.ard.2025.01.021. Epub 2025 May 8.",
-          "first_author": "van Steenbergen",
-          "last_author": "van der Helm-van Mil",
-          "pages": "e136",
-          "publication_types": [
-            "Published Erratum"
-          ],
-          "section": "Correction",
-          "abstract_sections": []
         }
       ]
     },
@@ -683,20 +539,8 @@
       "volume": "78",
       "issue": "12",
       "month": "2026-12",
-      "count": 29,
+      "count": 21,
       "articles": [
-        {
-          "pmid": "42386693",
-          "title": "Same Family, Different Stories: Distinct Peripheral Immune Signatures in Axial Spondyloarthritis and Psoriatic Arthritis.",
-          "first_author": "Um",
-          "last_author": "Paley",
-          "pages": "2411-2413",
-          "publication_types": [
-            "Editorial"
-          ],
-          "section": "Editorial",
-          "abstract_sections": []
-        },
         {
           "pmid": "42112876",
           "title": "T cells, the Next Big Target in Axial Spondyloarthritis?",
@@ -1238,99 +1082,6 @@
           ],
           "section": "Article",
           "abstract_sections": []
-        },
-        {
-          "pmid": "42112593",
-          "title": "Lung ultrasound B-line quantification and statistical considerations in detecting radiologic progression of interstitial lung abnormalities in rheumatoid arthritis: comment on the article by Vermant et al.",
-          "first_author": "Gao",
-          "last_author": "Yang",
-          "pages": "2620-2621",
-          "publication_types": [
-            "Letter"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42334237",
-          "title": "Reply.",
-          "first_author": "Vermant",
-          "last_author": "Verschueren",
-          "pages": "2621",
-          "publication_types": [
-            "Letter"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42233363",
-          "title": "Determinants of difficult-to-manage and treatment-refractory axial spondyloarthritis: a cross-sectional analysis within a longitudinal cohort: comment on the article by Remalante-Rayco et al.",
-          "first_author": "Tecer",
-          "last_author": "Yilmaz",
-          "pages": "2622",
-          "publication_types": [
-            "Letter"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42240587",
-          "title": "Reply.",
-          "first_author": "Remalante-Rayco",
-          "last_author": "Poddubnyy",
-          "pages": "2622-2623",
-          "publication_types": [
-            "Letter"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42233345",
-          "title": "From routine injection to phenotype-guided use: interpreting MOVE-OK's glucocorticoid result. Comment on the article by Baker et al.",
-          "first_author": "Tang",
-          "last_author": "Yu",
-          "pages": "2623-2624",
-          "publication_types": [
-            "Letter"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42233352",
-          "title": "Reply.",
-          "first_author": "Baker",
-          "last_author": "Scanzello",
-          "pages": "2624-2625",
-          "publication_types": [
-            "Letter"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42864598",
-          "title": "EXPRESSION OF CONCERN: Induction of Scleroderma Fibrosis in Skin-humanized Mice by Administration of Anti-platelet-derived Growth Factor Receptor Agonistic Autoantibodies.",
-          "first_author": "",
-          "last_author": "",
-          "pages": "2626",
-          "publication_types": [
-            "Expression of Concern"
-          ],
-          "section": "Correction",
-          "abstract_sections": [
-            {
-              "label": "EXPRESSION OF CONCERN",
-              "text": "M. M. Luchetti, G. Moroncini, M. Jose Escamez, S. Svegliati Baroni, T. Spadoni, A. Grieco, C. Paolini, A. Funaro, E. V. Avvedimento, F. Larcher, M. Del Rio, and A. Gabrielli, \"Induction of Scleroderma Fibrosis in Skin-humanized Mice by Administration of Anti-platelet-derived Growth Factor Receptor Agonistic Autoantibodies,\" Arthritis & Rheumatology 68, no. 9 (2016): 2263-2273, https://doi.org/10.1002/art.39728. This Expression of Concern is for the above article, published online on 25 April 2016 in Wiley Online Library (wileyonlinelibrary.com), and has been issued by agreement between the journal Editor-in-Chief, S. Louis Bridges, Jr.; the American College of Rheumatology; and Wiley Periodicals LLC. Concerns were raised by a third party on PubPeer [1] regarding a high level of similarity between the beta-actin bands in Figures 1C and 2B. Additional investigation by the publisher also found that there was evidence of splicing in the PDGFR-alpha band in Figure 3B. The authors responded to an inquiry by the publisher and shared original data. However, original data were not available for the bands originally published in Figure 3B, and the authors supplied data from replicate experiments performed during the same period of the original experiments. A review of these data found that not all of the data could be verified. Therefore, this Expression of Concern has been agreed to in order to inform and alert readers as to the results of this investigation. The authors have been informed of the Expression of Concern."
-            },
-            {
-              "label": "REFERENCE",
-              "text": "1. Psychotria siamica. Comments on \"Induction of Scleroderma Fibrosis in Skin-Humanized Mice by Administration of Anti-Platelet-Derived Growth Factor Receptor Agonistic Autoantibodies,\" PubPeer, November 2025. https://pubpeer.com/publications/33B47982F70FD05FFA5D7CE38D417A."
-            }
-          ]
         }
       ]
     },
@@ -1340,20 +1091,8 @@
       "volume": "8",
       "issue": "12",
       "month": "2026-12",
-      "count": 13,
+      "count": 12,
       "articles": [
-        {
-          "pmid": "43072982",
-          "title": "Sjögren's disease: what counts as a therapeutic breakthrough?",
-          "first_author": "The Lancet Rheumatology",
-          "last_author": "The Lancet Rheumatology",
-          "pages": "e923",
-          "publication_types": [
-            "Editorial"
-          ],
-          "section": "Editorial",
-          "abstract_sections": []
-        },
         {
           "pmid": "43072986",
           "title": "Platform and adaptive trial designs for multidomain psoriatic arthritis: a conceptual framework.",
@@ -1757,7 +1496,7 @@
       "volume": "65",
       "issue": "11",
       "month": "2026-11",
-      "count": 52,
+      "count": 47,
       "articles": [
         {
           "pmid": "42886527",
@@ -2979,68 +2718,6 @@
               "text": "This study identifies the category labels and descriptors to be prioritized in the future development of the new JIA classification criteria."
             }
           ]
-        },
-        {
-          "pmid": "42691232",
-          "title": "Comment on: Gastrointestinal involvement in dermatomyositis: multicentric retrospective cohort study.",
-          "first_author": "Küçük",
-          "last_author": "Göker",
-          "pages": null,
-          "publication_types": [
-            "Journal Article"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "43010770",
-          "title": "Comment on: Pregnancy complications and birth outcomes in women with antiphospholipid antibodies: a Danish population-based cohort study: reply.",
-          "first_author": "Laugesen",
-          "last_author": "Abildgaard",
-          "pages": null,
-          "publication_types": [
-            "Comment",
-            "Editorial"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "43016350",
-          "title": "Comment on: Pregnancy complications and birth outcomes in women with antiphospholipid antibodies: a Danish population-based cohort study.",
-          "first_author": "Gupta",
-          "last_author": "Ravindran",
-          "pages": null,
-          "publication_types": [
-            "Comment",
-            "Editorial"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "43046603",
-          "title": "Comment on: Gastrointestinal involvement in dermatomyositis: multicentric retrospective cohort study: reply.",
-          "first_author": "Demuynck",
-          "last_author": "Allenbach",
-          "pages": null,
-          "publication_types": [
-            "Journal Article"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42998049",
-          "title": "Correction to: Diagnostic accuracy of ultrasound versus cranial MRI for giant cell arteritis: dependence on cardiovascular risk for ultrasound only.",
-          "first_author": "",
-          "last_author": "",
-          "pages": null,
-          "publication_types": [
-            "Published Erratum"
-          ],
-          "section": "Correction",
-          "abstract_sections": []
         }
       ]
     },
@@ -3050,32 +2727,8 @@
       "volume": "78",
       "issue": "12",
       "month": "2026-12",
-      "count": 31,
+      "count": 27,
       "articles": [
-        {
-          "pmid": "42045783",
-          "title": "Frailty: A New Vital Sign in Rheumatology Care?",
-          "first_author": "Legge",
-          "last_author": "Wysham",
-          "pages": "1815-1819",
-          "publication_types": [
-            "Editorial"
-          ],
-          "section": "Editorial",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42312420",
-          "title": "Patient and Physician Global Disease Assessments in Systemic Sclerosis: Distinct and Complementary Constructs.",
-          "first_author": "Hoa",
-          "last_author": "Hudson",
-          "pages": "1820-1821",
-          "publication_types": [
-            "Editorial"
-          ],
-          "section": "Editorial",
-          "abstract_sections": []
-        },
         {
           "pmid": "42405427",
           "title": "From Adult to Adolescent: Alignment in Clinical Trials and Outcomes in Axial Spondyloarthritis.",
@@ -3820,30 +3473,6 @@
             "Journal Article"
           ],
           "section": "Article",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42695682",
-          "title": "Implementing the 2025 ACR SLE Guidelines in Pakistan: Bridging the Gap Between Evidence and Access.",
-          "first_author": "Jan",
-          "last_author": "Jan",
-          "pages": "2055-2056",
-          "publication_types": [
-            "Letter"
-          ],
-          "section": "Correspondence",
-          "abstract_sections": []
-        },
-        {
-          "pmid": "42678184",
-          "title": "Reply.",
-          "first_author": "Sammaritano",
-          "last_author": "Mustafa",
-          "pages": "2056",
-          "publication_types": [
-            "Letter"
-          ],
-          "section": "Correspondence",
           "abstract_sections": []
         }
       ]
