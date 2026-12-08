@@ -246,7 +246,9 @@ def fetch_issue(session, iso: str, volume: str, issue: str) -> list:
         time.sleep(fp.REQUEST_DELAY)
         for pa in root.findall(".//PubmedArticle"):
             rec = parse_toc_article(pa, iso)
-            if rec and rec["section"] not in DROPPED_SECTIONS:
+            # No abstract, no entry (owner, 2026-12-08): research highlights,
+            # short comments and letters, as in the library (fetch_pubmed).
+            if rec and rec["section"] not in DROPPED_SECTIONS and rec["abstract_sections"]:
                 articles.append(rec)
 
     # Section order first, then the order the journal printed them in. Without
