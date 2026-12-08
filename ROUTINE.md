@@ -1053,8 +1053,10 @@ measured causes and the proposed fixes are in STEP 1, "Recall audit, 2026-12-07"
   types, where it read as one more filter. It loads `data/toc.json` on first use
   only, ~400 KB of abstracts that most readers never open. The view hides every
   library filter: the evidence types, the group and tier rows and the search box.
-  "Bibliotek" is the way back. Each journal is one collapsed section (name, volume,
-  issue, month, count). Inside it, the issue's sections (Retningslinjer, Oversigter,
+  "Bibliotek" is the way back. The rail lists the journals in place of the evidence
+  types, with each issue's count. Clicking one shows that issue, so there is nothing to
+  fold open. The choice is remembered in localStorage. Above the issue: name, volume,
+  issue, month and count. Below, the issue's sections (Retningslinjer, Oversigter,
   Artikler) are headed in full ink with a moss rule and a count pill. Each entry is a
   card like the library's, with authors, pages, PMID, an abstract toggle and an
   "I biblioteket" chip giving the evidence type when the article is in the library.
