@@ -1049,7 +1049,7 @@ measured causes and the proposed fixes are in STEP 1, "Recall audit, 2026-12-07"
 - **"Reumablade – seneste numre"** is one of two view tabs beside the wordmark,
   next to **Bibliotek** (since 2026-12-08). Leaders, correspondence and corrections
   are left out of `toc.json` (`DROPPED_SECTIONS` in `fetch_toc.py`), as is any entry
-  without an abstract (owner, 2026-12-08: no guideline exemption here). An issue's
+  without an abstract (owner, 2026-12-08), guidelines excepted as in the library. An issue's
   count excludes them. It used to sit in the rail under the evidence
   types, where it read as one more filter. It loads `data/toc.json` on first use
   only, ~400 KB of abstracts that most readers never open. The view hides every
@@ -1057,8 +1057,8 @@ measured causes and the proposed fixes are in STEP 1, "Recall audit, 2026-12-07"
   "Bibliotek" is the way back. The rail lists the journals in place of the evidence
   types, with each issue's count. Clicking one shows that issue, so there is nothing to
   fold open. The choice is remembered in localStorage. Above the issue: name, volume,
-  issue, month and count. Below, the issue's sections (Retningslinjer, Oversigter,
-  Artikler) are headed in full ink with a moss rule and a count pill. Each entry is a
+  issue, month and count. Below that, one run of cards with no section headings (owner,
+  2026-12-08), in section order (guidelines, reviews, articles) and then page order. Each entry is a
   card like the library's, with authors, pages, PMID, an abstract toggle and an
   "I biblioteket" chip giving the evidence type when the article is in the library.
 
