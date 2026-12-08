@@ -171,27 +171,47 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
   align-items: center;
   gap: var(--s-8);
 }
-/* Bibliotek | Seneste numre: the site's two views, as underlined tabs beside
-   the wordmark -- a level above the rail's filters, and styled unlike them. */
-.view-tabs { display: flex; gap: var(--s-5); align-self: stretch; }
+/* Bibliotek | Reumablade: the site's two views, as a segmented switch beside
+   the wordmark, set off from it by a vertical rule. A level above the rail's
+   filters, and shaped unlike them, so it reads as "choose a part of the site". */
+.view-tabs {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: var(--r-pill);
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  position: relative;
+}
+.view-tabs::before {
+  content: "";
+  position: absolute;
+  left: calc(-1 * var(--s-4) - 1px);
+  top: 4px;
+  bottom: 4px;
+  width: 1px;
+  background: var(--line);
+}
 .view-tab {
   appearance: none;
   border: none;
   background: none;
   font-family: inherit;
   font-size: var(--fs-sm);
-  font-weight: var(--w-med);
-  color: var(--ink-3);
-  padding: var(--s-1) 0;
-  border-bottom: 2px solid transparent;
+  font-weight: var(--w-semi);
+  color: var(--ink-2);
+  padding: 6px 16px;
+  border-radius: var(--r-pill);
   cursor: pointer;
   white-space: nowrap;
+  transition: background var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
 }
-.view-tab:hover { color: var(--ink); }
+.view-tab:hover { background: var(--bg-elevated); color: var(--ink); }
 .view-tab.active {
-  color: var(--moss-deep);
-  font-weight: var(--w-semi);
-  border-bottom-color: var(--moss);
+  background: var(--moss-deep);
+  color: #fff;
+  box-shadow: var(--shadow-sm);
 }
 .view-tab:focus-visible { outline: 2px solid var(--moss-deep); outline-offset: 2px; }
 .brand .wordmark {
@@ -1151,7 +1171,8 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
   /* Wordmark and the two view tabs share the first row; tighter, so it fits a
      phone, and allowed to wrap rather than push the page sideways. */
   .brand { gap: var(--s-2) var(--s-4); flex-wrap: wrap; }
-  .view-tabs { gap: var(--s-3); }
+  .view-tabs::before { display: none; }
+  .view-tab { padding: 5px 12px; }
   /* The date is just information, so it goes. Sign-in stays -- it is the
      owner's only way into the review queue, and the phone is where they
      read -- but there is no left column here to sit at the foot of, so it
