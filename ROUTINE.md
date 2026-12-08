@@ -977,13 +977,11 @@ measured causes and the proposed fixes are in STEP 1, "Recall audit, 2026-12-07"
   tab counts and which disease tabs appear follow it, so a count never promises
   items the filter is hiding. With every tier unchecked the panel reads
   "Vælg mindst én tidsskrifttype."
-- **Guidelines are exempt from the tier filter** (`inTier()` in
-  `docs/index.html`). A guideline is worth reading wherever it was printed, and
-  the tier grades the journal, not the document: *Kidney Int* sits at tier 9 and
-  *BMJ Open* at tier 10, so 30 of 97 guidelines were hidden from a default view
-  named "RCT + retningslinjer". The tier chips still govern everything else, and
-  the row says so under its label — though that label is hidden below 820px, so
-  on a phone the exemption is silent.
+- **Guidelines follow the tier filter like every other record** (owner,
+  2026-12-08). They used to be exempt, because a guideline is worth reading wherever
+  it was printed and some sit in tier 4 journals. The exemption was invisible and
+  confused the owner, so it was dropped together with its hint "retningslinjer vises
+  altid". A guideline in an "Øvrige" journal now needs that chip ticked.
 - **Search** over PMID, title, journal, authors, keywords and abstract text;
   every term must match, so more words narrow. PMID is in there so an identifier
   copied out of a reference list, or off the card itself, finds its article —

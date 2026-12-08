@@ -577,14 +577,6 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
   flex: 1 1 100%;
   margin: var(--s-4) 0 0;
 }
-.tier-filter-hint {
-  display: block;
-  text-transform: none;
-  letter-spacing: 0;
-  font-weight: var(--w-reg);
-  font-size: var(--fs-micro);
-  color: var(--ink-4);
-}
 .tier-filter-label {
   font-size: var(--fs-cap);
   font-weight: var(--w-semi);
