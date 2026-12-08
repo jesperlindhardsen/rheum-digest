@@ -451,6 +451,13 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
   min-width: 26px;
   text-align: center;
 }
+.count-wrap { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.count-total {
+  font-family: var(--font-body);
+  font-size: var(--fs-micro);
+  font-weight: 600;
+  color: var(--ink-3);
+}
 .tab-item.active .count {
   color: var(--moss-deep);
   background: var(--bg-elevated);

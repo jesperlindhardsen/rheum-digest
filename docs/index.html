@@ -6,7 +6,7 @@
 <title>Reuma-evidens</title>
 <!-- Bump ?v= when the stylesheet changes: GitHub Pages caches assets, so
      without it a deploy can leave visitors on the previous CSS. -->
-<link rel="stylesheet" href="assets/style.css?v=40">
+<link rel="stylesheet" href="assets/style.css?v=41">
 <!-- Optional live-write layer (see the firebaseConfig comment in the script
      below) -- safe to load even before a real project is configured. -->
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
@@ -1466,6 +1466,14 @@ function renderEvidenceTabs() {
     const count = library.filter(r =>
       inTier(r) && inDisease(r) && passesFlagFilter(r) && matchesQuery(r)
       && matchesEvidence(r, type)).length;
+    // The same count with the journal-type filter off, in parentheses when it
+    // differs: so "3 (10)" says three are shown and seven sit in unticked
+    // journal types (owner, 2026-12-08). That filter is remembered across
+    // visits and easy to forget; the disease chips and search are not.
+    const total = library.filter(r =>
+      inDisease(r) && passesFlagFilter(r) && matchesQuery(r) && matchesEvidence(r, type)).length;
+    const totalNote = total !== count
+      ? ` <span class="count-total" title="${total} med alle tidsskrifttyper">(${total})</span>` : "";
     const current = type === activeEvidence;
     const short = EVIDENCE_LABEL_SHORT[type];
     const label = short
@@ -1473,7 +1481,7 @@ function renderEvidenceTabs() {
       : EVIDENCE_LABEL[type];
     return `<button type="button" class="tab-item ${current ? "active" : ""}" onclick="selectEvidence('${escJs(type)}')"
       data-focus-key="ev:${esc(type)}" aria-pressed="${current}"
-      ><span>${label}</span><span class="count">${count}</span></button>`;
+      ><span>${label}</span><span class="count-wrap"><span class="count">${count}</span>${totalNote}</span></button>`;
   }).join("");
 }
 
