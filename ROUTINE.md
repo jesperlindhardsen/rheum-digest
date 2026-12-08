@@ -1046,14 +1046,16 @@ measured causes and the proposed fixes are in STEP 1, "Recall audit, 2026-12-07"
   rendered as labeled paragraphs (not flattened text). The chip row sits above the
   toggle so it stays visible while the abstract is collapsed.
 - Empty combo: "Ingen nye."
-- **"Seneste numre"** sits under its own "Tidsskrifter" heading below the evidence
-  types (on a phone, at the end of the same sideways row, heading dropped). It loads
-  `data/toc.json` on first use only — ~400 KB of abstracts most readers never open.
-  The view takes down the group and tier rows and the search box but keeps the
-  evidence tabs, so a tap on a type is the way back. One collapsed section per
-  journal (name, volume, issue, month, count); inside, the issue's sections, each
-  entry with authors, pages, PMID, an abstract toggle, and an "I biblioteket" chip
-  with the evidence type when the article is in the library.
+- **"Seneste numre"** is one of two view tabs beside the wordmark, **Bibliotek |
+  Seneste numre** (since 2026-12-08). It used to sit in the rail under the evidence
+  types, where it read as one more filter. It loads `data/toc.json` on first use
+  only, ~400 KB of abstracts that most readers never open. The view hides every
+  library filter: the evidence types, the group and tier rows and the search box.
+  "Bibliotek" is the way back. Each journal is one collapsed section (name, volume,
+  issue, month, count). Inside it, the issue's sections (Leder, Oversigter,
+  Artikler…) are headed in full ink with a moss rule and a count pill. Each entry is a
+  card like the library's, with authors, pages, PMID, an abstract toggle and an
+  "I biblioteket" chip giving the evidence type when the article is in the library.
 
 No AI involvement in this step — it's pure JS reading JSON.
 
