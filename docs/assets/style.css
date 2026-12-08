@@ -168,11 +168,12 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
 }
 .brand {
   display: flex;
-  align-items: center;
-  gap: var(--s-8);
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s-2);
 }
-/* Bibliotek | Reumablade: the site's two views, as a segmented switch beside
-   the wordmark, set off from it by a vertical rule. A level above the rail's
+/* Bibliotek | Reumablade: the site's two views, as a segmented switch under
+   the wordmark. A level above the rail's
    filters, and shaped unlike them, so it reads as "choose a part of the site". */
 .view-tabs {
   display: flex;
@@ -183,15 +184,6 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
   background: var(--paper-2);
   border: 1px solid var(--line);
   position: relative;
-}
-.view-tabs::before {
-  content: "";
-  position: absolute;
-  left: calc(-1 * var(--s-4) - 1px);
-  top: 4px;
-  bottom: 4px;
-  width: 1px;
-  background: var(--line);
 }
 .view-tab {
   appearance: none;
@@ -502,8 +494,14 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
   position: sticky;
   top: var(--header-h);
   z-index: 5;
-  background: var(--paper);
-  padding: var(--s-4) 0 var(--s-4);
+  /* A quieter cousin of the rail's article-type panel: a faint tint and a
+     hairline, no shadow. The outer shadow in paper colour covers the strip
+     above the box, so cards don't show between it and the header when stuck. */
+  background: #FAF7F0;
+  border: 1px solid var(--line-soft);
+  border-radius: var(--r-md);
+  padding: var(--s-4) var(--s-5);
+  box-shadow: 0 calc(-1 * var(--s-5)) 0 var(--s-1) var(--paper);
 }
 .tabs-row {
   display: flex;
@@ -1165,7 +1163,6 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
   /* Wordmark and the two view tabs share the first row; tighter, so it fits a
      phone, and allowed to wrap rather than push the page sideways. */
   .brand { gap: var(--s-2) var(--s-4); flex-wrap: wrap; }
-  .view-tabs::before { display: none; }
   .view-tab { padding: 5px 12px; }
   /* The date is just information, so it goes. Sign-in stays -- it is the
      owner's only way into the review queue, and the phone is where they
@@ -1191,7 +1188,12 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
   .filter-row {
     top: calc(var(--header-h) + var(--rail-h));
     margin-bottom: var(--s-6);
-    padding-bottom: var(--s-3);
+    /* No panel on a phone: the rows are single scrolling lines here. */
+    background: var(--paper);
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: var(--s-4) 0 var(--s-3);
   }
   /* Pinned and wrapping, these chips took 43% of the screen before a word
      was read -- and the twelve group chips would take as much again. One
