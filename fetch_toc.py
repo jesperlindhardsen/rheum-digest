@@ -60,6 +60,9 @@ CORRECTION_TYPES = {"Published Erratum", "Retraction of Publication",
                     "Retraction Notice", "Expression of Concern"}
 GUIDELINE_TYPES = {"Guideline", "Practice Guideline", "Consensus Development Conference"}
 REVIEW_TYPES = {"Review", "Systematic Review", "Meta-Analysis"}
+# Classified, then left out of toc.json (owner, 2026-12-08): leaders, letters
+# and errata aren't what the view is for. The issue's count leaves them out too.
+DROPPED_SECTIONS = {"Editorial", "Correspondence", "Correction"}
 
 MONTHS = {m: i for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
@@ -243,7 +246,7 @@ def fetch_issue(session, iso: str, volume: str, issue: str) -> list:
         time.sleep(fp.REQUEST_DELAY)
         for pa in root.findall(".//PubmedArticle"):
             rec = parse_toc_article(pa, iso)
-            if rec:
+            if rec and rec["section"] not in DROPPED_SECTIONS:
                 articles.append(rec)
 
     # Section order first, then the order the journal printed them in. Without

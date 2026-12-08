@@ -1046,14 +1046,16 @@ measured causes and the proposed fixes are in STEP 1, "Recall audit, 2026-12-07"
   rendered as labeled paragraphs (not flattened text). The chip row sits above the
   toggle so it stays visible while the abstract is collapsed.
 - Empty combo: "Ingen nye."
-- **"Seneste numre"** is one of two view tabs beside the wordmark, **Bibliotek |
-  Seneste numre** (since 2026-12-08). It used to sit in the rail under the evidence
+- **"Reumablade – seneste numre"** is one of two view tabs beside the wordmark,
+  next to **Bibliotek** (since 2026-12-08). Leaders, correspondence and corrections
+  are left out of `toc.json` (`DROPPED_SECTIONS` in `fetch_toc.py`), and an issue's
+  count excludes them. It used to sit in the rail under the evidence
   types, where it read as one more filter. It loads `data/toc.json` on first use
   only, ~400 KB of abstracts that most readers never open. The view hides every
   library filter: the evidence types, the group and tier rows and the search box.
   "Bibliotek" is the way back. Each journal is one collapsed section (name, volume,
-  issue, month, count). Inside it, the issue's sections (Leder, Oversigter,
-  Artikler…) are headed in full ink with a moss rule and a count pill. Each entry is a
+  issue, month, count). Inside it, the issue's sections (Retningslinjer, Oversigter,
+  Artikler) are headed in full ink with a moss rule and a count pill. Each entry is a
   card like the library's, with authors, pages, PMID, an abstract toggle and an
   "I biblioteket" chip giving the evidence type when the article is in the library.
 
