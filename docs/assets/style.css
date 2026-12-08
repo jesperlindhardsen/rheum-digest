@@ -663,22 +663,24 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
 .time-bucket[open] > summary::before { transform: rotate(45deg); }
 
 /* ---------- Seneste numre (latest-issue tables of contents) ---------- */
-.toc-intro {
-  margin: 0 0 var(--s-2);
-  font-size: var(--fs-sm);
-  color: var(--ink-3);
-  max-width: none;
-}
-/* Name on one line, issue under it in the muted caption size: the summary
-   row is a flex line with the chevron, and side by side the two crowded
-   each other off a phone. */
-.toc-head { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .toc-issue {
   font-weight: var(--w-reg);
   font-size: var(--fs-cap);
   color: var(--ink-3);
 }
-.toc-body { padding: 0 0 var(--s-5) var(--s-5); }
+.toc-body { padding: 0 0 var(--s-5); }
+/* The chosen issue's name and number above its sections. h2 qualified for
+   the same reason as h3.toc-section below: .salix sets its own sizes. */
+.toc-issue-head { margin: 0 0 var(--s-2); }
+.toc-issue-head h2.toc-name {
+  margin: 0 0 var(--s-1);
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: var(--w-semi);
+  line-height: var(--lh-snug);
+  color: var(--ink);
+}
+.toc-issue-head .toc-issue { margin: 0; max-width: none; }
 /* h3 for the outline, but .salix h3 (colors_and_type.css) sets 32px and
    outranks a bare class -- hence the extra qualifiers. */
 /* A section heading has to stand out against a column of cards: full ink,
@@ -707,7 +709,7 @@ a:hover { color: var(--moss); text-decoration: underline; text-underline-offset:
   background: var(--moss-wash);
   color: var(--moss-deep);
 }
-.toc-body h3.toc-section:first-child { margin-top: 0; }
+.toc-body h3.toc-section:first-child { margin-top: var(--s-5); }
 /* The group and tier rows are emptied in this view; without this their
    sticky box would stay behind as an empty band with a rule under it.
    display:flex above would otherwise beat the hidden attribute. */

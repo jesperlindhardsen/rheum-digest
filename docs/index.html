@@ -6,7 +6,7 @@
 <title>Reuma-evidens</title>
 <!-- Bump ?v= when the stylesheet changes: GitHub Pages caches assets, so
      without it a deploy can leave visitors on the previous CSS. -->
-<link rel="stylesheet" href="assets/style.css?v=36">
+<link rel="stylesheet" href="assets/style.css?v=37">
 <!-- Optional live-write layer (see the firebaseConfig comment in the script
      below) -- safe to load even before a real project is configured. -->
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
@@ -1195,6 +1195,35 @@ function setView(toc) {
 }
 function toggleToc() { setView(!onlyToc); }
 
+// Which journal's issue the toc view shows; the rail lists them all. Kept for
+// the visit (and across reloads, as a convenience), defaulting to the first.
+let activeTocJournal = null;
+try { activeTocJournal = localStorage.getItem("tocJournal"); } catch (e) {}
+function selectTocJournal(iso) {
+  activeTocJournal = iso;
+  try { localStorage.setItem("tocJournal", iso); } catch (e) {}
+  refresh();
+  window.scrollTo(0, 0);
+}
+function currentTocJournal(journals) {
+  return journals.find(j => j.journal === activeTocJournal) || journals[0];
+}
+
+// In the toc view the rail lists the journals in place of the evidence types:
+// one click shows that issue, nothing to fold open.
+function renderTocRail() {
+  const el = document.getElementById("evidence-tabs");
+  const journals = (tocState === "ready" && tocData && tocData.journals) || [];
+  if (!journals.length) { el.innerHTML = ""; return; }
+  const cur = currentTocJournal(journals);
+  el.innerHTML = journals.map(j => {
+    const on = j === cur;
+    return `<button type="button" class="tab-item ${on ? "active" : ""}" onclick="selectTocJournal('${escJs(j.journal)}')"
+      data-focus-key="toc:${esc(j.journal)}" aria-pressed="${on}"
+      ><span>${esc(j.name)}</span><span class="count">${j.count}</span></button>`;
+  }).join("");
+}
+
 function renderViewTabs() {
   const el = document.getElementById("view-tabs");
   if (!el) return;
@@ -1267,27 +1296,23 @@ function renderToc() {
   // `library`, not rawLibrary: a hidden record shouldn't be advertised as
   // being in the library.
   const inLibrary = new Map(library.map(r => [r.pmid, r]));
-  announceCount(journals.reduce((n, j) => n + j.articles.length, 0));
-  // Every journal starts folded: seven issues open at once is a few hundred
-  // entries, and the summary line already says which issue each one is.
-  panel.innerHTML = `<p class="toc-intro">Seneste nummer i PubMed af ${journals.length} reumatologiske tidsskrifter,
-      opdateret ${esc(tocData.generated_at)}, uden ledere, korrespondance og rettelser.
-      Fold et tidsskrift ud for at se indholdet.</p>`
-    + journals.map(j => {
-      const sections = Object.keys(TOC_SECTION_LABEL)
-        .map(key => [key, j.articles.filter(a => a.section === key)])
-        .filter(([, items]) => items.length)
-        .map(([key, items]) => `<h3 class="toc-section">${TOC_SECTION_LABEL[key]}<span class="toc-count">${items.length}</span></h3>`
-          + `<div class="toc-items">${items.map(a => renderTocEntry(a, inLibrary)).join("")}</div>`)
-        .join("");
-      const when = j.month ? " · " + monthLabel(j.month) : "";
-      return `
-        <details class="time-bucket toc-journal">
-          <summary><span class="toc-head"><span class="toc-name">${esc(j.name)}</span>
-            <span class="toc-issue">Vol. ${esc(j.volume)}, nr. ${esc(j.issue)}${when} · ${j.count} artikler</span></span></summary>
-          <div class="toc-body">${sections}</div>
-        </details>`;
-    }).join("");
+  // One issue at a time -- the one picked in the rail (renderTocRail).
+  const j = currentTocJournal(journals);
+  announceCount(j.articles.length);
+  const sections = Object.keys(TOC_SECTION_LABEL)
+    .map(key => [key, j.articles.filter(a => a.section === key)])
+    .filter(([, items]) => items.length)
+    .map(([key, items]) => `<h3 class="toc-section">${TOC_SECTION_LABEL[key]}<span class="toc-count">${items.length}</span></h3>`
+      + `<div class="toc-items">${items.map(a => renderTocEntry(a, inLibrary)).join("")}</div>`)
+    .join("");
+  const when = j.month ? " · " + monthLabel(j.month) : "";
+  panel.innerHTML = `
+    <div class="toc-issue-head">
+      <h2 class="toc-name">${esc(j.name)}</h2>
+      <p class="toc-issue">Vol. ${esc(j.volume)}, nr. ${esc(j.issue)}${when} · ${j.count} artikler ·
+        opdateret ${esc(tocData.generated_at)} · uden ledere, korrespondance og rettelser</p>
+    </div>
+    <div class="toc-body">${sections}</div>`;
 }
 
 function renderPanel() {
@@ -1376,7 +1401,7 @@ function refresh() {
   // types in the rail included: none of them applies to a journal issue, and
   // the view tabs in the header are the way back.
   if (onlyToc) {
-    document.getElementById("evidence-tabs").innerHTML = "";
+    renderTocRail();
     document.getElementById("disease-tabs").innerHTML = "";
     document.getElementById("tier-filter").innerHTML = "";
     renderFlagBanner();
