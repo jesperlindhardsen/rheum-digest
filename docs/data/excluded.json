@@ -7309,9 +7309,44 @@
     "reason": "Fjernet fra gennemsynskøen (ejer, 2026-12-07): Forslag til rapporteringstjekliste; ikke sygdomsevidens",
     "date": "2026-12-07"
   },
+  "43145055": {
+    "title": "Identification of a Hypomorphic TREX1 Allele in a Systemic Sclerosis Patient With Severe Vasculopathy.",
+    "reason": "Funktionel karakterisering af TREX1-variant ved SSc; endepunkt er molekylær funktion",
+    "date": "2026-12-14"
+  },
   "43145647": {
     "title": "Pain Conditions in Medicare-Enrolled Autistic Older Adults by Intellectual Disability Status.",
     "reason": "Fjernet fra gennemsynskøen (ejer, 2026-12-07): Smertetilstande hos autister; artrit kun én af mange diagnoser",
     "date": "2026-12-07"
+  },
+  "43147052": {
+    "title": "Impact of JAK inhibitors on cancer immune surveillance by macrophages in patients with Rheumatoid Arthritis.",
+    "reason": "In vitro-makrofagstudie på RA-patientceller; endepunkt er biologi, ikke klinik",
+    "date": "2026-12-14"
+  },
+  "43148335": {
+    "title": "Systemic sclerosis induced pluripotent stem cells reprogrammed into endothelial cells can test cytokine-driven vascular permeability.",
+    "reason": "In vitro iPSC-endotelcellestudie ved SSc; endepunkt er cellebiologi",
+    "date": "2026-12-14"
+  },
+  "43158984": {
+    "title": "Fibroblast-associated synovial transcriptional programmes in rheumatoid arthritis and osteoarthritis: an exploratory integrative analysis of public single-cell and bulk datasets.",
+    "reason": "Integrativ transkriptomanalyse af synoviale fibroblaster; endepunkt er biologi, ikke klinik",
+    "date": "2026-12-14"
+  },
+  "43161629": {
+    "title": "Endothelial-derived FABP4 promotes EGFR activation in fibroblast-like synoviocytes during osteoarthritis synovial ferroptosis.",
+    "reason": "Mekanistisk ferroptose-studie i rottemodel og cellekultur; intet klinisk endepunkt",
+    "date": "2026-12-14"
+  },
+  "43167646": {
+    "title": "Proteomic analysis of histologically distinct fibrotic regions in a case of IgG4-related tubulointerstitial nephritis.",
+    "reason": "Proteomanalyse af fibrose ved IgG4-relateret nefritis; endepunkt er mekanisme, ikke klinik",
+    "date": "2026-12-14"
+  },
+  "43171970": {
+    "title": "Independent and longitudinal skin transcriptomes reveal HSD11B1-associated recovery patterns in psoriasis.",
+    "reason": "Transkriptomanalyse af psoriasishud; endepunkt er genekspression, ikke klinik",
+    "date": "2026-12-14"
   }
 }
