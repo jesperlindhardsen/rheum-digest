@@ -6679,6 +6679,11 @@
     "reason": "Fjernet fra gennemsynskøen (ejer, 2026-12-07): Mycosis fungoides med livedo racemosa; reaktiv vaskulopati, ikke primær vaskulitis",
     "date": "2026-12-07"
   },
+  "43063627": {
+    "title": "Renal outcomes associated with NLRP3-related interventions in experimental lupus nephritis: a systematic review and meta-analysis of animal studies.",
+    "reason": "Systematisk review af dyrestudier i eksperimentel lupusnefritis; præklinisk",
+    "date": "2026-12-21"
+  },
   "43064606": {
     "title": "Citrullinated antigens induce TLR4-mediated cross-presentation to drive cytotoxic anti-citrullinated antigen CD8⁺ T cell responses in rheumatoid arthritis.",
     "reason": "Translationel forskning; uden for bibliotekets afgrænsning",
@@ -7348,5 +7353,65 @@
     "title": "Independent and longitudinal skin transcriptomes reveal HSD11B1-associated recovery patterns in psoriasis.",
     "reason": "Transkriptomanalyse af psoriasishud; endepunkt er genekspression, ikke klinik",
     "date": "2026-12-14"
+  },
+  "43187177": {
+    "title": "Numerically reduced but MSU-activated NK cells promote osteoclastogenesis in gout.",
+    "reason": "Translationel studie af NK-celler og osteoklastogenese ved urinsyregigt; biologisk endepunkt",
+    "date": "2026-12-21"
+  },
+  "43188293": {
+    "title": "Spatial transcriptomics reveals distinct phenotype of proliferating and interferon-activated T lymphocytes in macrophage activation syndrome driven liver inflammation in systemic juvenile idiopathic arthritis.",
+    "reason": "Spatial transcriptomics af levervæv ved MAS; mekanismestudie uden klinisk endepunkt",
+    "date": "2026-12-21"
+  },
+  "43188357": {
+    "title": "Autologous hematopoietic stem cell transplantation modulates epidermal-related inflammation/fibrosis mechanisms in systemic sclerosis patients.",
+    "reason": "Mekanismestudie af hudbiopsier efter auto-HSCT ved SSc; biologisk endepunkt",
+    "date": "2026-12-21"
+  },
+  "43190809": {
+    "title": "Progress of basic research in immune checkpoint inhibitors-associated panvascular diseases: a narrative review.",
+    "reason": "Narrativt review om basal forskning i ICI-relateret panvaskulaer sygdom; præklinisk",
+    "date": "2026-12-21"
+  },
+  "43190867": {
+    "title": "Endoplasmic reticulum stress as a rheostat in rheumatoid arthritis: an RA-FLS-centered framework of protective adaptation, pathogenic persistence, and therapeutic stress overload.",
+    "reason": "Præklinisk mekanistisk review om ER-stress i RA-synoviocytter; ingen kliniske endepunkter",
+    "date": "2026-12-21"
+  },
+  "43194161": {
+    "title": "Dynamic immunogenetic profiling prioritizes ARL6IP4 in an immune-activated context of osteoarthritis.",
+    "reason": "eQTL- og single-cell-studie der prioriterer gen ved artrose; biologisk endepunkt",
+    "date": "2026-12-21"
+  },
+  "43196816": {
+    "title": "Developing High Content Imaging Functional Panels to Characterize Synovial Fibroblasts in Rheumatoid Arthritis.",
+    "reason": "Præklinisk in vitro-assay til karakterisering af synoviale fibroblaster; drug screening",
+    "date": "2026-12-21"
+  },
+  "43198995": {
+    "title": "Macrophage markers folate receptor beta and mannose receptor CD206 in distinct rheumatoid arthritis synovial pathotypes: implications for molecular imaging approaches.",
+    "reason": "Synovialvævs-markørstudie til PET-mål; translationelt uden klinisk endepunkt",
+    "date": "2026-12-21"
+  },
+  "43199377": {
+    "title": "Single-cell transcriptomics of peripheral blood mononuclear cells in colchicine treated patients with familial Mediterranean fever.",
+    "reason": "Single-cell transcriptomics af PBMC ved FMF; mekanismestudie uden klinisk endepunkt",
+    "date": "2026-12-21"
+  },
+  "43200073": {
+    "title": "HNRNPA1-mediated upregulation of SLC3A2 modulates cuproptosis-associated phenotypes and cell viability in RA-FLS.",
+    "reason": "Molekylær in vitro-studie af cuproptose i RA-synoviocytter; intet klinisk endepunkt",
+    "date": "2026-12-21"
+  },
+  "43201835": {
+    "title": "Increased BCL2 and BAX response to CH11/CHX and silica in dermal fibroblasts from patients with systemic sclerosis previously exposed to solvents.",
+    "reason": "In vitro-studie af apoptose i dermale fibroblaster fra SSc-patienter; intet klinisk endepunkt",
+    "date": "2026-12-21"
+  },
+  "43202419": {
+    "title": "GATA1 targets the TIMP2/cAMP pathway to promote rheumatoid arthritis progression.",
+    "reason": "In vitro-studie i RA-synoviocytter af GATA1/TIMP2-signalvej; ingen kliniske endepunkter",
+    "date": "2026-12-21"
   }
 }
