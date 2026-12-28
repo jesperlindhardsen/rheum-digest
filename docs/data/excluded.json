@@ -7413,5 +7413,60 @@
     "title": "GATA1 targets the TIMP2/cAMP pathway to promote rheumatoid arthritis progression.",
     "reason": "In vitro-studie i RA-synoviocytter af GATA1/TIMP2-signalvej; ingen kliniske endepunkter",
     "date": "2026-12-21"
+  },
+  "43218574": {
+    "title": "Development of a chemically modified antisense oligonucleotide that destabilizes the AGO2-miR-204-5p complex as a disease-modifying therapy for osteoarthritis.",
+    "reason": "Præklinisk: antisense-oligonukleotid testet in vitro og i mus",
+    "date": "2026-12-28"
+  },
+  "43220102": {
+    "title": "High lactate-induced IFI44 lactylation in salivary epithelial cells promotes the disease progression of Sjögren's disease.",
+    "reason": "Translationel: IFI44-laktylering i spytkirtelceller og musemodel",
+    "date": "2026-12-28"
+  },
+  "43220735": {
+    "title": "Innate Cytokines IL-1β/IL-18 as a Link between Inflammation and Synovial Peripheral T Helper Cell Expansion in Still`s Disease.",
+    "reason": "Translationel: enkeltcelle-RNA og in vitro-T-celleforsøg ved Stills sygdom",
+    "date": "2026-12-28"
+  },
+  "43223727": {
+    "title": "A single-nuclei transcriptomic atlas of juvenile dermatomyositis muscle reveals impairment of vascular remodelling and muscle regeneration.",
+    "reason": "Translationel: enkeltkerne-transkriptomatlas af JDM-muskel; intet klinisk endepunkt",
+    "date": "2026-12-28"
+  },
+  "43224440": {
+    "title": "Induction of a non-inflammatory macrophage phenotype M2 (CD206⁺MerTK⁺) by prednisolone and CTLA4-Ig (abatacept) combined treatment in cultured monocyte-derived macrophages from early diagnosed rheumatoid arthritis patients.",
+    "reason": "Translationel: in vitro-makrofagpolarisering fra RA-patientceller",
+    "date": "2026-12-28"
+  },
+  "43224452": {
+    "title": "Kat7 promotes cartilage degeneration in osteoarthritis by epigenetically activating Nlrp3 via H3K14 acetylation : Histone acetylation-mediated epigenetic control of Nlrp3 in OA.",
+    "reason": "Præklinisk: Kat7-Nlrp3 i musemodel og kondrocytter",
+    "date": "2026-12-28"
+  },
+  "43228446": {
+    "title": "Plasma exosomal miR-3926 modulates CD4+ T cell autophagy by targeting the ATG5-ATG12-ATG16L1 complex in systemic lupus erythematosus.",
+    "reason": "Translationel: eksosomal miR-3926-mekanisme i cellekultur",
+    "date": "2026-12-28"
+  },
+  "43228688": {
+    "title": "Deacetylation of STING by HDAC8 ameliorates adverse pregnancy outcomes in systemic lupus erythematosus.",
+    "reason": "Translationel: HDAC8-STING-mekanisme i musemodel og placentavæv",
+    "date": "2026-12-28"
+  },
+  "43233956": {
+    "title": "Spatial Transcriptomics Defines Distinct Inflammatory Programs of Rheumatoid Arthritis and Osteoarthritis Synovial Fibroblasts and Macrophages.",
+    "reason": "Translationel: spatial transkriptomik af synovialvæv; intet klinisk endepunkt",
+    "date": "2026-12-28"
+  },
+  "43235047": {
+    "title": "The association between T helper 9 cells and interleukin-9 with rheumatoid arthritis among Yemeni patients in Sana'a city.",
+    "reason": "Translationel: Th9/IL-9-flowcytometri ved RA; intet klinisk endepunkt",
+    "date": "2026-12-28"
+  },
+  "43237089": {
+    "title": "Reprogramming of the Potassium Channel TWIK2's Subcellular Localization as a Pathogenic Mechanism in ACPA-Driven Rheumatoid Arthritis.",
+    "reason": "Translationel: TWIK2-kanalmekanisme in vitro og i musemodel",
+    "date": "2026-12-28"
   }
 }

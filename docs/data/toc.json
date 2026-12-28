@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "journals": [
     {
       "journal": "Ann Rheum Dis",
@@ -42,36 +42,6 @@
             {
               "label": null,
               "text": "Imaging studies are ubiquitous in rheumatology. Research in imaging has throughout the years mainly focused on improving the sensitivity of imaging techniques and scoring methods. Remarkably little attention has been paid to constraining unwarranted noise (acquisition, measurement, and analytical error) in spite of strict regulatory guidance about noise reduction for new drug approval. Noise reduction in imaging depends on the application of several methodological rules. Scientific credibility of imaging results should not depend on the complexity and incomprehensibility of the reported statistical model (plus eye-catching P values), but rather on optimal signal-to-noise ratio, usually meaning less 'noise' at a given 'signal'. This viewpoint deals with noise reduction. Repeated scoring of existing images, correction of inappropriate prior scoring, correction of fallible previous analytical procedures and more, can all contribute to a more trustworthy and better result. In the current world of patient-reported clinical information, imaging data still stand out as being rather 'objective'. But the influence of scoring and analysis in terms of unwarranted noise by readers and data analysts cannot be disregarded. This viewpoint proposes 10 expert-based rules for noise reduction at the level of image scoring, database handling, and data analysis. These rules should be considered not-yet-validated methodological hypotheses that require empirical validation through comparative methodological research."
-            }
-          ]
-        },
-        {
-          "pmid": "42888164",
-          "title": "The ASAS core set for the assessment of axial spondyloarthritis in clinical practice.",
-          "first_author": "van Tubergen",
-          "last_author": "Navarro-Compán",
-          "pages": "2307-2317",
-          "publication_types": [
-            "Journal Article",
-            "Review"
-          ],
-          "section": "Review",
-          "abstract_sections": [
-            {
-              "label": "OBJECTIVES",
-              "text": "To develop the Assessment of SpondyloArthritis international Society (ASAS) core set for the assessment of axial spondyloarthritis (axSpA) in clinical practice. This entails defining an internationally endorsed and clinically feasible guiding set of domains and corresponding instruments that considers both the assessment scenarios of 'routine' and 'extended' outpatient visits."
-            },
-            {
-              "label": "METHODS",
-              "text": "A scoping literature review and Delphi survey among stakeholders (ASAS members, non-ASAS member rheumatologists, and patients) informed the selection of clinically relevant domains and instruments for the core set. The selected domains and instruments were presented and discussed with the ASAS community at the 2026 ASAS annual meeting, and voted upon for endorsement."
-            },
-            {
-              "label": "RESULTS",
-              "text": "Following discussion with the ASAS community, the core set was endorsed by a majority of ASAS members. Five domains are included for routine visits: 'disease activity', 'pain', 'peripheral manifestations', 'extra-musculoskeletal manifestations', and 'treatment aspects', with 1 instrument recommended for each domain, alongside several optional instruments. Four supplementary domains are included for extended visits (to be assessed in addition to all routine visit domains): 'structural damage', 'overall functioning and health', 'comorbidities', and 'mobility', with at least 1 recommended or optional instrument incorporated for each domain."
-            },
-            {
-              "label": "CONCLUSIONS",
-              "text": "The ASAS core set for the assessment of axSpA in clinical practice represents the minimum domains to be systematically assessed in all patients during routine and extended visits, with corresponding instruments. Its development marks a step towards improved standardisation of disease assessments in axSpA in the clinical setting, providing a practical framework that aligns with existing management recommendations."
             }
           ]
         },
@@ -133,6 +103,36 @@
             {
               "label": "CONCLUSIONS",
               "text": "Across IMIDs, JAKi were consistently associated with higher malignancy risk relative to TNFi and standard care, extending regulatory warnings beyond RA and emphasising the need for risk-stratified treatment decisions."
+            }
+          ]
+        },
+        {
+          "pmid": "42888164",
+          "title": "The ASAS core set for the assessment of axial spondyloarthritis in clinical practice.",
+          "first_author": "van Tubergen",
+          "last_author": "Navarro-Compán",
+          "pages": "2307-2317",
+          "publication_types": [
+            "Journal Article",
+            "Scoping Review"
+          ],
+          "section": "Article",
+          "abstract_sections": [
+            {
+              "label": "OBJECTIVES",
+              "text": "To develop the Assessment of SpondyloArthritis international Society (ASAS) core set for the assessment of axial spondyloarthritis (axSpA) in clinical practice. This entails defining an internationally endorsed and clinically feasible guiding set of domains and corresponding instruments that considers both the assessment scenarios of 'routine' and 'extended' outpatient visits."
+            },
+            {
+              "label": "METHODS",
+              "text": "A scoping literature review and Delphi survey among stakeholders (ASAS members, non-ASAS member rheumatologists, and patients) informed the selection of clinically relevant domains and instruments for the core set. The selected domains and instruments were presented and discussed with the ASAS community at the 2026 ASAS annual meeting, and voted upon for endorsement."
+            },
+            {
+              "label": "RESULTS",
+              "text": "Following discussion with the ASAS community, the core set was endorsed by a majority of ASAS members. Five domains are included for routine visits: 'disease activity', 'pain', 'peripheral manifestations', 'extra-musculoskeletal manifestations', and 'treatment aspects', with 1 instrument recommended for each domain, alongside several optional instruments. Four supplementary domains are included for extended visits (to be assessed in addition to all routine visit domains): 'structural damage', 'overall functioning and health', 'comorbidities', and 'mobility', with at least 1 recommended or optional instrument incorporated for each domain."
+            },
+            {
+              "label": "CONCLUSIONS",
+              "text": "The ASAS core set for the assessment of axSpA in clinical practice represents the minimum domains to be systematically assessed in all patients during routine and extended visits, with corresponding instruments. Its development marks a step towards improved standardisation of disease assessments in axSpA in the clinical setting, providing a practical framework that aligns with existing management recommendations."
             }
           ]
         },
@@ -379,7 +379,6 @@
           "last_author": "Machado",
           "pages": "2430-2439",
           "publication_types": [
-            "Clinical Trial, Phase III",
             "Journal Article",
             "Validation Study"
           ],
@@ -527,8 +526,9 @@
           "last_author": "Merkel",
           "pages": "2486-2497",
           "publication_types": [
+            "Clinical Trial, Phase III",
+            "Comparative Study",
             "Journal Article",
-            "Multicenter Study",
             "Randomized Controlled Trial"
           ],
           "section": "Article",
@@ -1234,17 +1234,70 @@
     {
       "journal": "Lancet Rheumatol",
       "name": "The Lancet Rheumatology",
-      "volume": "8",
-      "issue": "12",
-      "month": "2026-12",
+      "volume": "9",
+      "issue": "1",
+      "month": "2027-01",
       "count": 6,
       "articles": [
         {
-          "pmid": "43072986",
-          "title": "Platform and adaptive trial designs for multidomain psoriatic arthritis: a conceptual framework.",
-          "first_author": "Ciancio",
+          "pmid": "43003101",
+          "title": "The IgG4ward! Foundation guidelines on the treatment of IgG4-related disease.",
+          "first_author": "Perugino",
+          "last_author": "Khosroshahi",
+          "pages": "e59-e73",
+          "publication_types": [
+            "Journal Article",
+            "Practice Guideline",
+            "Review"
+          ],
+          "section": "Guideline",
+          "abstract_sections": [
+            {
+              "label": null,
+              "text": "IgG4-related disease is a chronic, immune-mediated, systemic condition that presents as tumour-like masses. Since publication of the last international consensus statement on the treatment of IgG4-related disease in 2015, the related literature has expanded considerably, with two phase 3, randomised, placebo-controlled trials published within the past 2 years. This foundation of evidence for treatment decisions justified new, dedicated treatment guidelines. 62 investigators-comprising 52 physicians, one medical reference librarian, eight patients, and one caregiver from 15 countries across six continents-were assembled to form a treatment guidelines group. The physicians had a broad range of specialties and patient representation spanned the full spectrum of organ involvement. The treatment guidelines group generated 183 candidate questions, which were consolidated into 40 final questions approved by the IgG4ward! Advisory Board. These questions formed the basis of a systematic literature search, led by a medical reference librarian, which informed the development of 28 treatment statements. Supporting evidence for each statement was independently graded using the 2011 Oxford Centre for Evidence-Based Medicine Levels of Evidence framework. The 52 physicians voted electronically on their level of agreement with each statement; consensus required more than 80% to agree or strongly agree with the statement, and was reached for 22 of the 28 statements. The evidence base reflects marked recent progress due to the publication of phase 3 clinical trials, although most statements still rely on low-level evidence. This effort provides cohesive, consensus-based guidelines from a geographically and professionally diverse group of experts in IgG4-related disease, reflecting the evolution in the field since 2015. Despite this progress, important knowledge gaps remain, and are highlighted to guide future research."
+            }
+          ]
+        },
+        {
+          "pmid": "43148590",
+          "title": "Global, regional, and national burden of low back pain in 204 countries and territories, 1990-2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023.",
+          "first_author": "",
+          "last_author": "",
+          "pages": "e22-e35",
+          "publication_types": [
+            "Journal Article",
+            "Systematic Review"
+          ],
+          "section": "Review",
+          "abstract_sections": [
+            {
+              "label": "BACKGROUND",
+              "text": "Low back pain is the leading cause of years lived with disability (YLDs) globally. This study aimed to provide new and updated global, regional, and national estimates of prevalence and disability burden from 1990 to 2023, and to quantify attributable risk factors, extending previous Global Burden of Diseases, Injuries, and Risk Factors Study (GBD) analyses reported to 2020."
+            },
+            {
+              "label": "METHODS",
+              "text": "We analysed estimates from GBD 2023, derived using systematic review, crosswalk adjustments, and Bayesian meta-regression (DisMod-MR 2.1), to model prevalence for 204 countries and territories. Severity distributions and disability weights were applied to calculate YLDs. New statistical models accounted for complex demographic data correlations. Comparative risk assessment quantified the proportion of YLDs attributable to occupational ergonomic factors, high BMI, and smoking."
+            },
+            {
+              "label": "FINDINGS",
+              "text": "In 2023, 635 million (95% uncertainty interval [UI] 557-707) people were affected by low back pain globally. The global age-standardised prevalence rate was 7260 (6380-8070) per 100 000 and the YLD rate was 805·9 (569·1-1084·1) per 100 000. Since 1990, age-standardised prevalence rates declined modestly, despite continued growth in absolute case numbers. Burden was higher in females than in males in 2023, with rates for both sexes combined peaking at ages 80-84 years. The highest age-standardised prevalence rate was observed in central and eastern Europe and central Asia (11 100 [9760-12 400]), with substantial regional variation. Overall, 34·5% (95% UI 8·6-57·8) of YLDs for both sexes were attributed to occupational ergonomic factors, high BMI, and smoking; the proportion of burden attributable to smoking has declined across all ages and both sexes since 1990, whereas the proportion attributable to high BMI has increased and most markedly in areas of low-middle Socio-demographic Index."
+            },
+            {
+              "label": "INTERPRETATION",
+              "text": "Low back pain remains the leading global cause of YLDs. Despite modest declines in age-standardised rates, the absolute burden continues to rise and rates are highest in older females, with potential repercussions for workforce productivity and health-care demand. Moreover, increasing BMI-related disability and persistent sex and regional disparities underscore the need for prevention strategies, and equitable access to evidence-based care, particularly in older and female populations."
+            },
+            {
+              "label": "FUNDING",
+              "text": "Gates Foundation."
+            }
+          ]
+        },
+        {
+          "pmid": "43025436",
+          "title": "Harmonising difficult-to-manage and complex-to-manage psoriatic arthritis: from divergent prevalence estimates to reproducible, mechanism-aware phenotypes.",
+          "first_author": "Forte",
           "last_author": "Ciccia",
-          "pages": "e977-e991",
+          "pages": "e74-e80",
           "publication_types": [
             "Journal Article",
             "Review"
@@ -1253,158 +1306,113 @@
           "abstract_sections": [
             {
               "label": null,
-              "text": "Psoriatic arthritis is a heterogeneous inflammatory disease involving peripheral joints, axial skeleton, entheses, tendons, skin, and nails, and is associated with pain, fatigue, and impaired physical function. Although targeted therapies have expanded substantially, many patients do not reach remission or low disease activity. Conventional randomised controlled trials typically evaluate single agents in selected populations with fixed designs and limited outcome sets, and are therefore poorly suited to address comparative effectiveness, multidomain phenotypes, treatment sequencing, and precision medicine questions. Platform trials and adaptive designs, including multi-group multi-stage approaches, offer a flexible alternative, enabling assessment of multiple treatment strategies within a single master protocol. This type of study design allows prespecified discontinuation of futile groups, expansion of promising interventions, and enrichment of responsive subgroups. This Review examines how adaptive platform trials could be tailored to psoriatic arthritis, addressing phenotyping, endpoint selection, biomarker integration, ethical and regulatory challenges, and feasibility, and offers practical considerations for future trial design in this field."
+              "text": "Difficult-to-manage or complex-to-manage psoriatic arthritis is increasingly recognised in clinical practice, but prevalence estimates remain difficult to interpret because studies differ in denominators, definitions of treatment failure, and methods for distinguishing persistent symptoms from objective inflammation. Building on the European Alliance of Associations for Rheumatology difficult-to-manage definition and the Group for Research and Assessment of Psoriasis and Psoriatic Arthritis complex-to-manage definition, this Viewpoint proposes an implementation framework to improve reproducibility across registries, trials, and translational studies. We recommend dual-denominator reporting, with estimates presented both in all patients with psoriatic arthritis and in patients exposed to biological or targeted synthetic disease-modifying antirheumatic drugs. We also propose an auditable treatment ledger documenting drug mechanism and class, adequacy of exposure, optimisation attempts, and reasons for discontinuation. After treatment-pathway difficulty is established, patients should be stratified by dominant drivers of persistent burden: inflammatory, non-inflammatory, or mixed. Domain-specific description, impact profiling, disease duration, and prespecified sensitivity analyses should improve comparability and interpretation."
             }
           ]
         },
         {
-          "pmid": "42705246",
-          "title": "Prehabilitation in rheumatology: a missing link in psoriatic disease management.",
-          "first_author": "Lubrano",
-          "last_author": "Siebert",
-          "pages": "e992-e1000",
+          "pmid": "43044624",
+          "title": "Efficacy and safety of upadacitinib in Takayasu arteritis (SELECT-TAK): a multicentre, double-blind, randomised, placebo-controlled, phase 3 trial.",
+          "first_author": "Nakaoka",
+          "last_author": "Setty",
+          "pages": "e12-e21",
           "publication_types": [
+            "Clinical Trial, Phase III",
             "Journal Article",
-            "Review"
+            "Multicenter Study",
+            "Randomized Controlled Trial"
           ],
-          "section": "Review",
+          "section": "Article",
           "abstract_sections": [
             {
-              "label": null,
-              "text": "Rheumatic and musculoskeletal diseases are chronic, heterogeneous conditions shaped by complex interactions between immune, metabolic, behavioural, and environmental factors. Despite substantial advances in pharmacological therapies, many patients continue to have pain, fatigue, functional impairment, and accumulating comorbidity burden, highlighting the need for complementary strategies beyond inflammation control. Prehabilitation is a proactive and multimodal approach aimed at optimising physical, metabolic, and psychological health before periods of increased vulnerability. Although originally developed in surgical and oncological settings, its principles might be relevant across the continuum of chronic inflammatory diseases. Psoriatic disease represents a particularly attractive model given its identifiable preclinical phases, heterogeneous course, and strong influence of modifiable lifestyle factors. In this Personal View, we discuss the rationale for translating prehabilitation to psoriatic disease, explore potential windows of opportunity and intervention domains across the disease continuum, and consider the conceptual challenges, current evidence gaps, and uncertainties surrounding its application in this clinical setting."
+              "label": "BACKGROUND",
+              "text": "For patients with Takayasu arteritis, a rare large-vessel vasculitis, there remains an unmet need for immunosuppressive treatments that reduce reliance on long-term glucocorticoids and maintain remission. This study aimed to assess the efficacy and safety of upadacitinib, an oral JAK inhibitor, for the treatment of Takayasu arteritis."
+            },
+            {
+              "label": "METHODS",
+              "text": "SELECT-TAK is a multicentre, double-blind, randomised, placebo-controlled, phase 3 trial conducted at 31 tertiary referral centres and university hospitals in six countries (Japan, China, South Korea, Argentina, Brazil, and Türkiye). Eligibility criteria included patients aged 18 years or older (aged ≥15 years in Japan) with Takayasu arteritis who had at least one unsuccessful attempt at glucocorticoid tapering, relapsed within 12 weeks of baseline, and were in remission with a stable glucocorticoid dose less than or equal to 1 mg/kg per day for at least 1 week before baseline. Patients were randomly assigned (1:1) to oral upadacitinib 15 mg or placebo once daily, with all patients following a glucocorticoid taper starting at week 4 (10% per week to at least 0·1 mg/kg per day). Treatment assignment was masked from investigators, patients, study site personnel, and study sponsor. The primary endpoint was the time to first relapse during the double-blind period, as defined by fulfilling the criteria of signs and symptoms in two of five categories (ie, objective systemic symptoms, subjective systemic symptoms, elevated inflammation markers, vascular signs and symptoms, or ischaemic symptoms) at two consecutive assessments or at one assessment when urgent treatment escalation was required. Efficacy and safety analyses included all patients who received at least one dose of the study drug. This study is registered with ClinicalTrials.gov (NCT04161898) and is active but not recruiting. Individuals with lived experience were not involved in the study design or implementation."
+            },
+            {
+              "label": "FINDINGS",
+              "text": "Between March 3, 2020, and Dec 5, 2023, 59 patients were enrolled and randomly assigned to receive upadacitinib (n=30) or placebo (n=29). The mean age was 38·2 years (SD 16·1), with most patients (35 [59%]) younger than 40 years. 53 (90%) patients were female and six (10%) were male. The majority of patients were Asian (44 [75%]), with the largest proportion being Japanese (36 [61%]). The primary endpoint was not met with upadacitinib (hazard ratio 0·52, 95% CI 0·24-1·12; log-rank test p=0·045). Median time to relapse was 107·9 weeks (95% CI 20·1-not estimable) with upadacitinib versus 20·1 weeks (12·0-127·1) with placebo. 11 (37%) relapse events occurred in 30 patients in the upadacitinib group and 18 (62%) occurred in 29 patients in the placebo group. Nine serious adverse events were reported with upadacitinib and four with placebo; no deaths were reported in either group."
+            },
+            {
+              "label": "INTERPRETATION",
+              "text": "The primary endpoint was not met; the time to first relapse analysis numerically favoured upadacitinib over placebo, but did not meet the prespecified statistical significance threshold. No new clinically meaningful safety events were identified. Further exploration of upadacitinib in refractory Takayasu arteritis is warranted."
+            },
+            {
+              "label": "FUNDING",
+              "text": "AbbVie."
             }
           ]
         },
         {
-          "pmid": "42874627",
-          "title": "Spatial frequency domain imaging for assessment of skin fibrosis in systemic sclerosis: a prospective cohort study.",
-          "first_author": "Vo",
-          "last_author": "Bujor",
-          "pages": "e937-e947",
+          "pmid": "43139058",
+          "title": "Pregnancy, maternal, and infant outcomes in women with inflammatory arthritis continuing versus stopping TNF inhibitors after pregnancy ascertainment: a French, nationwide, emulated target trial.",
+          "first_author": "Molto",
+          "last_author": "Tubach",
+          "pages": "e36-e47",
           "publication_types": [
+            "Comparative Study",
             "Journal Article"
           ],
           "section": "Article",
           "abstract_sections": [
             {
               "label": "BACKGROUND",
-              "text": "Systemic sclerosis is an autoimmune disease with no approved skin-directed therapies. The modified Rodnan skin score (mRSS) is the standard measure of skin involvement in systemic sclerosis, but it has limitations. There is an unmet need for a non-invasive skin outcome measure that is objective, biologically anchored to dermal fibrosis, and scalable for multicentre trials. We evaluated spatial frequency domain imaging (SFDI), a wide field, non-contact optical method as a systemic sclerosis skin outcome measure."
+              "text": "Whether to continue tumour necrosis factor (TNF) inhibitors during pregnancy in women with inflammatory arthritis remains a complex medical decision. Many women tend to stop TNF inhibitors once pregnancy begins to avoid potential adverse pregnancy events. We aimed to compare maternal and infant outcomes in women with inflammatory arthritis, comparing continuing versus stopping TNF inhibitor treatment after pregnancy confirmation."
             },
             {
               "label": "METHODS",
-              "text": "This single-centre, prospective, cohort study was done at the Division of Rheumatology at the Boston Medical Center (Boston, MA, USA). Eligible patients were aged 18 years or older with systemic sclerosis fulfilling the 2013 American College of Rheumatology-European League Against Rheumatism classification criteria. Control participants were people aged 18 years or older without autoimmune disease or known skin pathology. For all participants, exclusion criteria included skin malignancy, wounds or rashes at SFDI measurement sites (dorsal hands, forearms, and fingers). Participants in the pilot phase completed one study visit with SFDI, mRSS assessment, and optional forearm biopsy. In the expanded protocol phase, participants had a baseline visit, with follow-up visits once every 3 months during the first year and once every 6 months thereafter for 3 years. At each study visit, SFDI, high-frequency ultrasound, and durometry were done in all participants, and mRSS was assessed in patients with systemic sclerosis. Optional forearm biopsy and blood collection was done at baseline in consenting participants. Main analyses assessed baseline associations of SFDI parameters (diffuse reflectance [Rd] and reduced scattering coefficient [μs']) with mRSS and correlations with histological features of skin involvement in forearm biopsies (dermal fibrosis, collagen content, myofibroblast staining, epidermal and dermal thickness, and additional histological features). Linear mixed-effects models were used for associations and Spearman models for correlations. People with lived experience of systemic sclerosis were not involved in the study design."
+              "text": "We emulated a target trial using data from the French Juno Register derived from the French nationwide health data system to compare continuing versus stopping TNF inhibitors after pregnancy confirmation. We included singleton pregnancies with an estimated start date between March 1, 2008, and March 31, 2021, in women aged 18-45 years with rheumatoid arthritis or spondyloarthritis who were receiving TNF inhibitors at the estimated pregnancy start date, defined as the date of the last menstrual period plus 6 weeks. Women were assigned to the continuation group if they received a TNF inhibitor during the allocation period, and to the stopping group otherwise. Pregnancy outcomes were assessed until the end of pregnancy, maternal outcomes until 6 weeks postpartum, and infant outcomes until 1 year after birth. Analyses were conducted separately for rheumatoid arthritis and spondyloarthritis using inverse probability of treatment weighting and marginal regression models. People with lived experience of inflammatory arthritis were not involved in the design of this study."
             },
             {
               "label": "FINDINGS",
-              "text": "Between Oct 17, 2019, and June 18, 2025, 54 patients with systemic sclerosis and 30 healthy control participants were enrolled across the pilot and expanded protocol phases. The final analysis included 49 participants with systemic sclerosis and 25 control participants; biopsy samples were obtained from 34 participants with systemic sclerosis and 16 control participants. 38 (78%) of 49 participants with systemic sclerosis were female, 11 (22%) were male, 34 (69%) were White, and mean age was 50 years (SD 16). 20 (80%) of 25 control participants were female, five (20%) were male, 14 (56%) were White, and mean age was 49 years (SD 14). Rd and μs' were significantly lower in the systemic sclerosis cohort than in the control cohort across all mRSS strata, including sites where mRSS was 0. For each one-point increase in local mRSS there was a decrease in Rd (β=-0·0028, 95% CI -0·0050 to -0·0006; p=0·014) and μs' (β=-0·0158, 95% CI -0·0314 to -0·0003; p=0·047). SFDI correlations were weak to moderate with mRSS (r ranged from -0·38 to -0·48) and moderate with histological fibrosis (r ranged from -0·34 to -0·52)."
+              "text": "We included 2804 pregnancies in women with inflammatory arthritis (773 [28%] with rheumatoid arthritis and 2031 [72%] with spondyloarthritis) on TNF inhibitors at the time of estimated pregnancy start date. Of these, 1954 (70%) stopped TNF inhibitors at pregnancy confirmation and 850 (30%) continued TNF inhibitors. After propensity score weighting, continuing TNF inhibitors was associated with a significantly lower risk of maternal admission for infection in women with spondyloarthritis (two [<1%] of 626 vs 19 [1%] of 1406; relative risk 0·27 [95% CI 0·09-0·83]) and a lower likelihood of receiving glucocorticoids during pregnancy in women with spondyloarthritis (155 [25%] of 626 vs 426 [30%] of 1406; odds ratio 0·82 [0·70-0·96]) compared with stopping TNF inhibitors. No significant differences between groups were observed for all other outcomes."
             },
             {
               "label": "INTERPRETATION",
-              "text": "SFDI provides an objective, non-invasive measure of skin involvement in systemic sclerosis that aligns with established clinical, imaging, and histological assessments. These findings support its potential as a quantitative outcome measure for evaluating skin disease in systemic sclerosis, consistent with Outcome Measures in Rheumatology principles."
+              "text": "In women with inflammatory arthritis receiving TNF inhibitors, stopping treatment at pregnancy ascertainment was the most common strategy. Continuing TNF inhibitors was not associated with an increased risk of adverse pregnancy nor infant outcomes and was associated with lower glucocorticoid use in women with spondyloarthritis. A lower risk of maternal infection-related hospital admission was also observed in this group, although this finding should be interpreted cautiously given the low number of events and the potential for residual confounding. These findings support current European Alliance of Associations for Rheumatology recommendations to continue TNF inhibitors during pregnancy when needed to maintain disease control."
             },
             {
               "label": "FUNDING",
-              "text": "National Institutes of Health, National Scleroderma Foundation, Scleroderma Clinical Trials Consortium."
+              "text": "French Ministry of Health."
             }
           ]
         },
         {
-          "pmid": "42971234",
-          "title": "Effect of ethnicity on response to treatment escalation in patients with systemic lupus erythematosus from the British Isles Lupus Assessment Group Biologics Register (BILAG-BR): a longitudinal cohort study.",
-          "first_author": "Dyball",
-          "last_author": "Parker",
-          "pages": "e948-e956",
+          "pmid": "43000040",
+          "title": "Efficacy and safety of obinutuzumab β in patients with active systemic lupus erythematosus: a multicentre, randomised, double-blind, placebo-controlled, phase 2 trial.",
+          "first_author": "Li",
+          "last_author": "Li",
+          "pages": "e48-e58",
           "publication_types": [
-            "Journal Article"
-          ],
-          "section": "Article",
-          "abstract_sections": [
-            {
-              "label": "BACKGROUND",
-              "text": "Ethnic disparities in systemic lupus erythematosus (SLE) outcomes are well documented, but data on treatment response across ethnic groups remain scarce. We aimed to evaluate the effect of ethnicity on clinical outcomes following treatment escalation in a diverse UK cohort."
-            },
-            {
-              "label": "METHODS",
-              "text": "In this longitudinal cohort study, we analysed data from the British Isles Lupus Assessment Group Biologics Register (BILAG-BR), including patients recruited from 64 UK secondary and tertiary rheumatology and nephrology centres. Eligible patients were aged 16 years and older, with active moderate-to-severe SLE, defined as having at least one BILAG A score, at least two BILAG B scores, or a SLEDAI-2K score of at least 6, who had initiated rituximab or belimumab within the past 12 months, or standard immunosuppressive therapy within the past 1 month. Ethnicity was categorised as White, South Asian, Black, East Asian, or mixed or other ethnicities. The primary outcome was major clinical response (MCR) at 6 months and 12 months, measured using mixed-effects logistic regression. Individuals with lived experience of SLE were involved in the study design."
-            },
-            {
-              "label": "FINDINGS",
-              "text": "Between July 1, 2010, and Nov 10, 2021, 1688 patients were recruited to the BILAG-BR. Of these, 1266 were excluded because they did not meet the study eligibility criteria, and 422 patients were included in the study. 383 (91%) patients were female, 39 (9%) were male, and the median age was 40·5 years (IQR 31·3-50·8). 245 (58%) of 422 patients were White, 77 (18%) were South Asian, 70 (17%) were Black, 19 (5%) were East Asian, and 11 (3%) were of mixed or other ethnicities. At baseline, Black patients had higher baseline disease activity, greater organ damage, and more comorbidities. At 12 months, 99 (23%) of 422 patients had met MCR criteria, including eight (42%) of 19 East Asian patients, 23 (30%) of 77 South Asian patients, 60 (24%) of 245 White patients, seven (10%) of 70 Black patients, and one (9%) of 11 patients with mixed or other ethnicities. In the adjusted five-group model, patients of Black ethnicity had lower odds (OR 0·13 [95% CI 0·02-0·88]) of meeting MCR criteria compared with White patients."
-            },
-            {
-              "label": "INTERPRETATION",
-              "text": "MCR criteria were met by fewer than a quarter of patients after treatment escalation. Patients of Black ethnicity had higher baseline disease burden and lower observed response than White patients. These results support the need for more personalised, equitable approaches to SLE management and reinforce the importance of ensuring diversity in clinical research."
-            },
-            {
-              "label": "FUNDING",
-              "text": "The British Isles Lupus Assessment Group Biologics Register who received funding support from Roche, GSK, Otsuka, and Lupus UK."
-            }
-          ]
-        },
-        {
-          "pmid": "42956788",
-          "title": "Long-term evaluation of the effectiveness and safety of autologous haematopoietic stem-cell transplantation for systemic sclerosis (NISSC1-LTE): a cohort study.",
-          "first_author": "Henes",
-          "last_author": "Farge",
-          "pages": "e957-e966",
-          "publication_types": [
+            "Clinical Trial, Phase II",
             "Journal Article",
-            "Multicenter Study"
+            "Multicenter Study",
+            "Randomized Controlled Trial"
           ],
           "section": "Article",
           "abstract_sections": [
             {
               "label": "BACKGROUND",
-              "text": "Systemic sclerosis is a rare and heterogeneous chronic autoimmune disease. It has the highest mortality of the rheumatic diseases and few treatment options exist. Autologous haematopoietic stem-cell transplantation (HSCT) is an effective and established therapeutic option in selected patients with early severe systemic sclerosis. This study aimed to evaluate the long-term safety and effectiveness of autologous HSCT in patients with systemic sclerosis in real-life clinical practice."
+              "text": "B cells play a central role in the pathogenesis of systemic lupus erythematosus (SLE) and are a therapeutic target. We therefore assessed the efficacy and safety of obinutuzumab β, a glycoengineered type II anti-CD20 monoclonal antibody, in patients with active SLE."
             },
             {
               "label": "METHODS",
-              "text": "This cohort study (NISSC1-LTE) followed up patients with systemic sclerosis included in the prospective European Society for Blood and Marrow Transplantation NISSC1 study who had undergone their first autologous HSCT for severe progressive systemic sclerosis. Follow-up data were collected from 13 participating centres in France, Germany, Netherlands, Italy, Spain, Switzerland, and Brazil. Participating centres completed a yearly case report form for each patient alive after 2 years and up to 10 years after autologous HSCT. The primary endpoint was progression-free survival, defined as survival from baseline without evidence of systemic sclerosis progression. Late complications after autologous HSCT, including malignancies, secondary autoimmune diseases, infections, and major adverse cardiovascular events were also analysed. People with lived experience of systemic sclerosis were involved in the design and conduct of this study. The NISSC1 study is registered with ClinicalTrials.gov (NCT02516124) and is complete."
+              "text": "In this multicentre, randomised, double-blind, placebo-controlled, phase 2 trial, we enrolled patients who were aged 18-80 years, fulfilled the 2019 European Alliance of Associations for Rheumatology-American College of Rheumatology classification criteria for SLE, and had active disease (defined as a Systemic Lupus Erythematosus Disease Activity Index 2000 [SLEDAI-2K] score of 8 or more and positivity for antinuclear antibodies or anti-double stranded DNA antibodies) at 30 tertiary hospitals in China. Participants were randomly allocated 1:1 to receive obinutuzumab β or placebo, stratified by SLEDAI-2K score and 24-h urine protein level. Patients, investigators, and the sponsor were masked to treatment allocation. Patients received intravenous infusions of obinutuzumab β (1000 mg) or placebo on days 1, 15, 169, 183, 365, and 379. All patients maintained their background standard therapy. The primary efficacy endpoint was the proportion of patients with an SLE Responder Index (SRI)-4 response at week 12 assessed in all patients who were randomly assigned and received at least one dose of study treatment (ie, the full analysis set). Safety was assessed in all patients who received any study treatment and had at least one post-dose safety assessment (ie, the safety analysis set) over 52 weeks. The study was registered at ClinicalTrials.gov (NCT05796206) and is complete. People with lived experience were not involved as research partners in this study."
             },
             {
               "label": "FINDINGS",
-              "text": "All 80 patients with systemic sclerosis who had an autologous HSCT between Dec 4, 2012, and Jan 19, 2016, were included in this long-term extension study. 12 patients were lost to follow-up, including five patients with a follow-up less than 5 years. Median age at autologous HSCT was 43 years (IQR 33-51), 57 (71%) of 80 patients were female, 23 (29%) were male, and median follow-up was 9·2 years (IQR 8·9-9·6) after autologous HSCT. Progression-free survival was 81% (95% CI 71-88) at 2 years, 72% (61-81) at 5 years, and 60% (47-71) at 10 years. 18 patients died during the study; causes of death were autologous HSCT-related in five (6%) of 80 patients, disease progression in nine (11%) patients, post-autologous HSCT malignancy in two (3%) patients, and late serious infection in two (3%) patients. 34 (43%) of 80 patients maintained remission without immunosuppressive treatment over 10 years."
+              "text": "Between May 26, 2023, and July 29, 2024, 171 patients were screened for eligibility. Of these, 123 patients were randomly assigned to receive obinutuzumab β (n=61) or placebo (n=62) and were included in both the full analysis set and safety analysis sets. The mean age was 36·1 years (SD 10·3). 115 (93%) of 123 patients were female, eight (7%) were male, and 117 (95%) were Han Chinese ethnicity. At week 12, 32 (52%) of 61 patients in the obinutuzumab β group and 21 (34%) of 62 in the placebo group had an SRI-4 response (adjusted risk difference 19 percentage points, 95% CI 3-36; p=0·022). Serious adverse events occurred in 12 (20%) patients in the obinutuzumab β group and 14 (23%) in the placebo group. One fatal treatment-emergent adverse event (sepsis) occurred in the placebo group."
             },
             {
               "label": "INTERPRETATION",
-              "text": "This study provides long-term follow-up data after autologous HSCT in patients with systemic sclerosis allowing robust assessment of response rate, late complications, and sustained treatment benefit. The extended timeframe might serve as an important comparator for all upcoming, cellular treatment options."
+              "text": "Obinutuzumab β plus standard therapy improved SRI-4 response at week 12 in Chinese patients with active SLE, with a generally manageable safety profile over 52 weeks. These phase 2 findings support further evaluation and longer-term safety follow-up."
             },
             {
               "label": "FUNDING",
-              "text": "None."
-            }
-          ]
-        },
-        {
-          "pmid": "42869051",
-          "title": "Genomic ascertainment of systemic autoinflammatory diseases: a retrospective cohort study in two population-based biobanks.",
-          "first_author": "Ercelen",
-          "last_author": "Beck",
-          "pages": "e967-e976",
-          "publication_types": [
-            "Journal Article"
-          ],
-          "section": "Article",
-          "abstract_sections": [
-            {
-              "label": "BACKGROUND",
-              "text": "Systemic autoinflammatory diseases are rare diseases caused by innate immune dysregulation and are often linked to single-gene variants. Diagnosis remains challenging due to incomplete penetrance and variable expressivity. This study aimed to quantify the prevalence, penetrance, and clinical spectrum of systemic autoinflammatory diseases associated with pathogenic or likely pathogenic variants in 28 genes."
-            },
-            {
-              "label": "METHODS",
-              "text": "This retrospective cohort study applied a genome-first approach to whole exome sequencing linked to electronic health records from Geisinger MyCode Community Health Initiative (USA) and the UK Biobank (UK). From a curated list of 27 dominantly inherited and one acquired disease gene, individuals with autosomal dominant pathogenic or likely pathogenic variants or somatic pathogenic or likely pathogenic variants of UBA1 were classified as cases. Variants were classified according to American College of Medical Genetics and Genomics guidelines and assigned to tier 1 or tier 2. Controls were participants without any pathogenic or likely pathogenic variant in the 28 genes. Penetrance (≥1 systemic autoinflammatory disease-associated ICD-10 code group) and clinical spectrum were assessed in tier 1 cases by comparing inflammatory ICD-10 codes and immunosuppressant use between cases and controls, with expressivity defined as the number of enriched ICD-10 code groups. Odds ratios (ORs) were calculated using Fisher's exact test with Bonferroni-Holm correction, and cohorts were analysed separately. There was no lived experience involvement in the study design or conduct."
-            },
-            {
-              "label": "FINDINGS",
-              "text": "The final dataset consisted of 640 092 participants (170 503 from Geisinger MyCode and 469 589 from the UK Biobank). 280 958 (43·9%) were male and 359 134 (56·1%) were female. We identified 159 individuals carrying rare pathogenic or likely pathogenic variants in 17 genes, corresponding to a prevalence of 0·04% (63 of 170 503) in Geisinger MyCode and 0·02% (96 of 469 589) in the UK Biobank with a combined estimated prevalence of one in 4026 individuals (0·02%). Only one participant had a documented diagnosis of an autoinflammatory disorder. Geisinger MyCode cases had a disease penetrance of 79% (50 of 63) compared with a disease penetrance of 32% (31 of 96) in the UK Biobank. Overall, disease penetrance was 51%, with 81 of 159 cases exhibiting inflammatory features across multiple organ systems, especially pulmonary and cutaneous manifestations, as well as diagnoses of vasculitis (Geisinger MyCode OR 5·06 [1·01-15·54]) and rheumatic autoimmune disorders (Geisinger MyCode OR 2·29 [0·88-5·04]; UK Biobank OR 12·28 [4·12-30·68]. We also observed increased use of immunosuppressive medications in cases compared to controls (Geisinger MyCode OR 3·98 [95% CI 1·40-9·23]) consistent with clinically relevant disease."
-            },
-            {
-              "label": "INTERPRETATION",
-              "text": "These findings suggest that monogenic autoinflammatory diseases are more common than currently recognised. Despite carrying disease-associated variants, almost no affected individuals had a documented systemic autoinflammatory disease diagnoses, pointing to a substantial gap in disease recognition and a missed opportunity to identify individuals with systemic inflammation who could benefit from genetic evaluation to guide therapy."
-            },
-            {
-              "label": "FUNDING",
-              "text": "Division of Cancer Epidemiology and Genetics, National Cancer Institute, the National Institutes of Health."
+              "text": "Beijing Mabworks Biotech."
             }
           ]
         }
@@ -1413,35 +1421,36 @@
     {
       "journal": "Nat Rev Rheumatol",
       "name": "Nature Reviews Rheumatology",
-      "volume": "22",
-      "issue": "12",
-      "month": "2026-12",
+      "volume": "23",
+      "issue": "1",
+      "month": "2027-01",
       "count": 4,
       "articles": [
         {
-          "pmid": "42875481",
-          "title": "Emerging therapies for knee osteoarthritis.",
-          "first_author": "Courties",
-          "last_author": "Berenbaum",
-          "pages": "739-754",
+          "pmid": "43020872",
+          "title": "GLADEL-PANLAR clinical practice guidelines for the management of systemic lupus erythematosus: 2025 update.",
+          "first_author": "Pons-Estel",
+          "last_author": "Pons-Estel",
+          "pages": "52-73",
           "publication_types": [
             "Journal Article",
+            "Practice Guideline",
             "Review"
           ],
-          "section": "Review",
+          "section": "Guideline",
           "abstract_sections": [
             {
               "label": null,
-              "text": "Knee osteoarthritis (OA) is the most prevalent form of OA and a leading cause of chronic pain and disability worldwide. Its growing burden, driven mainly by ageing and obesity, is associated with major societal costs and increased cardiovascular mortality. Knee OA is now recognized as a heterogeneous whole-joint disease involving biomechanical, metabolic, inflammatory, osteochondral and neurovascular mechanisms. This complexity helps to explain why existing analgesics have modest efficacy and why disease-modifying OA drug development has repeatedly faltered. The therapeutic landscape is nevertheless evolving rapidly. Emerging symptomatic strategies include incretin-based therapies (semaglutide is the first to show substantial benefits for pain and function), neurotrophin modulation, extended-release intra-articular glucocorticoids, lubricating injectables and image-guided neurovascular interventions. In parallel, candidate disease-modifying OA drugs target cartilage anabolism, Wnt signalling, matrix-degrading enzymes, subchondral bone remodelling, immunometabolic pathways and local gene therapy. Several treatments, including locally administered GLP1 receptor agonists, the anabolic agent TPX-100 and intra-articular IL-1 receptor antagonist gene therapy, have shown encouraging signals, whereas mesenchymal stromal cell therapies have thus far demonstrated inconsistent efficacy across phase III clinical trials, highlighting the need for further standardization of mesenchymal stromal cell products and optimization of patient selection. Recent advances signal a shift towards a more diverse therapeutic landscape for knee OA, with emerging opportunities to target both symptoms and the underlying mechanisms of disease."
+              "text": "The treatment of systemic lupus erythematosus has evolved rapidly over the past decade, particularly in lupus nephritis and in the musculoskeletal and cutaneous domains. These advances are especially relevant in Latin America, where patients face unique challenges related to health care access and resource availability. These evidence-based Latin American Group for the Study of Lupus-Pan-American League of Associations for Rheumatology guidelines provide an update of the 2018 recommendations, incorporating newly approved therapies and new evidence from randomized controlled trials into organ-based treatment algorithms that support earlier integration of biologic drugs when appropriate. The recommendations are complemented by overarching good-practice statements. The recommendations support individualized management according to organ involvement and disease severity, promoting earlier therapeutic optimization, including biologic drugs and targeted therapies when appropriate, the selective use of combination therapies and strategies to minimize glucocorticoid exposure. These updated guidelines reinforce a treat-to-target strategy in which remission or low disease activity are the primary therapeutic goals, and sustained remission represents the optimal long-term outcome. The recommendations also emphasize the need to implement evidence-based care within the realities of Latin American health care systems, where variability in access to treatment and health care resources might influence treatment."
             }
           ]
         },
         {
-          "pmid": "42918857",
-          "title": "Primary cilia as regulators of fibrosis and potential therapeutic targets.",
-          "first_author": "Teves",
-          "last_author": "Varga",
-          "pages": "755-772",
+          "pmid": "42946809",
+          "title": "Towards rheumatoid arthritis prevention: integrating mechanistic and omics insights.",
+          "first_author": "Holers",
+          "last_author": "Zhang",
+          "pages": "8-22",
           "publication_types": [
             "Journal Article",
             "Review"
@@ -1450,16 +1459,16 @@
           "abstract_sections": [
             {
               "label": null,
-              "text": "Fibrosis complicates numerous rheumatic diseases and accounts for considerable morbidity and mortality. Developing more effective treatments will require a deeper understanding of fibrosis. Discoveries over the past decade implicate the ubiquitous cellular organelle primary cilium in modulating tissue repair in health and disease. In particular, emerging evidence shows that dysregulated function of primary cilia might have a previously unrecognized pathogenic role in fibrosis across multiple organs and conditions. Historically considered vestigial organelles, primary cilia are complex microtubule-based solitary organelles present on most vertebrate cells. They function as signalling hubs for Toll-like receptors and receptors for morphogen and growth factors and thereby regulate physiological and pathological tissue remodelling. Pharmacological modulation of primary cilia represents a potential approach to target cellular function and could offer a future therapeutic strategy for fibrotic diseases."
+              "text": "Seropositive rheumatoid arthritis (RA) is an autoimmune disease whose course typically begins before joint involvement, during a period termed pre-RA, which is initially characterized by the presence of autoantibodies, including anti-citrullinated protein antibodies and rheumatoid factors. The ability to identify autoantibody-positive individuals who are at an increased risk of developing clinical RA has catalysed efforts to define the immune mechanisms underlying the initial break in self-tolerance and the subsequent transition to clinically apparent disease. Although not mutually exclusive, these investigations have broadly followed two complementary approaches: hypothesis-testing studies and agnostic multi-omics analysis. Hypothesis-testing studies have identified site-specific and isotype-specific patterns of mucosal anti-citrullinated protein antibodies and rheumatoid factor production, together with inflammation and/or dysbiosis associated with systemic autoimmunity, supporting a 'mucosal origins hypothesis'. Cross-sectional and longitudinal multi-omics studies have demonstrated epitope spreading, pro-inflammatory biomarkers and dysregulated peripheral blood immune-cell populations with autoimmune characteristics. Epidemiological studies have further implicated certain environmental exposures in RA development. Collectively, these observations suggest that integrating molecular, cellular and environmental data through emerging data science and artificial intelligence approaches could help to identify pathogenic mechanisms underlying RA development and inform future prevention strategies."
             }
           ]
         },
         {
-          "pmid": "42864497",
-          "title": "Trained immunity in chronic, relapsing and low-grade joint inflammation.",
-          "first_author": "Kischkel",
-          "last_author": "Ea",
-          "pages": "773-790",
+          "pmid": "42995205",
+          "title": "Immune checkpoint inhibitor-associated inflammatory arthritis.",
+          "first_author": "Ye",
+          "last_author": "Jamal",
+          "pages": "23-36",
           "publication_types": [
             "Journal Article",
             "Review"
@@ -1468,16 +1477,16 @@
           "abstract_sections": [
             {
               "label": null,
-              "text": "Trained immunity is a form of innate immune memory mediated by metabolic and epigenetic reprogramming that promotes sustained inflammatory responses. Accumulating evidence implicates a role for maladaptive trained immunity in sustaining inflammation and promoting disease progression across distinct forms of inflammatory joint disease, including rheumatoid arthritis, gout, calcium pyrophosphate deposition disease and osteoarthritis. Inflammatory cytokines, damage-associated patterns and metabolic signals can induce long-lasting inflammatory programmes in both immune cells, such as monocytes and macrophages, and non-immune cells within the joint, such as chondrocytes and synovial-like fibroblasts. Trained immunity also provides a potential mechanistic link between joint inflammation and associated systemic complications, including increased cardiovascular risk. Therapeutic strategies targeting the metabolic and epigenetic pathways that underlie trained immunity could offer opportunities to limit chronic inflammation, prevent structural damage and reduce disease-associated comorbidities."
+              "text": "Immune checkpoint inhibitor-associated inflammatory arthritis (ICI-IA) represents the most common rheumatic immune-related adverse event, characterized by a distinct clonal expansion of CD8+ T cells that often mirrors the immune pathways driving antitumour responses. Clinically, ICI-IA presents with diverse phenotypes, including polyarticular and oligoarticular patterns, and is notably persistent, often continuing as a chronic condition long after the cessation of immunotherapy. Unlike traditional autoimmune arthritis, ICI-IA is predominantly seronegative, making diagnosis reliant on clinical recognition and the exclusion of mimics such as metastatic cancer and other immune-related adverse events. Management strategies prioritize symptom optimization to maintain patient quality of life and facilitate the continuation of life-saving cancer therapy. Treatment includes glucocorticoids and increasing use of conventional and biologic DMARDs. This approach is aimed at minimizing glucocorticoid toxicity while preserving the efficacy of the checkpoint inhibitor therapy, highlighting the need for a balanced, multidisciplinary approach to care."
             }
           ]
         },
         {
-          "pmid": "42888265",
-          "title": "Mixed pain phenotypes in musculoskeletal disorders: mechanisms and management.",
-          "first_author": "Fitzcharles",
-          "last_author": "Cohen",
-          "pages": "791-808",
+          "pmid": "43127012",
+          "title": "Roles of γδ T cells at barrier sites in rheumatic disease.",
+          "first_author": "Łukasik",
+          "last_author": "Elewaut",
+          "pages": "37-51",
           "publication_types": [
             "Journal Article",
             "Review"
@@ -1486,7 +1495,7 @@
           "abstract_sections": [
             {
               "label": null,
-              "text": "Pain is categorized into three pain phenotypes: nociceptive, neuropathic and nociplastic, with overlapping pain referring to the coexistence of more than one pain phenotype. Overlapping pain occurs in more than one-third of individuals with musculoskeletal conditions, including inflammatory arthritis, osteoarthritis, spinal disorders and soft-tissue conditions. Whereas nociceptive pain is associated with identifiable tissue pathology and often responds to anatomically focused treatments, the presence of an additional pain phenotype, most commonly nociplastic pain, contributes to clinical complexity, poorer responses to conventional analgesics and procedures, and a greater burden of disease. Clinical identification of overlapping pain relies primarily on history-taking and physical examination, as no validated biomarker or widely accessible diagnostic test is currently available. Quantitative sensory testing and patient-reported questionnaires provide evidence of musculoskeletal overlapping pain but remain underutilized in routine practice. Once the underlying condition has been optimally managed, treatment should adopt a biopsychosocial approach that addresses comorbidities such as psychological distress, promotes self-efficacy and healthy lifestyle behaviours, and incorporates cautious use of pharmacological therapies. Effective clinical care requires recognition of overlapping pain as an important contributor to chronic musculoskeletal pain, with implications for treatment selection, including surgical and interventional decision-making, and for optimizing risk-benefit and cost-effectiveness outcomes."
+              "text": "Epithelial barrier tissues are being increasingly recognized as crucial sites for the initiation and propagation of immune-mediated inflammatory rheumatic diseases, particularly post infection. In several of these interfaces, γδ T cells act as rapid responders that integrate microbial, environmental and stress-derived signals to preserve epithelial homeostasis. Conserved developmental pathways endow γδ T cells with pronounced tissue-specific programmes that support immune surveillance, antimicrobial defence and epithelial repair across barrier organs. Environmental risk factors associated with rheumatic diseases and microbiome alterations further modulate γδ T cell activity, reinforcing their position as potentially crucial intermediaries at a node linking barrier disturbance to systemic pathology. Accumulating evidence indicates that perturbations in γδ T cell frequency, phenotype or function are associated with barrier dysfunction, susceptibility to infection, sustained pro-inflammatory signalling and progression of rheumatic disease. Consequently, the regulation of γδ T cells is an emerging therapeutic strategy in rheumatic disease."
             }
           ]
         }
@@ -1498,7 +1507,7 @@
       "volume": "65",
       "issue": "12",
       "month": "2026-12",
-      "count": 33,
+      "count": 37,
       "articles": [
         {
           "pmid": "42860055",
@@ -1507,9 +1516,8 @@
           "last_author": "Mease",
           "pages": null,
           "publication_types": [
-            "Clinical Trial, Phase III",
             "Journal Article",
-            "Randomized Controlled Trial"
+            "Observational Study"
           ],
           "section": "Article",
           "abstract_sections": [
@@ -1629,7 +1637,8 @@
           "last_author": "Wood",
           "pages": null,
           "publication_types": [
-            "Journal Article"
+            "Journal Article",
+            "Multicenter Study"
           ],
           "section": "Article",
           "abstract_sections": [
@@ -2157,6 +2166,7 @@
           "last_author": "Atsumi",
           "pages": null,
           "publication_types": [
+            "Clinical Trial, Phase III",
             "Journal Article",
             "Multicenter Study",
             "Randomized Controlled Trial"
@@ -2387,6 +2397,35 @@
           ]
         },
         {
+          "pmid": "43137560",
+          "title": "Complexity beyond refractoriness in psoriatic arthritis: a longitudinal analysis of patients difficult-to-manage and treatment-refractory.",
+          "first_author": "Cincinelli",
+          "last_author": "Caporali",
+          "pages": null,
+          "publication_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "abstract_sections": [
+            {
+              "label": "OBJECTIVES",
+              "text": "Our study aims to evaluate the prevalence and longitudinal persistence of difficult-to-manage (D2M) and treatment-refractory (TR) psoriatic arthritis (PsA) in a real-world cohort, and to describe associated clinical characteristics and management strategies."
+            },
+            {
+              "label": "METHODS",
+              "text": "We present a retrospective, longitudinal study on a single-centre cohort of 488 consecutive patients with PsA receiving biologic/targeted synthetic DMARDs. Demographic and clinical data for patients who failed two or more mechanisms of action (MoAs) were evaluated at baseline and at 4, 8 and 12 months. Moreover, fulfilment of the D2M- and TR-PsA definitions was evaluated. Therapeutic strategies were categorized as disease-level (inflammation-targeting) or patient-level (symptom-oriented and supportive interventions)."
+            },
+            {
+              "label": "RESULTS",
+              "text": "Among 488 patients, 68 failed at least two MoAs, and of these, 44 (64.7%) fulfilled the definition of D2M-PsA and 17 (25%) were classified as TR-PsA, with limited variation over time. D2M-PsA patients showed a higher prevalence of fibromyalgia and anxiety/depression. Clinically identified non-inflammatory factors frequently contributed to D2M status, whereas objective evidence of inflammatory activity was less commonly documented. Longitudinal analysis of therapeutic strategies revealed a dual management approach combining disease-targeted and patient-level interventions. However, patient-level management was mainly pharmacological, with limited use of non-pharmacological strategies. Over time, treatment switching decreased from 17.6% at baseline to 6.2% at month 12."
+            },
+            {
+              "label": "CONCLUSION",
+              "text": "The D2M-PsA cohort was common among patients with failure of ≥2 MoAs, with a smaller subgroup of TR-PsA patients. Clinically identified non-inflammatory factors frequently contributed to disease complexity, highlighting the limitations of an exclusive inflammation-centred approach and the need for multidimensional strategies."
+            }
+          ]
+        },
+        {
           "pmid": "43155754",
           "title": "Trajectories of the EUSTAR activity index, American College of Rheumatology Scleroderma Composite Index (ACR CRISS) and Revised CRISS in patients treated with CD19-CAR T-cell therapy with diffuse cutaneous systemic sclerosis.",
           "first_author": "Bergmann",
@@ -2445,13 +2484,102 @@
           ]
         },
         {
+          "pmid": "43168460",
+          "title": "Treatment strategies and long-term outcomes in clinically significant SLE-associated autoimmune haemolytic anaemia.",
+          "first_author": "Akleylek",
+          "last_author": "Yilmaz",
+          "pages": null,
+          "publication_types": [
+            "Journal Article",
+            "Multicenter Study"
+          ],
+          "section": "Article",
+          "abstract_sections": [
+            {
+              "label": "OBJECTIVES",
+              "text": "Evidence regarding long-term outcomes and optimal treatment strategies for SLE-associated autoimmune haemolytic anaemia (AIHA) remains limited. We examined early response to induction treatment and long-term relapse-free survival."
+            },
+            {
+              "label": "METHODS",
+              "text": "This retrospective multicentre cohort study included adults fulfilling the 2019 EULAR/ACR classification criteria for SLE with AIHA. Clinically significant AIHA was defined as a haemoglobin level <10 g/dl on two consecutive measurements. The primary outcome was treatment response at 3-6 months according to the induction treatment strategy. Long-term treatment effectiveness was evaluated using relapse-free survival."
+            },
+            {
+              "label": "RESULTS",
+              "text": "Among 184 patients with SLE-associated AIHA, 164 (89.1%) achieved sustained first-line treatment response at 3-6 months. Response was more frequent in patients receiving additional immunosuppressive therapy than in those who did not (92.2% vs 73.3%, P = 0.006). In the 6-month landmark cohort (n = 170), MMF was associated with a lower risk of relapse than no additional immunosuppressive therapy (adjusted HR 0.19, 95% CI 0.08-0.43). No relapse events occurred in the landmark rituximab (RTX) cohort, precluding comparative analysis. The estimated 36-month relapse-free survival rates were 59.4% for no additional immunosuppressive therapy, 87.4% for AZA and 93.4% for MMF (global log-rank P = 0.043)."
+            },
+            {
+              "label": "CONCLUSION",
+              "text": "Early immunosuppressive therapy may improve both early treatment response and long-term disease control in adults with SLE-associated AIHA. MMF was associated with a lower risk of relapse in the landmark analysis, whereas no relapse events were observed among the patients who received RTX at the 6-month landmark. These findings support prospective evaluation of both MMF and RTX as treatment strategies for SLE-associated AIHA."
+            }
+          ]
+        },
+        {
+          "pmid": "43177809",
+          "title": "Synovial fibroblast subset-associated serum extracellular vesicle miRNAs as liquid biopsy biomarkers for difficult-to-treat RA in a Japanese cohort.",
+          "first_author": "Noda",
+          "last_author": "Yasuda",
+          "pages": null,
+          "publication_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "abstract_sections": [
+            {
+              "label": "OBJECTIVES",
+              "text": "Difficult-to-treat RA (D2T RA) remains a clinical challenge despite advances in biologic and targeted synthetic DMARDs. Recent studies have highlighted the role of RA synovial fibroblast (RASF) subsets in treatment resistance. We aimed to identify extracellular vesicle (EV)-derived microRNAs (miRNAs) associated with RASF subsets as minimally invasive biomarkers for D2T RA."
+            },
+            {
+              "label": "METHODS",
+              "text": "RASF subsets (THY1-CD34-, THY1+CD34- and THY1+CD34+) were isolated by FACS, and EVs were purified from their culture supernatants. EV miRNA expression profiles were analyzed using microarrays. Candidate miRNAs were selected by integrating microarray data with the FANTOM5 miRNA expression atlas to prioritize miRNAs relatively enriched in fibroblast compared with immune cells. EV-derived small RNAs were extracted from serum samples of 20 patients with D2T and 20 with non-D2T RA, and miRNA expression levels were quantified by RT-qPCR. Bioinformatics analyses were performed to explore functional pathways of the identified miRNAs."
+            },
+            {
+              "label": "RESULTS",
+              "text": "Microarray analysis identified 429 miRNAs differentially expressed. Integration with the FANTOM5 database yielded 23 fibroblast-enriched candidate miRNAs. Serum RT-qPCR analysis identified five miRNAs with nominally significant differences between D2T and non-D2T RA, three of which remained significant after FDR correction. Receiver operating characteristic analysis demonstrated discriminative performance with area under the curve values ranging from 0.685 to 0.834. Pathway enrichment analysis suggested associations with NFκB and PI3K-Akt signalling pathways."
+            },
+            {
+              "label": "CONCLUSION",
+              "text": "RASF subset-associated serum EV-derived miRNAs may represent potential liquid biopsy biomarkers for D2T RA. These exploratory findings require validation in larger independent cohorts, together with further investigation of their cellular origin and clinical utility."
+            }
+          ]
+        },
+        {
+          "pmid": "43182982",
+          "title": "Long-term effectiveness and safety of belimumab in adolescents and adults with juvenile-onset SLE.",
+          "first_author": "Chighizola",
+          "last_author": "Caporali",
+          "pages": null,
+          "publication_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "abstract_sections": [
+            {
+              "label": "OBJECTIVES",
+              "text": "This study describes the long-term effectiveness and safety of belimumab (BELI) in a monocentric cohort of adolescence and adult patients with juvenile-onset SLE (jSLE)."
+            },
+            {
+              "label": "METHODS",
+              "text": "Patients with SLE diagnosis before 18 years were recruited in case of treatment with BELI for at least 3 months. Demographic details, clinical and serological features of the disease, pharmacological treatments and disease activity (SLEDAI, BILAG) were retrospectively reviewed at baseline and at 3-6-12-24 months. A flare was defined as a new BILAG A score or two BILAG B in any disease domain."
+            },
+            {
+              "label": "RESULTS",
+              "text": "Thirty patients (93% female) with a median disease duration of 10 years at the time of BELI initiation were included. The median age at BELI start was 23 years, with 12 patients being adolescents. Four patients aged <18 years received the subcutaneous formulation. The median duration of treatment was 20 months (range 13-50). BELI allowed statistically significant decrease in SLEDAI score and daily prednisone dose, with a decreasing trend maintained over time. The strongest and earliest response was registered in musculoskeletal domain; C3/C4 increased progressively over time while an opposite trend was observed for anti-dsDNA positivity rate. DORIS remission at 52 weeks was achieved in 18% of patients, in approximately half of cases within three months. Twelve flares occurred in 10 patients (33%), with only two needing drug discontinuation. Four patients discontinued BELI due to adverse events."
+            },
+            {
+              "label": "CONCLUSION",
+              "text": "Our experience confirms the long-term effectiveness and safety of BELI in a real-life cohort of adolescence and adult patients with jSLE."
+            }
+          ]
+        },
+        {
           "pmid": "43199799",
           "title": "Evaluating sex differences in juvenile idiopathic arthritis in a UK-wide inception cohort.",
           "first_author": "Sa",
           "last_author": "Ciurtin",
           "pages": null,
           "publication_types": [
-            "Journal Article"
+            "Journal Article",
+            "Multicenter Study"
           ],
           "section": "Article",
           "abstract_sections": [
@@ -3213,7 +3341,7 @@
       "volume": "12",
       "issue": "4",
       "month": "2026-11",
-      "count": 48,
+      "count": 53,
       "articles": [
         {
           "pmid": "43198996",
@@ -3663,6 +3791,36 @@
             {
               "label": "CONCLUSION",
               "text": "Anti-IL-1 therapy, particularly anakinra, appears safe during pregnancy in women with systemic AID."
+            }
+          ]
+        },
+        {
+          "pmid": "43241123",
+          "title": "Undifferentiated connective tissue disease versus systemic lupus erythematosus in pregnancy: a multicentre cohort study of maternal and fetal outcomes.",
+          "first_author": "Garcia-Dorta",
+          "last_author": "Martínez Taboada",
+          "pages": "e007103",
+          "publication_types": [
+            "Journal Article",
+            "Multicenter Study"
+          ],
+          "section": "Article",
+          "abstract_sections": [
+            {
+              "label": "OBJECTIVES",
+              "text": "To evaluate maternal-fetal outcomes in pregnancies of patients with undifferentiated connective tissue diseases (UCTD), compare them to those with systemic lupus erythematosus (SLE), identify risk factors associated with adverse pregnancy outcomes (APO) and assess progression from UCTD to defined connective tissue diseases (DCTDs)."
+            },
+            {
+              "label": "METHODS",
+              "text": "A retrospective cohort study included pregnancies from patients with UCTD and SLE followed at two tertiary hospitals in Spain between January 2005 and December 2023. The literature review was updated through November 2023."
+            },
+            {
+              "label": "RESULTS",
+              "text": "Patients with UCTD had a significantly lower risk of APO (OR 0.45, 95% CI 0.25 to 0.79) and miscarriage before 10 weeks (OR 0.46, 95% CI 0.22 to 0.96) compared with patients with SLE. UCTD was also associated with higher live birth rates. Use of acetylsalicylic acid was associated with lower risk of miscarriage in UCTD (OR 0.12, 95% CI 0.03 to 0.58). Anti-Ro positivity was linked to higher APO risk in UCTD on univariable analysis (OR 3.21, 95% CI 1.10 to 9.70), but this was not confirmed after adjustment (OR 1.7, 95% CI 0.44 to 6.57); anti-dsDNA antibodies were independently associated with higher APO risk in SLE (OR 2.84, 95% CI 1.22 to 6.65). 19% of UCTD progressed to DCTD during follow-up."
+            },
+            {
+              "label": "CONCLUSION",
+              "text": "The risk of APO is lower in UCTD than in SLE, suggesting that immunological activity plays a key role in pregnancy complications. This underscores the necessity for thorough immunological evaluation, multidisciplinary management, careful monitoring given the high rate of progression from UCTD to DCTDs and timely, appropriate treatment to optimise maternal and fetal outcomes."
             }
           ]
         },
@@ -4335,6 +4493,35 @@
           ]
         },
         {
+          "pmid": "43241125",
+          "title": "Clinical spectrum of PFAPA and related recurrent fevers in childhood: a cohort of 338 patients with unsupervised clustering.",
+          "first_author": "De Martino",
+          "last_author": "Tommasini",
+          "pages": "e007451",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "abstract_sections": [
+            {
+              "label": "OBJECTIVES",
+              "text": "Eurofever/Pediatric Rheumatology International Trials Organisation (PRINTO) criteria separate children with recurrent fever into periodic fever, aphthous stomatitis, pharyngitis and adenitis (PFAPA), syndrome of undifferentiated recurrent fever (SURF) and hereditary recurrent fever (HRF). We asked whether the PFAPA-SURF boundary marks a discontinuity in phenotype and treatment response."
+            },
+            {
+              "label": "METHODS",
+              "text": "We conducted a retrospective cohort study of children consecutively referred over 10 years to a tertiary paediatric immunorheumatology centre for stereotyped recurrent fever (≥6 episodes/year with raised acute-phase reactants). Patients were classified by the Eurofever/PRINTO criteria and reclassified after genetic testing. Unsupervised clustering was performed on 14 clinical variables. Oropharyngeal involvement, plus a documented response to on-demand glucocorticoids and/or tonsillectomy, was then applied across categories to identify patients with a PFAPA-spectrum phenotype."
+            },
+            {
+              "label": "RESULTS",
+              "text": "Of 338 patients, final classification comprised 232 PFAPA, 54 SURF, 12 HRF, 37 unclassified and 3 other monogenic disorders. Clustering yielded five subgroups forming a continuum from an 'incomplete-PFAPA' to a 'SURF/HRF' pole, with PFAPA and SURF copopulating intermediate clusters rather than separating. Glucocorticoids aborted episodes in 88.3%, with no difference across categories. Among 284 patients assessable for treatment response, the PFAPA-spectrum phenotype was met by 195/203 PFAPA, 37/52 SURF and 15/29 unclassified cases; 40/52 SURF had oropharyngeal involvement."
+            },
+            {
+              "label": "CONCLUSIONS",
+              "text": "Recurrent oropharyngeal autoinflammatory fever in childhood behaves as a continuum. The Eurofever/PRINTO criteria faithfully operationalise current definitions of PFAPA and SURF, and rigorous application of these criteria reveals that the definitions themselves require revision: a substantial share of treatment-responsive children is assigned to SURF or left unclassified, with consequences for antibiotic exposure and access to treatment."
+            }
+          ]
+        },
+        {
           "pmid": "43198994",
           "title": "Minimally invasive ultrasound-guided core needle biopsy of inguinal lymph nodes: a rheumatological experience.",
           "first_author": "Tur",
@@ -4361,6 +4548,35 @@
             {
               "label": "CONCLUSIONS",
               "text": "US-guided biopsy of superficial inguinal LNs can be performed safely and reproducibly by trained rheumatologists in an outpatient setting. This approach enables longitudinal tissue assessment and direct evaluation of tissue B-cell depletion in translational studies and trials of B-cell-targeted therapies."
+            }
+          ]
+        },
+        {
+          "pmid": "43241122",
+          "title": "Evolution of the clinical phenotype from childhood to adolescence in familial Mediterranean fever: a longitudinal cohort study.",
+          "first_author": "Torunoglu",
+          "last_author": "Kasapcopur",
+          "pages": "e007504",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "abstract_sections": [
+            {
+              "label": "OBJECTIVES",
+              "text": "To evaluate longitudinal phenotypic evolution in familial Mediterranean fever (FMF) by comparing clinical manifestations, attack characteristics, treatment adherence and therapeutic requirements from childhood to adolescence."
+            },
+            {
+              "label": "METHODS",
+              "text": "This retrospective longitudinal study included 221 patients with FMF with biallelic pathogenic exon 10 MEFV variants. Patients were evaluated across three consecutive periods: prediagnosis, pre-adolescence and adolescence on colchicine therapy. Clinical phenotype, attack characteristics, colchicine adherence and treatment requirements were compared within the cohort."
+            },
+            {
+              "label": "RESULTS",
+              "text": "Of 221 patients, 51.1% were female, with a median age at diagnosis of 5.0 years (IQR 3.0-6.5). Abdominal pain and fever were the most frequent manifestations (abdominal pain: 91.9%, 70.6% and 77.4%; fever: 85.1%, 67.0% and 63.3% in the prediagnosis, pre-adolescent and adolescent periods, respectively), with significant overall differences for both manifestations (both p<0.001). Chest pain (14.0%, 19.9% and 54.3%), erysipelas-like erythema (6.8%, 10.4% and 19.5%) and non-erosive arthritis (22.2%, 24.0% and 31.7%) were more frequently reported during adolescence than in the preceding periods, with significant overall differences (p<0.001, p<0.001 and p=0.006, respectively). Colchicine adherence decreased from 92.3% (n=204) during pre-adolescence to 72.9% (n=161) during adolescence (p<0.001). Biologic therapy was initiated in six patients (2.7%) before adolescence and 30 (13.6%) during adolescence, with 35 (15.8%) receiving biologics at last follow-up."
+            },
+            {
+              "label": "CONCLUSION",
+              "text": "In patients with childhood-onset FMF carrying biallelic pathogenic exon 10 MEFV variants, clinical manifestations, treatment adherence and therapeutic requirements changed from childhood to adolescence. These findings support ongoing reassessment during adolescence, while recognising the influence of treatment and disease control on observed changes."
             }
           ]
         },
@@ -4394,6 +4610,39 @@
             {
               "label": "CONCLUSION",
               "text": "Adults with SjD had a significantly higher prevalence of major ocular comorbidities, supporting systematic ophthalmic assessment in clinical practice."
+            }
+          ]
+        },
+        {
+          "pmid": "43241121",
+          "title": "Investigation patterns and clinical phenotypes of resistant hypertension in systemic lupus erythematosus: a single-centre retrospective cohort study.",
+          "first_author": "Liew",
+          "last_author": "Vincent",
+          "pages": "e007532",
+          "publication_types": [
+            "Journal Article"
+          ],
+          "section": "Article",
+          "abstract_sections": [
+            {
+              "label": "BACKGROUND",
+              "text": "Emerging evidence suggests increased mortality in patients with systemic lupus erythematosus (SLE) with drug-resistant hypertension (RHTN). RHTN in SLE remains, however, poorly characterised, particularly regarding evaluation for secondary causes of hypertension (HTN) and its associated clinical phenotype."
+            },
+            {
+              "label": "AIM",
+              "text": "To evaluate patterns of investigation for secondary causes of RHTN in SLE and compare phenotypes by RHTN status."
+            },
+            {
+              "label": "METHODS",
+              "text": "This cohort study used data from the Australian Lupus Registry/Biobank. HTN was defined as blood pressure (BP) ≥140/90 on two clinic visits or a prior diagnosis. RHTN was defined as BP ≥130/80 with ≥3 antihypertensives, including a diuretic or requiring ≥4 medications. Associations with RHTN were examined using regression modelling."
+            },
+            {
+              "label": "RESULTS",
+              "text": "Among 322 patients, 30 (9.3%) had RHTN. Over the study period (median (P25, P75) follow-up 7.3 (3.7-9.0) years), only 13% underwent 24-hour BP monitoring. Twenty-two (73.3%) had proteinuria at least once and 12 (40%) had biopsy-proven lupus nephritis, but only 7% underwent investigation for other secondary causes. In multivariable analysis, RHTN was associated with highly active disease (adjusted OR (aOR) 5.38; 95% CI 2.04 to 15.8; p<0.01), lupus nephritis (aOR 4.36; 95% CI 1.43 to 14.0; p=0.01) and proteinuria (aOR 4.42; 95% CI 1.57 to 13.8; p<0.01). Univariable associations of RHTN with severe flare and cardiovascular damage attenuated after adjustment."
+            },
+            {
+              "label": "CONCLUSIONS",
+              "text": "RHTN affected one in six patients with SLE and hypertension, and clinical features appear indicative of a more severe phenotype. Despite this, investigations for secondary causes of RHTN other than lupus nephritis were infrequent. Improved recognition of RHTN in SLE may enable targeted treatment, potentially reducing cardiovascular and renal morbidity."
             }
           ]
         },
@@ -4441,6 +4690,41 @@
             {
               "label": null,
               "text": "Whipple's disease (WD) is a rare systemic infection caused by Tropheryma whipplei Arthritis is a common symptom that often occurs initially and can mimic chronic inflammatory rheumatic diseases. We report a case of a 79-year-old man with clinically isolated joint involvement of WD progressing over four decades. At the age of 24, he was diagnosed with gout based on recurrent first metatarsophalangeal joint arthritis and hyperuricaemia and was treated with allopurinol. From age 39, arthritis recurred despite allopurinol, with stereotyped flares lasting 2-3 days and involving large joints, with complete remission between attacks. At age 74, persistent inflammatory pain developed in the shoulders and elbows, associated with leucocytosis and elevated inflammatory markers. Extensive aetiological investigations were negative. Radiographs showed bilateral destructive carpal disease with ankylosis and sparing of the metacarpophalangeal and interphalangeal joints. WD was considered but initial T. whipplei PCR in stool and saliva was negative. Both methotrexate and secukinumab were ineffective. At age 79, repeated PCR tests on stool and saliva samples and duodenal biopsies came back positive, and the diagnosis of WD was confirmed by a positive blood PCR, after a 40-year clinical course. PCR on cerebrospinal fluid revealed asymptomatic central nervous system involvement. Treatment with doxycycline, hydroxychloroquine and sulfadiazine led to resolution of joint pain within 1 week and normalisation of inflammatory markers. WD should be considered in patients with intermittent arthritis, large-joint involvement, sparing of small joints, persistent inflammation and destructive carpal disease. Negative PCR from conventional specimens does not exclude articular WD, so repeated testing and synovial fluid PCR may be required. Conversely, clinically isolated joint involvement does not exclude asymptomatic systemic microbiological dissemination of T. whipplei."
+            }
+          ]
+        },
+        {
+          "pmid": "43241124",
+          "title": "Certified large language model-based diagnostic decision support in rheumatology: a randomised controlled trial.",
+          "first_author": "Kremer",
+          "last_author": "Knitza",
+          "pages": "e007591",
+          "publication_types": [
+            "Journal Article",
+            "Multicenter Study",
+            "Randomized Controlled Trial"
+          ],
+          "section": "Article",
+          "abstract_sections": [
+            {
+              "label": "OBJECTIVES",
+              "text": "To evaluate whether access to a certified large language model (LLM)-based clinical decision support system improves physician diagnostic performance in rheumatology compared with conventional diagnostic resources alone."
+            },
+            {
+              "label": "METHODS",
+              "text": "In this multicentre, open-label, randomised controlled trial, 82 physicians from seven hospitals in two countries were randomised 1:1 to conventional diagnostic resources plus Prof. Valmed or conventional resources alone. Participants assessed three rheumatology vignettes before and after assistance. The primary outcome was top-1 diagnostic accuracy. Secondary outcomes included top-3 accuracy, diagnostic reasoning, confidence, case processing time and perceived support quality."
+            },
+            {
+              "label": "RESULTS",
+              "text": "Top-1 accuracy increased from 22.2% to 33.3% in the intervention group and from 23.3% to 35.0% in the control group, with no significant difference in improvement between groups (adjusted OR 0.99, 95% CI 0.45 to 2.19; p=0.979). Differences in top-3 accuracy, diagnostic reasoning and confidence were also not significant. Assisted case processing time was substantially shorter with LLM support (94 s vs 206 s; adjusted mean difference -112 s, 95% CI -141 to -83; p<0.001). Information timeliness and perceived diagnostic support quality were rated significantly higher in the intervention group. Exploratory analyses showed persistent overconfidence and substantial AI over-reliance."
+            },
+            {
+              "label": "CONCLUSIONS",
+              "text": "In this vignette-based trial, certified LLM-based diagnostic support was associated with shorter case processing times and higher perceived support quality, but did not demonstrate a statistically significant improvement in diagnostic accuracy compared with conventional resources. Exploratory analyses identified persistent overconfidence and substantial AI over-reliance. Further studies across diverse and real world scenarios are needed to establish clinical effectiveness and safety."
+            },
+            {
+              "label": "TRIAL REGISTRATION NUMBER",
+              "text": "NCT07166692."
             }
           ]
         },
